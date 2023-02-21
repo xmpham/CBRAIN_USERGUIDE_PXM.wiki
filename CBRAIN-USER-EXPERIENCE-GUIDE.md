@@ -135,16 +135,16 @@ If you are using Mac, Windows or Linux/Unix Operating systems, we recommend that
     * Select Server Type: SFTP - SSH File Transfer protocol
     * Select Logon Type: NORMAL
     * Enter the username and password for your CBRAIN account
-[[/interface-guides/user-guides/images/connect1.png]]
-  * Under "Advanced" tab in "Site Manager"
+![image](https://user-images.githubusercontent.com/115739667/220480875-4e003254-570a-401e-adc3-598176fb134a.png)  
+* Under "Advanced" tab in "Site Manager"
     * Select "Bypass proxy"
     * Click connect
-[[/interface-guides/user-guides/images/connect2.png]]
+![image](https://user-images.githubusercontent.com/115739667/220480672-42631307-22a7-41b4-bbe3-e148b6a5066b.png)
   * Files on your local computer are listed on the left
   * Files on the remote computer are listed on the right
     * Files may be dragged to move them to and from the remote and local computers
     * Options for managing files are displayed by selecting the file and right clicking on the file
-[[/interface-guides/user-guides/images/drag_drop.png]]
+![image](https://user-images.githubusercontent.com/115739667/220482265-d5b6a2ad-3d1b-4270-b996-47a864da5b5d.png)
 
 <a name="method_3_2" />
 
