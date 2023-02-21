@@ -5,7 +5,7 @@
 
 This manual provides an introduction to CBRAIN, a web-based platform for accessing, storing, processing and sharing data.
 CBRAIN has been developed by support from [CANARIE](http://www.canarie.ca), in professor [Alan Evans'](http://mcin-cnim.ca/people/alans-cv/) lab at [the McConnell Brain Imaging Centre](http://www.mcgill.ca/bic/research-0/ace-lab-evans) and the McGill Centre for Integrative Neuroscience ([MCIN](http://mcin-cnim.ca)), at [McGill University](http://www.mcgill.ca/).
-CBRAIN is an easy and friendly user interface with no computer programming expertise required. All you need is a web browser  (recent versions of Firefox, Safari or Chrome, Internet Explorer) without the need to install any specialized software.
+CBRAIN is a simple user interface with no computer programming expertise required. All you need is a web browser (recent versions of Firefox, Safari or Chrome, Internet Explorer) without the need to install any specialized software.
 
 ## Table of contents
 
@@ -58,7 +58,7 @@ Once successfully registered, you can access the portal [here](https://portal.ne
 
 #### ii. CBRAIN workflow
 
-When runnuing your task(s) in CBRAIN, the typical data workflow will be the following:
+When running your task(s) in CBRAIN, the typical data workflow will be the following:
 
 * Upload your files 
 * Launch a task (e.g. "Diagnostics") on your file(s)
