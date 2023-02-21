@@ -64,9 +64,9 @@ Once successfully registered, you can access the portal [here](https://portal.ne
 
 <a name="uploading_downloading" />
 
-#### iii. Two Methods for Uploading/Downloading Files in CBRAIN
-* If you just have a few files, you can transfer the files one by one using the web browser.
-* If you have many files, you can might find it more convenient to upload them all at once using a SFTP server.
+#### iii. Four Methods for Uploading/Downloading Files in CBRAIN
+* If you just have a few files, you can upload the files one by one using the web browser.
+* If you have many files or files greater than 500 Mb , it will be easier to upload them all at once using a SFTP server.
 
 **Note**: The typical workflow steps in CBRAIN are different depending on which of these two methods you choose, as explained in sections [3.1](#3.1) and [3.2](#3.2) (uploading) or sections [7.1](#7.1) and [7.2](#7.2) (downloading).
 
