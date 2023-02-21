@@ -3,9 +3,9 @@
 
 ## Introduction
 
-This manual provides an introduction to CBRAIN, a web-based platform for storing files and running tasks on them.
+This manual provides an introduction to CBRAIN, a web-based platform for accessing, storing, processing and sharing data.
 CBRAIN has been developed by support from [CANARIE](http://www.canarie.ca), in professor [Alan Evans'](http://mcin-cnim.ca/people/alans-cv/) lab at [the McConnell Brain Imaging Centre](http://www.mcgill.ca/bic/research-0/ace-lab-evans) and the McGill Centre for Integrative Neuroscience ([MCIN](http://mcin-cnim.ca)), at [McGill University](http://www.mcgill.ca/).
-CBRAIN is easy to use and no computer programming expertise is required. All you need is a web browser  (recent versions of Firefox, Safari or Chrome, Internet Explorer) and you don’t need to install any specialized software.
+CBRAIN is an easy and friendly user interface with no computer programming expertise required. All you need is a web browser  (recent versions of Firefox, Safari or Chrome, Internet Explorer) without the need to install any specialized software.
 
 ## Table of contents
 
@@ -37,7 +37,22 @@ CBRAIN is easy to use and no computer programming expertise is required. All you
 <a name="getting_account" />
 
 #### i. Getting an account
-See your service administrator.
+1. Go to [www.neurohub.ca](https://neurohub.ca/).  
+2. Click on “**Portal**” in the upper right corner: 
+![](https://github.com/neurohub/neurohub_documentation/blob/master/images/Portal%20screen%20shot.png)
+
+3. You will land on the [Portal information page](https://portal.neurohub.ca/neurohub)  
+4. Click on “**REQUEST AN ACCOUNT**”:
+![Request an account page](https://user-images.githubusercontent.com/115739667/200424532-5cb4f6a0-0c27-4db3-8301-40b913f47b1c.png)
+6. Fill in the registration form using your institutional email address and click on “**REQUEST AN ACCOUNT**”: ![](img/register.png)  
+7. You will receive an email; click on the link to confirm your email address.  
+8. Wait until you receive the approval of your account via email.  
+9. You will receive your username and your temporary password to login. Click on the link and log in to the [CBRAIN](http://www.cbrain.ca/) component of NeuroHub and change your temporary password:
+![](img/cbrain_login2.png) 
+
+After completing these steps, everything necessary should be set up and you should be ready to start exploring CBRAN!  
+
+Once successfully registered, you can access the portal [here](https://portal.neurohub.ca).
 
 <a name="workflow" />
 
