@@ -50,25 +50,32 @@ CBRAIN is an easy and friendly user interface with no computer programming exper
 9. You will receive your username and your temporary password to login. Click on the link and log in to the [CBRAIN](http://www.cbrain.ca/) component of NeuroHub and change your temporary password:
 ![](img/cbrain_login2.png) 
 
-After completing these steps, everything necessary should be set up and you should be ready to start exploring CBRAN!  
+After completing these steps, everything necessary should be set up and you should be ready to explore CBRAIN!  
 
 Once successfully registered, you can access the portal [here](https://portal.neurohub.ca).
 
 <a name="workflow" />
 
-#### ii. Typical data workflow in CBRAIN
-* Upload your files to CBRAIN
-* Run a task (e.g. "Diagnostics") on your files on CBRAIN
-* Examine your processed output files on CBRAIN
-* Download your output files to your computer
+#### ii. CBRAIN workflow
+
+When runnuing your task(s) in CBRAIN, the typical data workflow will be the following:
+
+* Upload your files 
+* Launch a task (e.g. "Diagnostics") on your file(s)
+* Examine your processed output files 
+* Download (if needed) or view on the browser your output files
 
 <a name="uploading_downloading" />
 
-#### iii. Four Methods for Uploading/Downloading Files in CBRAIN
+#### iii. Four ways of Uploading/Downloading Files in CBRAIN
 * If you just have a few files, you can upload the files one by one using the web browser.
-* If you have many files or files greater than 500 Mb , it will be easier to upload them all at once using a SFTP server.
+* If you have many files or file(s) greater than 500 Mb, it will be easier to upload them all at once using a SFTP server.
+* Ask the CBRAIN admins to configure one or several Data Providers directly on a user's machine or at a user's lab.
+* Create your own private data provider
 
-**Note**: The typical workflow steps in CBRAIN are different depending on which of these two methods you choose, as explained in sections [3.1](#3.1) and [3.2](#3.2) (uploading) or sections [7.1](#7.1) and [7.2](#7.2) (downloading).
+More detailed information can be found on the [Data transfer tutorial](https://portal.cbrain.mcgill.ca/doc/manual/uploading.html)
+
+**Note**: The typical workflow steps in CBRAIN are different depending on which way you choose, as explained in sections [3.1](#3.1) and [3.2](#3.2) (uploading) or sections [7.1](#7.1) and [7.2](#7.2) (downloading).
 
 This guide explains how to carry out the steps of typical data workflow in the order listed above using either method for transferring files and using "Diagnostics" as an example of a task which can be carried out in CBRAIN.
 
