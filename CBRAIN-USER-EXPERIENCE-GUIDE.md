@@ -100,11 +100,11 @@ When you log on you are sent to a project summary page.  A project is a storage 
 
 **Data Providers - Network Storage Space**: The files in CBRAIN are stored in a "Data Provider", which is network storage space for files on a computer. This could be on your own computer or on another computer you connect to using CBRAIN.
 
-**If you only have a few files to upload, you may find it convenient to upload them one by one (Section [3.1](#3.1)), or if you have many files, to upload them all at once (Section [3.2](#3.2)).
-
 <a name="3.1" />
 
 #### i. Upload files one by one using Web Browser
+
+If you only have a few files to upload, you may find it convenient to upload them one by one:
 
 * Click on project you created where you want files to go
 [[/interface-guides/user-guides/images/new_project.png]]
@@ -120,6 +120,8 @@ When you log on you are sent to a project summary page.  A project is a storage 
 <a name="3.2" />
 
 #### ii. Upload files all at once using  SFTP server
+
+If you have many files or files greater than 500 mb, please follow one of the 2 methods to upload them all at once.
 
 <a name="method_3_1" />
 
