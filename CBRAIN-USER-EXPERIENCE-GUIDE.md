@@ -37,16 +37,18 @@ CBRAIN is a simple user interface with no computer programming expertise require
 <a name="getting_account" />
 
 #### i. Getting an account
-1. Go to [www.neurohub.ca](https://neurohub.ca/).  
-2. Click on “**Portal**” in the upper right corner: 
-![](https://github.com/neurohub/neurohub_documentation/blob/master/images/Portal%20screen%20shot.png)
 
+To request an account please follow the steps below:
+
+1. Go to [www.neurohub.ca](https://neurohub.ca/)  
+2. Click on “**Portal**” in the upper right corner 
+![](https://github.com/neurohub/neurohub_documentation/blob/master/images/Portal%20screen%20shot.png)
 3. You will land on the [Portal information page](https://portal.neurohub.ca/neurohub)  
 4. Click on “**REQUEST AN ACCOUNT**”:
 ![Request an account page](https://user-images.githubusercontent.com/115739667/200424532-5cb4f6a0-0c27-4db3-8301-40b913f47b1c.png)
 6. Fill in the registration form using your institutional email address and click on “**REQUEST AN ACCOUNT**”: ![](img/register.png)  
-7. You will receive an email; click on the link to confirm your email address.  
-8. Wait until you receive the approval of your account via email.  
+7. You will receive an email; click on the link to confirm your email address  
+8. Wait until you receive the approval of your account via email  
 9. You will receive your username and your temporary password to login. Click on the link and log in to the [CBRAIN](http://www.cbrain.ca/) component of NeuroHub and change your temporary password:
 ![](img/cbrain_login2.png) 
 
@@ -73,7 +75,7 @@ When running your task(s) in CBRAIN, the typical data workflow will be the follo
 * Ask the CBRAIN admins to configure one or several Data Providers directly on a user's machine or at a user's lab.
 * Create your own private data provider
 
-More detailed information can be found on the [Data transfer tutorial](https://portal.cbrain.mcgill.ca/doc/manual/uploading.html)
+You can find detailed information on the [Data transfer tutorial](https://portal.cbrain.mcgill.ca/doc/manual/uploading.html)
 
 **Note**: The typical workflow steps in CBRAIN are different depending on which way you choose, as explained in sections [3.1](#3.1) and [3.2](#3.2) (uploading) or sections [7.1](#7.1) and [7.2](#7.2) (downloading).
 
@@ -82,7 +84,7 @@ This guide explains how to carry out the steps of typical data workflow in the o
 <a name="create_project" />
 
 ## 2. Create a project
-* Login in to CBRAIN
+* Login in to [CBRAIN](https://portal.cbrain.mcgill.ca/)
 [[/interface-guides/user-guides/images/login.png]]
 When you log on you are sent to a project summary page.  A project is a storage space unit for your files and tasks.  You can either open an existing project by clicking on it or create a new one.
 * Click on "Create Project"
@@ -98,7 +100,7 @@ When you log on you are sent to a project summary page.  A project is a storage 
 
 **Data Providers - Network Storage Space**: The files in CBRAIN are stored in a "Data Provider", which is network storage space for files on a computer. This could be on your own computer or on another computer you connect to using CBRAIN.
 
-**Two Options for Uploading Files**: If you only have a few files to upload, you may find it convenient to upload them one by one (Section [3.1](#3.1)), or if you have many files, to upload them all at once (Section [3.2](#3.2)).
+**If you only have a few files to upload, you may find it convenient to upload them one by one (Section [3.1](#3.1)), or if you have many files, to upload them all at once (Section [3.2](#3.2)).
 
 <a name="3.1" />
 
@@ -130,8 +132,8 @@ If you are using Mac, Windows or Linux/Unix Operating systems, we recommend that
   * Select "File" menu, then click on "Site Manager"
   * Select "New Site"
   * Under "General Tab" in "Site Manager"
-    * Enter hostname: See your service administrator
-    * Enter port number: See your service administrator
+    * Enter hostname: ace-cbrain-1.cbrain.mcoill.ca
+    * Enter port number: 7500
     * Select Server Type: SFTP - SSH File Transfer protocol
     * Select Logon Type: NORMAL
     * Enter the username and password for your CBRAIN account
@@ -150,15 +152,22 @@ If you are using Mac, Windows or Linux/Unix Operating systems, we recommend that
 
 ###### Method 2: Command line
 
-It is very convenient to use a graphical user interface SFTP Client as described above.  However, you also have the option of performing these operations at the command line:
-* cd < name of directory where files will go >
-* sftp -o port=XXX cbrainuser@xxx.xx (See your service administrator)
-* put *.txt
-* Options can be displayed by entering help into the command line
+It is very convenient to use a graphical user interface SFTP Client as described above.  However, you also have the option of performing these operations at the command line.
+
+Command-line users of MacOS X or Linux can connect using this sftp command, for instance:
+
+unix% sftp -o port=7500 myusername@ace-cbrain-1.cbrain.mcgill.ca
+
+Once your data files are uploaded, you need to register them into CBRAIN for them to be available for processing. 
 
 <a name="common_part_3" />
-
+ 
 #### Common part: Move Files from Temporary Storage SFTP Server to Data Provider
+
+At the very top of all CBRAIN pages is a link called 'Resources' which expands into a list. In that list, click 'Data Providers'. This will show a list of Data Providers you have access to. The two special Data Providers SFTP-1 and SFTP-2 will be listed and each will be provided with a 'Browse' link. Click the 'Browse' link, which will get you to one of these pages:
+
+![image](https://user-images.githubusercontent.com/115739667/221960793-abea36f5-b841-4bf7-86dc-0e628ce97d19.png)
+
 * Move Files from Temporary Storage SFTP Server to Data Provider
   * Click on "Resources", drop down menu to "Data Providers"
 [[/interface-guides/user-guides/images/go_to_dp.png]]
@@ -177,6 +186,27 @@ It is very convenient to use a graphical user interface SFTP Client as described
 [[/interface-guides/user-guides/images/register.png]]
   * Note that if you register a large number of files, this can take some time
 
+#### iii. Request for a Site Data Provider
+
+For users or groups that plan to shuffle really large amounts of data into CBRAIN, the previous two options might still be too cumbersome. A third option is available by contacting the CBRAIN admins to install your own Site Data Provider. The process is simple and only requires a standard LINUX or Mac OS X computer at your site. It can also be done entirely using a standard UNIX user account, root access is not necessary. The advantages of having your own Data Provider are:
+you can simply place files in a local directory and register them in CBRAIN without having to copy them anywhere else;
+CBRAIN tasks will fetch the files directly from your computer, and send back the results of running tasks directly there too
+Can be shared with other users/groups
+
+#### iiii. Create your private data provider
+
+Last but not least, you can configure a private data provider only accessible to you. To do so, please go to the [NeuroHub Storage](https://portal.cbrain.mcgill.ca/nh_storages) and follow those steps:
+Click on "Storage Configuration"
+Configure your private Data provider by completing the form on the page. That will allow to set up the connection to a directory located on a remote server or workstation
+Configuration of the SSH key on the host storage : A public SSH key needs to be added in an authorized_keys file on the host server. To do so, please copy paste the provided public SSH key in a text file named key.pub
+If you use the nano or pico text editor, please make sure to use the
+
+-w
+
+option to prevent the editor from splitting the line of the key. The SSH key must all be in a single long line
+Run the following command to add it to the authorized_keys file on the host :
+ssh-copy-id -f -i key.pub username@hostname
+If you prefer, you can also create directly a .ssh directory on your host server, add the authorized_key file in .ssh and copy the SSH key in that file without using the previous command line
 <a name="start_task" />
 
 ## 4. Start a task
