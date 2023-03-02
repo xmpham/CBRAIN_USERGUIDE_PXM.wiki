@@ -170,7 +170,11 @@ Once your data files are uploaded, you need to register them into CBRAIN for the
  
 #### Common part: Move Files from Temporary Storage SFTP Server to Data Provider
 
-At the very top of all CBRAIN pages is a link called 'Resources' which expands into a list. In that list, click 'Data Providers'. This will show a list of Data Providers you have access to. The two special Data Providers SFTP-1 and SFTP-2 will be listed and each will be provided with a 'Browse' link. Click the 'Browse' link, which will get you to one of these pages:
+At the very top of all CBRAIN pages is a link called 'Resources' which expands into a list. In that list, click 'Data Providers'. 
+
+![data provider](https://user-images.githubusercontent.com/115739667/222544801-b1314dff-75d0-4a54-9cad-7bbbbdc1cee6.png)
+
+This will show a list of Data Providers you have access to. The two special Data Providers SFTP-1 and SFTP-2 will be listed and each will be provided with a 'Browse' link. Click the 'Browse' link, which will get you to one of these pages:
 
 ![image](https://user-images.githubusercontent.com/115739667/221960793-abea36f5-b841-4bf7-86dc-0e628ce97d19.png)
 
