@@ -88,11 +88,15 @@ This guide explains how to carry out the steps of typical data workflow in the o
 [[/interface-guides/user-guides/images/login.png]]
 When you log on you are sent to a project summary page.  A project is a storage space unit for your files and tasks.  You can either open an existing project by clicking on it or create a new one.
 * Click on "Create Project"
-[[/interface-guides/user-guides/images/create_project.png]]
-  * After the new project has been created, a list of all projects are shown in "Button View".
-  * Projects are color coded according to whether each project is Personal (blue), Shared (green) or System (red).
+
+![image](https://user-images.githubusercontent.com/115739667/222529995-1020953a-9196-4755-a318-57250609eaeb.png)
+![image](https://user-images.githubusercontent.com/115739667/222529129-3ff83dae-ebfe-420f-8c1a-ff11796e8f6b.png)
+ 
+* After the new project has been created, a list of all projects are shown in "Button View".
+  * Projects are color coded according to whether each project is Personal (blue), Shared (green), Site (purple), Public (brown) or  All (white).
   * In this case, the "Example" we created is Personal (blue).
-[[/interface-guides/user-guides/images/new_project.png]]
+
+![image](https://user-images.githubusercontent.com/115739667/222528874-67d37bdf-e3b7-4fc7-a2d9-48c6ece416da.png)
 
 <a name="upload_files" />
 
@@ -109,11 +113,11 @@ If you only have a few files to upload, you may find it convenient to upload the
 * Click on project you created where you want files to go
 [[/interface-guides/user-guides/images/new_project.png]]
 * Click on "Upload File"
-[[/interface-guides/user-guides/images/click_upload.png]]
+![image](https://user-images.githubusercontent.com/115739667/222531369-ced896d9-6658-4203-b8de-7d15aa3698c9.png)
 * Select files to upload
 * You have the option of uploading zipped (archived) files and extracting them
 * There is a memory limit of 400 MB per file - if you exceed this, use SFTP server (go to section [3.2](#3.2))
-[[/interface-guides/user-guides/images/choose_file.png]]
+![image](https://user-images.githubusercontent.com/115739667/222532509-23171b6f-7346-4e37-b973-e3e1cb23c6a7.png)
 * Repeat upload procedure for each file
 * Continue until all files have been uploaded to project
 
