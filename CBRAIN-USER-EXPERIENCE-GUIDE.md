@@ -228,16 +228,13 @@ If you prefer, you can also create directly a .ssh directory on your host server
 * Select all the files you want to run a task on (2)
 [[/interface-guides/user-guides/images/select_files.png]]
 
-* Steps to Start Task:
-  * Click on "Launch Task"
-  * Click on drop down menu list to select a task
-  * Choose task version and server
+* Click on "Launch"
+* Select the Tool you want to run
+* Select Server & version from the drop down menu
 **Note**: Once you choose a server, you will get a message with approximate time that it might take to start running. You may choose to switch to a different server if the time estimate is too long.
 [[/interface-guides/user-guides/images/select_task.png]]
-  * Enter task parameters for "Diagnostics"
-  * You can select the Data Provider on which the result will be saved (1) in the "Task Control" section
-  * You can choose some parameters for your task in the "Task Parameters" section. You can click on "Help" (2) link in "Task Parameters" section of window, and there are "Help" links like this whenever you launch a task.
-  * Click "Start Diagnostics" (3)
+* Click "Launch _tool_"
+  
 [[/interface-guides/user-guides/images/launch_task.png]]
   * New task appears
 
