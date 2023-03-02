@@ -230,7 +230,7 @@ If you prefer, you can also create directly a .ssh directory on your host server
 
 * Click on "Launch"
 * Select the Tool you want to run
-* Select Server & version from the drop down menu
+* Select the Server & version of your choice from the drop down menu
 **Note**: Once you choose a server, you will get a message with approximate time that it might take to start running. You may choose to switch to a different server if the time estimate is too long.
 [[/interface-guides/user-guides/images/select_task.png]]
 * Click "Launch _tool_"
