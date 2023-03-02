@@ -12,11 +12,13 @@ CBRAIN is a simple user interface with no computer programming expertise require
 1. [Getting started](#get)
 2. [Create a project](#create_project)
 3. [Upload files](#upload_files)
-  1. [Upload files one by one using Web Browser](#3.1)
-  2. [Upload files all at once using  SFTP server](#3.2)
+    1. [Upload files one by one using Web Browser](#3.1)
+    2. [Upload files all at once using  SFTP server](#3.2)
        * [Method 1: Filezilla or another GUI SFTP Client](#method_3_1)
        * [Method 2: Command line](#method_3_2)
        * [Common part: Move Files from Temporary Storage SFTP Server to Data Provider](#common_part_3)
+    3. [Request for a Site Data Provider](#3.3)
+    4. [Create your private Data Provider](#3.4) 
 4. [Start a task](#start_task)
 5. [Check the progress of a task](#check_progress)
 6. [Viewing the output of a finished task](#viewing_output)
@@ -102,7 +104,9 @@ When you log on you are sent to a project summary page.  A project is a storage 
 
 ## 3. Upload files
 
-**Data Providers - Network Storage Space**: The files in CBRAIN are stored in a "Data Provider", which is network storage space for files on a computer. This could be on your own computer or on another computer you connect to using CBRAIN.
+As mentionned above, you will have 4 different ways to upload your files depending on the number or size of files you will need for your project that will be stored on one of CBRAIN data providers.
+
+**Data Providers - Network Storage Space**: The files in CBRAIN are stored in a "Data Provider", which is a network storage space for files on a computer. This could be on your own computer or on another computer you connect to using CBRAIN.
 
 <a name="3.1" />
 
