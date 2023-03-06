@@ -3,8 +3,7 @@
 
 ## Introduction
 
-This manual is intented to provide a friendly guide to walk with you every step of the way during your research journey by simplify the way to access, store, process and share data with your community through CBRAIN.
-CBRAIN, a web-based platform, has been developed by support from [CANARIE](http://www.canarie.ca), in professor [Alan Evans'](http://mcin-cnim.ca/people/alans-cv/) lab at [the McConnell Brain Imaging Centre](http://www.mcgill.ca/bic/research-0/ace-lab-evans) and the McGill Centre for Integrative Neuroscience ([MCIN](http://mcin-cnim.ca)), at [McGill University](http://www.mcgill.ca/).
+This manual is intended to provide a friendly guide to walk with you through every step of your research journey. CBRAIN will simplify ways to access, store, process and share data with your community. CBRAIN has been developed with support from [CANARIE](http://www.canarie.ca), in professor [Alan Evans'](http://mcin-cnim.ca/people/alans-cv/) lab at [the McConnell Brain Imaging Centre](http://www.mcgill.ca/bic/research-0/ace-lab-evans) and the McGill Centre for Integrative Neuroscience ([MCIN](http://mcin-cnim.ca)), at [McGill University](http://www.mcgill.ca/).
 CBRAIN is a simple user interface with no computer programming expertise required. All you need is a web browser (recent versions of Firefox, Safari or Chrome, Internet Explorer) without the need to install any specialized software.
 
 ## Table of contents
@@ -267,7 +266,7 @@ This will take you to the Tasks list, where you can see all of the tasks that yo
 ![image](https://user-images.githubusercontent.com/115739667/223223958-10227133-a798-4a63-a6d6-5a57c5dcf764.png)
 <a name="check_progress" />
 
-## 5. Status of a task
+## 5. Status task(s)
 
 * You can continuously check the Task page to monitor the status of your task(s)
 ![image](https://user-images.githubusercontent.com/115739667/223229497-742b868f-9a74-45f6-ba42-08aaafe9bf3c.png)
