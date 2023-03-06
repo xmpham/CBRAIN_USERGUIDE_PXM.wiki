@@ -250,11 +250,13 @@ Once the files are uploaded in the project of your interet, you will be able to 
 
 ![image](https://user-images.githubusercontent.com/115739667/223192051-6e84a00a-97e4-440d-8c09-b05779ca1695.png)
 
-This will take you to a page to set input options for the selected Tool. You will see the following sections:
-
-**Task Control **- This contains parameters that are used to control the running of the tool. You can select, for instance, where you would like results from your run to be stored. By default, this is set to the "Data provider of input files", which in our case is "MainStore", but you are able to save them anywhere in the ecosystem that you have access. You can also set the project to run the job in, which in our case is our user's project. Finally, you can add a brief description of the job, so that you can add notes particular to the task you are running for future reference.
-**Preset Management **- By default this section is hidden, and allows you to have preset configurations stored and recalled for future reference. This is an advanced feature and we will not be using it in this tutorial.
-Task Parameters - Finally, this is the section of the page that will allow you to set the input parameters for your task. This section will change depending on the tool that you run. 
+This will then take you to a page that will allow you to set input options for the selected **Tool**. 
+You will see the following sections:
+   * **Task Control** - This contains parameters that are used to control the running of the tool. 
+First, you have to select where you would like to save yours results.  By default, this is set to the data provider "MainStore", but you are able to save them anywhere in the ecosystem that you have access.  
+Then you will have to set the project to run the job. You can add a brief description of the job, as notes particular to the task you are running for future reference.
+   *  **Preset Management** - By default this section is hidden, and allows you to have preset configurations stored and recalled for future reference. 
+   *  **Task Parameters** - Finally, this is the section of the page that will allow you to set the input parameters for your task.  This section will change depending on the tool that you run. 
 
 ![image](https://user-images.githubusercontent.com/115739667/223193238-f85c3463-cf09-42a4-b87b-52d457eef8b4.png)
 
