@@ -3,15 +3,15 @@
 
 ## Introduction
 
-This manual provides an introduction to CBRAIN, a web-based platform for accessing, storing, processing and sharing data.
-CBRAIN has been developed by support from [CANARIE](http://www.canarie.ca), in professor [Alan Evans'](http://mcin-cnim.ca/people/alans-cv/) lab at [the McConnell Brain Imaging Centre](http://www.mcgill.ca/bic/research-0/ace-lab-evans) and the McGill Centre for Integrative Neuroscience ([MCIN](http://mcin-cnim.ca)), at [McGill University](http://www.mcgill.ca/).
+This manual is intented to provide a friendly guide to walk with you every step of the way during your research journey by simplify the way to access, store, process and share data with your community through CBRAIN.
+CBRAIN, a web-based platform, has been developed by support from [CANARIE](http://www.canarie.ca), in professor [Alan Evans'](http://mcin-cnim.ca/people/alans-cv/) lab at [the McConnell Brain Imaging Centre](http://www.mcgill.ca/bic/research-0/ace-lab-evans) and the McGill Centre for Integrative Neuroscience ([MCIN](http://mcin-cnim.ca)), at [McGill University](http://www.mcgill.ca/).
 CBRAIN is a simple user interface with no computer programming expertise required. All you need is a web browser (recent versions of Firefox, Safari or Chrome, Internet Explorer) without the need to install any specialized software.
 
 ## Table of contents
 
-1. [Getting started](#get)
+1. [Let's start!](#get)
 2. [Create a project](#create_project)
-3. [Upload files](#upload_files)
+3. [Transfer files](#upload_files)
     1. [Upload files one by one using Web Browser](#3.1)
     2. [Upload files all at once using  SFTP server](#3.2)
        * [Method 1: Filezilla or another GUI SFTP Client](#method_3_1)
