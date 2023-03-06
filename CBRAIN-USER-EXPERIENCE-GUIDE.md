@@ -349,6 +349,8 @@ Use commands to change to the right directory and download files:
 
 <a name="advanced_feature" />
 
+You can find a step by step tutorial process on how to create a project in CBRAIN by clicking [HERE](https://github.com/aces/cbrain/wiki/Tutorial-%231:-Getting-Started-with-the-CBRAIN-Portal)
+
 ## 8. Help and technical support
 
 **Methods for Getting Help**:
