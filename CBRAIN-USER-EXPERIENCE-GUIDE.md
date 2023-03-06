@@ -230,21 +230,34 @@ If you prefer, you can also create directly a .ssh directory on your host server
 
 ## 4. Start a task
 
+Once the files are uploaded in the project of your interet, you will be able to process the data by launching tasks in CBRAIN.
+
 * Select the project you created
 * Click on "Files" tab
-* If you don’t want to run a task on all of the files, one method to avoid having to click on each file individually is to search files by name (1), or create a custom filter.
+* Select the files needed for the task you are going to run. Please note you can search files by name, use the filters availalble to select the files,  for example by File type,  or create a custom filter.
 **Note**: that the filter will remain in effect until you clear it, so you may think that files are missing if you forget that it is there. If you want to remove the filter, click on "Clear" link next to "Active Filters".
-* Select all the files you want to run a task on (2)
-[[/interface-guides/user-guides/images/select_files.png]]
+* Select all the files you want to run a task on
+
+![image](https://user-images.githubusercontent.com/115739667/223187261-2e26d337-6cdb-4b2e-9ca5-b743ea9ce374.png)
 
 * Click on "Launch"
 * Select the Tool you want to run
 * Select the Server & version of your choice from the drop down menu
 **Note**: Once you choose a server, you will get a message with approximate time that it might take to start running. You may choose to switch to a different server if the time estimate is too long.
-[[/interface-guides/user-guides/images/select_task.png]]
+![image](https://user-images.githubusercontent.com/115739667/223189816-c02bcfe8-e7ae-48d5-8fe1-f83144e4544f.png)
+
 * Click "Launch _tool_"
-  
-[[/interface-guides/user-guides/images/launch_task.png]]
+
+![image](https://user-images.githubusercontent.com/115739667/223192051-6e84a00a-97e4-440d-8c09-b05779ca1695.png)
+
+This will take you to a page to set input options for the selected Tool. You will see the following sections:
+
+**Task Control **- This contains parameters that are used to control the running of the tool. You can select, for instance, where you would like results from your run to be stored. By default, this is set to the "Data provider of input files", which in our case is "MainStore", but you are able to save them anywhere in the ecosystem that you have access. You can also set the project to run the job in, which in our case is our user's project. Finally, you can add a brief description of the job, so that you can add notes particular to the task you are running for future reference.
+**Preset Management **- By default this section is hidden, and allows you to have preset configurations stored and recalled for future reference. This is an advanced feature and we will not be using it in this tutorial.
+Task Parameters - Finally, this is the section of the page that will allow you to set the input parameters for your task. This section will change depending on the tool that you run. 
+
+![image](https://user-images.githubusercontent.com/115739667/223193238-f85c3463-cf09-42a4-b87b-52d457eef8b4.png)
+
   * New task appears
 
 <a name="check_progress" />
