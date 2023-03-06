@@ -86,6 +86,11 @@ This guide explains how to carry out the steps of typical data workflow in the o
 <a name="create_project" />
 
 ## 2. Create a project
+
+Please follow the steps below to learn how to create a project.
+
+Within a project you can upload and analyze data, as well as invite other researchers to collaborate with you on your data. A project can either be publicly available or private.
+
 * Login in to [CBRAIN](https://portal.cbrain.mcgill.ca/)
 [[/interface-guides/user-guides/images/login.png]]
 When you log on you are sent to a project summary page.  A project is a storage space unit for your files and tasks.  You can either open an existing project by clicking on it or create a new one.
@@ -104,7 +109,7 @@ When you log on you are sent to a project summary page.  A project is a storage 
 
 ## 3. Upload files
 
-As mentionned above, you will have 4 different ways to upload your files depending on the number or size of files you will need for your project that will be stored on one of CBRAIN data providers.
+As mentionned previously, you will have 4 different ways to upload your files depending on the number or size of files you need for your project that will be stored on one of CBRAIN data providers.
 
 **Data Providers - Network Storage Space**: The files in CBRAIN are stored in a "Data Provider", which is a network storage space for files on a computer. This could be on your own computer or on another computer you connect to using CBRAIN.
 
@@ -322,13 +327,13 @@ Drag/drop files from SFTP-Brainstorm to your computer
 
 Use commands to change to the right directory and download files:
 * cd < directory_name_to_download_files >
-* sftp -o port=XXX cbrainuser@xxx.xx (See your service administrator)
+* sftp -o port=7500 myusername@ace-cbrain-1.cbrain.mcgill.ca 
 * get -r *
 
 **Note**: depending on your system, you may get an error message if you try to download files that haven’t been archived using get -r *. If this is the case,  go to "File Management", and click on
 "(Un)Archive" to archive files. This is a toggle switch, meaning that if a file is unarchived it will archive it, and vice versa. Once archived, copy it to the SFTP server. Then do the following:
 * cd < directory_name_to_download_files >
-* sftp -o port=XXX cbrainuser@xxx.xx (See your service administrator)
+* sftp -o port=7500 myusername@ace-cbrain-1.cbrain.mcgill.ca
 * get */*.tar.gz
 
 <a name="common_part_7" />
@@ -344,13 +349,7 @@ Use commands to change to the right directory and download files:
 
 <a name="advanced_feature" />
 
-## 8. Optional advanced feature of CBRAIN
-
-**Data Provider Configured on User’s Computer**": This manual describes two different options for uploading/downloading files, either using the web browser or SFTP Server. There is in fact a third option for advanced users, which is to use a Data Provider on your own computer, which makes it easier to transfer files. If you wish to use this option, see your service administrator
-
-<a name="help" />
-
-## 9. Help and technical support
+## 8. Help and technical support
 
 **Methods for Getting Help**:
 * There are "Help" buttons at many places on the on-line system.
