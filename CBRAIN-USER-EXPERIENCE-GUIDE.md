@@ -260,25 +260,22 @@ Then you will have to set the **project** to run the job. You can add a brief de
 
 Click on the start button at the bottom of the page and the processing will START!
 
-  * New task appears
+  * New task processing
 
 This will take you to the Tasks list, where you can see all of the tasks that you have started, are currently running, or have completed in the past. The task list is where you will get all the informations of your Tasks such as the execution server, the status, the time submitted, the last update etc..
 
 ![image](https://user-images.githubusercontent.com/115739667/223223958-10227133-a798-4a63-a6d6-5a57c5dcf764.png)
 <a name="check_progress" />
 
-## 5. Check the progress of a task
+## 5. Status of a task
 
-* Check back later to see if task completed
-[[/interface-guides/user-guides/images/completed_task.png]]
-* **Troubleshooting Tip - Check the Log Information**: As a task is running log information is generated. If there are red error messages and the task did not complete, check the log information to see what happened.
-  * Steps for Accessing the Log Information:
-    * Click on "Projects" menu, and then the name of project
-[[/interface-guides/user-guides/images/go_to_project.png]]
-    * Click the "Tasks" tab
-[[/interface-guides/user-guides/images/go_to_tasks.png]]
-    * Click on "Diagnostics" (name of task) to show log information
-[[/interface-guides/user-guides/images/go_to_task.png]]
+* You can continuously check the Task page to monitor the status of your task(s)
+![image](https://user-images.githubusercontent.com/115739667/223229497-742b868f-9a74-45f6-ba42-08aaafe9bf3c.png)
+
+![image](https://user-images.githubusercontent.com/115739667/223230228-5e4532e8-74b6-4124-8b0b-3e84cb2b45f1.png)
+
+* **Troubleshooting errors - Check the Log Information**: As a task is running log information is generated. If there are red error messages and the task did not complete,  click on the task name to check the log information to see what happened.
+![image](https://user-images.githubusercontent.com/115739667/223230970-69f7445e-5df4-41b2-961f-355484441d49.png)
     * Scroll down to see log information - the following is an example of part of the log (not all lines are shown).
 [[/interface-guides/user-guides/images/processing_log.png]]
 
