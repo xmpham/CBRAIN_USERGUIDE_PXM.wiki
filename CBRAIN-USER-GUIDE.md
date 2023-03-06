@@ -39,7 +39,7 @@ CBRAIN is a simple user interface with no computer programming expertise require
 
 #### i. Get an account
 
-First and foremost, to request an account please follow the steps below:
+First and foremost, please follow the steps below to request an account:
 
 1. Go to [www.neurohub.ca](https://neurohub.ca/)  
 2. Click on “**Portal**” in the upper right corner 
