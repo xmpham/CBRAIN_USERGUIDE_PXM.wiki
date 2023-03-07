@@ -55,7 +55,7 @@ First and foremost, please follow the steps below to request an account:
 
 After completing these steps, everything necessary should be set up and you should be ready to explore CBRAIN!  
 
-Once successfully registered, you can access the portal [here](https://portal.neurohub.ca).
+Once successfully registered, you can access the portal [HERE](https://portal.neurohub.ca).
 
 <a name="workflow" />
 
@@ -107,21 +107,19 @@ When you log on you are sent to a project summary page.  A project is a storage 
 
 ## 3. Upload files
 
-As mentioned previously, you will have 4 different ways to upload your files depending on the number or size of files you need for your project that will be stored on one of CBRAIN data providers.
+As mentioned, you will have 4 different ways to upload your files depending on the number or size of files you need for your project that will be stored on one of CBRAIN data providers.
 
 **Data Providers - Network Storage Space**: The files in CBRAIN are stored in a "Data Provider", which is a network storage space for files on a computer. This could be on your own computer or on another computer you connect to using CBRAIN.
 
 <a name="3.1" />
 
-<img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50">
-_Note you can not upload a file with a name already been used, you will get an error message advising the same._
+<img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50"> _Note: you can not upload a file with a name already in use, you will get an error message advising the same._
 
 #### i. Upload files one by one using Web Browser
 
 If you only have a few files to upload, you may find it convenient to upload them one by one:
 
 * Click on the project you created where you want files to go
-[[/interface-guides/user-guides/images/new_project.png]]
 * Click on "Upload File"
 ![image](https://user-images.githubusercontent.com/115739667/222531369-ced896d9-6658-4203-b8de-7d15aa3698c9.png)
 * Select files to upload
@@ -180,7 +178,7 @@ Once your data files are uploaded, you need to register them into CBRAIN for the
  
 #### Common part: Move Files from Temporary Storage SFTP Server to Data Provider
 
-At the very top of all CBRAIN pages is a link called 'Resources' which expands into a list. In that list, click 'Data Providers'. 
+At the very top of all CBRAIN pages is a link called _Resources_ which expands into a list. In that list, click 'Data Providers'. 
 
 ![data provider](https://user-images.githubusercontent.com/115739667/222544801-b1314dff-75d0-4a54-9cad-7bbbbdc1cee6.png)
 
@@ -278,16 +276,12 @@ This will take you to the Tasks list, where you can see all of the tasks that yo
 * **Troubleshooting errors - Check the Log Information**: As a task is running, the log information is generated. If there are red error messages and the task did not complete,  click on the task name to check the log information to see what happened.
 ![image](https://user-images.githubusercontent.com/115739667/223230970-69f7445e-5df4-41b2-961f-355484441d49.png)
     * Scroll down to see log information - the following is an example of part of the log (not all lines are shown).
-[[/interface-guides/user-guides/images/processing_log.png]]
+![image](https://user-images.githubusercontent.com/115739667/223544494-f4b995ad-83bf-49ab-9927-28f8dce3d01e.png)
 
-<img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50">  **Trigger Error Recovery**: Usually if a task doesn’t complete, the issue is related to problems with the input files, but occasionally the task may stop because of a server error. If this occurs, one option you have is to restart the task using "Trigger Error Recovery". If this does not resolve the issue, the problem is likely with the input files.
-  * Steps for Trigger Error Recovery:
-    * Click on "Projects" menu, then name of project.
-    * Click on "Tasks" tab, then check box to select failed task.
-    * Click on "For Failed Tasks", then "Trigger Error Recovery"
-[[/interface-guides/user-guides/images/trigger_error_recovery.png]]
+<img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50">  **Retry failed** Usually if a task doesn’t complete, the issue is related to problems with the input files, but occasionally the task may stop because of a server error. If this occurs, one option you have is to restart the task by cliking on _Retry failed_. If this does not resolve the issue, the problem is likely with the input files.**
+![image](https://user-images.githubusercontent.com/115739667/223545962-798b6ca5-b384-47d6-ae9c-a68397eafe40.png)
 
-<a name="viewing_output" />
+**<a name="viewing_output" />**
 
 ## 6. Task result: the output
 
@@ -309,7 +303,7 @@ Follow the same procedure you used for uploading files but in reverse (See Secti
 * Click on "Projects" menu, then click on name of project
 * Click on "Files" and check box next to file you want to download
 [[/interface-guides/user-guides/images/file_to_download.png]]
-* Click on "File Management" (1)
+* Click on "File Management" (1)*
 * Enter the name for downloaded file (2)
 * Click on "Download Files" (3) - file will download to Downloads folder on your computer
 [[/interface-guides/user-guides/images/download_files.png]]
@@ -332,7 +326,7 @@ Follow the same procedure you used for uploading files but in reverse (See Secti
 
 * Open Filezilla (or other) application
 * Use same SFTP settings as before (section (#3.2)), but transfer files in the opposite direction
-Drag/drop files from SFTP-Brainstorm to your computer
+*Drag/drop files from SFTP-Brainstorm to your computer
 
 <a name="method_7_2" />
 
@@ -344,7 +338,7 @@ Use commands to change to the right directory and download files:
 * get -r *
 
 **Note**: depending on your system, you may get an error message if you try to download files that haven’t been archived using get -r *. If this is the case,  go to "File Management", and click on
-"(Un)Archive" to archive files. This is a toggle switch, meaning that if a file is unarchived it will archive it, and vice versa. Once archived, copy it to the SFTP server. Then do the following:
+**"(Un)Archive" to archive files. This is a toggle switch, meaning that if a file is unarchived it will archive it, and vice versa. Once archived, copy it to the SFTP server. Then do the following:
 * cd < directory_name_to_download_files >
 * sftp -o port=7500 myusername@ace-cbrain-1.cbrain.mcgill.ca
 * get */*.tar.gz
@@ -362,16 +356,14 @@ Use commands to change to the right directory and download files:
 
 <a name="advanced_feature" />
 
-You can find a step by step tutorial process on how to create a project in CBRAIN by clicking [HERE](https://github.com/aces/cbrain/wiki/Tutorial-%231:-Getting-Started-with-the-CBRAIN-Portal)
-
 ## 8. Help and technical support
 
 **Methods for Getting Help**:
 * There are "Help" buttons at many places on the on-line system.
-* For descriptions of different tools and their parameters, go to "Resources" menu and click on "Tools".
-* There is a "Help" screen for a particular task, whenever you launch a new task.
-* If you have any questions about using CBRAIN or comments on this guide, you can email support:
-cbrain-support.mni at mcgill.ca.
+*** For descriptions of different tools and their parameters, go to "Resources" menu and click on "Tools".
+*** There is a "Help" screen for a particular task, whenever you launch a new task.
+*** If you have any questions about using CBRAIN or comments on this guide, you can email support:
+**cbrain-support.mni@mcgill.ca.**
 
 <a name="citation" />
 
