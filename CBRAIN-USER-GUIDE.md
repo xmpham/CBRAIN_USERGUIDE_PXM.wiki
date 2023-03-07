@@ -113,8 +113,8 @@ As mentioned previously, you will have 4 different ways to upload your files dep
 
 <a name="3.1" />
 
-<img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50"> 
-Please note that you can not upload a file whose name has already been used, you will get an error message advising the same.
+<img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50">
+_Note you can not upload a file with a name already been used, you will get an error message advising the same._
 
 #### i. Upload files one by one using Web Browser
 
@@ -236,7 +236,7 @@ Once the files are uploaded in the project of your interet, you will be able to 
 * Select the project you created
 * Click on "Files" tab
 * Select the files needed for the task you are going to run. Please note you can search files by name, use the filters availalble to select the files,  for example by File type,  or create a custom filter.
-**Note**: that the filter will remain in effect until you clear it, so you may think that files are missing if you forget that it is there. If you want to remove the filter, click on "Clear" link next to "Active Filters".
+**Note**: The filter will remain in effect until you clear it, so you may think that files are missing if you forget that it is there. If you want to remove the filter, click on "Clear" link next to "Active Filters".
 * Select all the files you want to run a task on
 
 ![image](https://user-images.githubusercontent.com/115739667/223187261-2e26d337-6cdb-4b2e-9ca5-b743ea9ce374.png)
@@ -280,7 +280,7 @@ This will take you to the Tasks list, where you can see all of the tasks that yo
     * Scroll down to see log information - the following is an example of part of the log (not all lines are shown).
 [[/interface-guides/user-guides/images/processing_log.png]]
 
-* **Troubleshooting Tip - Trigger Error Recovery**: Usually if a task doesn’t complete, the issue is related to problems with the input files, but occasionally the task may stop because of a server error. If this occurs, one option you have is to restart the task using "Trigger Error Recovery". If this does not resolve the issue, the problem is likely with the input files.
+<img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50">  **Trigger Error Recovery**: Usually if a task doesn’t complete, the issue is related to problems with the input files, but occasionally the task may stop because of a server error. If this occurs, one option you have is to restart the task using "Trigger Error Recovery". If this does not resolve the issue, the problem is likely with the input files.
   * Steps for Trigger Error Recovery:
     * Click on "Projects" menu, then name of project.
     * Click on "Tasks" tab, then check box to select failed task.
@@ -292,13 +292,10 @@ This will take you to the Tasks list, where you can see all of the tasks that yo
 ## 6. Task result: the output
 
 * Click on the task name to open it
-[[/interface-guides/user-guides/images/go_to_task.png]]
-* Go to the section "Parameters"
-* Click on the link after "Report"
-[[/interface-guides/user-guides/images/go_to_output.png]]
-* Click on "Show Displayable Content"
-[[/interface-guides/user-guides/images/show_content.png]]
+![image](https://user-images.githubusercontent.com/115739667/223525572-bab49dda-5d36-4b8e-80d4-33003fa2c9ed.png)
 
+* The ouptput results will show up on the page
+![image](https://user-images.githubusercontent.com/115739667/223526153-38576e78-4631-4b32-b55a-9b957daf69a2.png)
 <a name="downloading_output" />
 
 ## 7. Downloading processed output files from finished task
