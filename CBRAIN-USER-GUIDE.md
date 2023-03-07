@@ -113,7 +113,8 @@ As mentioned previously, you will have 4 different ways to upload your files dep
 
 <a name="3.1" />
 
-<img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50"> _Please note that you can not upload a file whose name has already been used, you will get an error message advising the same. _
+<img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50"> 
+Please note that you can not upload a file whose name has already been used, you will get an error message advising the same.
 
 #### i. Upload files one by one using Web Browser
 
