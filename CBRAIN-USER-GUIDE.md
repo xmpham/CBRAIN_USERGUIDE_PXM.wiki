@@ -292,6 +292,8 @@ This will take you to the Tasks list, where you can see all of the tasks that yo
 ![image](https://user-images.githubusercontent.com/115739667/223526153-38576e78-4631-4b32-b55a-9b957daf69a2.png)
 <a name="downloading_output" />
 
+`add section volume /surface viewer`
+
 ## 7. Download output files
 
 If needed, you have the option to download your outputs.
