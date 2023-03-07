@@ -18,9 +18,9 @@ CBRAIN is a simple user interface with no computer programming expertise require
        * [Common part: Move Files from Temporary Storage SFTP Server to Data Provider](#common_part_3)
     3. [Request for a Site Data Provider](#3.3)
     4. [Create your private Data Provider](#3.4) 
-4. [Start a task](#start_task)
-5. [Check the progress of a task](#check_progress)
-6. [Viewing the output of a finished task](#viewing_output)
+4. [Launch Task](#start_task)
+5. [Task Status](#check_progress)
+6. [Task Result: the output](#viewing_output)
 7. [Downloading processed output files form finished task](#downloading_output)
    1. [Download files one by one using Web Browser](#7.1)
    2. [Download files all at once using SFTP Server](#7.2)
@@ -50,7 +50,7 @@ First and foremost, please follow the steps below to request an account:
 6. Fill in the registration form using your institutional email address and click on “**REQUEST AN ACCOUNT**”: ![](img/register.png)  
 7. You will receive an email; click on the link to confirm your email address  
 8. Wait until you receive the approval of your account via email  
-9. You will receive your username and your temporary password to login. Click on the link and log in to the [CBRAIN](http://www.cbrain.ca/) component of NeuroHub and change your temporary password:
+9. You will receive your username and your temporary password to log in. Click on the link and log in to the [CBRAIN](http://www.cbrain.ca/) component of NeuroHub and change your temporary password:
 ![](img/cbrain_login2.png) 
 
 After completing these steps, everything necessary should be set up and you should be ready to explore CBRAIN!  
@@ -66,7 +66,7 @@ When running your task(s) in CBRAIN, the typical data workflow will be the follo
 * Upload your files 
 * Launch a task (e.g. "Diagnostics") on your file(s)
 * Examine your processed output files 
-* Download (if needed) or view on the browser your output files
+* Download (if needed) or view on browser your output files
 
 <a name="uploading_downloading" />
 
@@ -88,18 +88,17 @@ This guide explains how to carry out the steps of typical data workflow in the o
 
 Please follow the steps below to learn how to create a project.
 
-Within a project you can upload and analyze data, as well as invite other researchers to collaborate with you on your data. A project can either be publicly available or private.
+Within a project, you can upload and analyze data, as well as invite other researchers to collaborate with you on your data. A project can either be publicly available or private.
 
-* Login in to [CBRAIN](https://portal.cbrain.mcgill.ca/)
-[[/interface-guides/user-guides/images/login.png]]
+* Log in to [CBRAIN](https://portal.cbrain.mcgill.ca/)
 When you log on you are sent to a project summary page.  A project is a storage space unit for your files and tasks.  You can either open an existing project by clicking on it or create a new one.
 * Click on "Create Project"
 
 ![image](https://user-images.githubusercontent.com/115739667/222529995-1020953a-9196-4755-a318-57250609eaeb.png)
 ![image](https://user-images.githubusercontent.com/115739667/222529129-3ff83dae-ebfe-420f-8c1a-ff11796e8f6b.png)
  
-* After the new project has been created, a list of all projects are shown in "Button View".
-  * Projects are color coded according to whether each project is Personal (blue), Shared (green), Site (purple), Public (brown) or  All (white).
+* After the new project has been created, a list of all projects is shown in "Button View".
+  * Projects are colour coded according to whether each project is Personal (blue), Shared (green), Site (purple), Public (brown) or  All (white).
   * In this case, the "Example" we created is Personal (blue).
 
 ![image](https://user-images.githubusercontent.com/115739667/222528874-67d37bdf-e3b7-4fc7-a2d9-48c6ece416da.png)
@@ -108,17 +107,19 @@ When you log on you are sent to a project summary page.  A project is a storage 
 
 ## 3. Upload files
 
-As mentionned previously, you will have 4 different ways to upload your files depending on the number or size of files you need for your project that will be stored on one of CBRAIN data providers.
+As mentioned previously, you will have 4 different ways to upload your files depending on the number or size of files you need for your project that will be stored on one of CBRAIN data providers.
 
 **Data Providers - Network Storage Space**: The files in CBRAIN are stored in a "Data Provider", which is a network storage space for files on a computer. This could be on your own computer or on another computer you connect to using CBRAIN.
 
 <a name="3.1" />
 
+<img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50"> _Please note that you can not upload a file whose name has already been used, you will get an error message advising the same. _
+
 #### i. Upload files one by one using Web Browser
 
 If you only have a few files to upload, you may find it convenient to upload them one by one:
 
-* Click on project you created where you want files to go
+* Click on the project you created where you want files to go
 [[/interface-guides/user-guides/images/new_project.png]]
 * Click on "Upload File"
 ![image](https://user-images.githubusercontent.com/115739667/222531369-ced896d9-6658-4203-b8de-7d15aa3698c9.png)
@@ -126,8 +127,8 @@ If you only have a few files to upload, you may find it convenient to upload the
 * You have the option of uploading zipped (archived) files and extracting them
 * There is a memory limit of 400 MB per file - if you exceed this, use SFTP server (go to section [3.2](#3.2))
 ![image](https://user-images.githubusercontent.com/115739667/222532509-23171b6f-7346-4e37-b973-e3e1cb23c6a7.png)
-* Repeat upload procedure for each file
-* Continue until all files have been uploaded to project
+* Repeat the upload procedure for each file
+* Continue until all files have been uploaded to the project
 
 <a name="3.2" />
 
@@ -227,7 +228,7 @@ ssh-copy-id -f -i key.pub username@hostname
 If you prefer, you can also create directly a .ssh directory on your host server, add the authorized_key file in .ssh and copy the SSH key in that file without using the previous command line
 <a name="start_task" />
 
-## 4. Start a task
+## 4. Launch Task 
 
 Once the files are uploaded in the project of your interet, you will be able to process the data by launching tasks in CBRAIN.
 
@@ -266,19 +267,19 @@ This will take you to the Tasks list, where you can see all of the tasks that yo
 ![image](https://user-images.githubusercontent.com/115739667/223223958-10227133-a798-4a63-a6d6-5a57c5dcf764.png)
 <a name="check_progress" />
 
-## 5. Status task(s)
+## 5. Task Status
 
 * You can continuously check the Task page to monitor the status of your task(s)
 ![image](https://user-images.githubusercontent.com/115739667/223229497-742b868f-9a74-45f6-ba42-08aaafe9bf3c.png)
 
 ![image](https://user-images.githubusercontent.com/115739667/223230228-5e4532e8-74b6-4124-8b0b-3e84cb2b45f1.png)
 
-* **Troubleshooting errors - Check the Log Information**: As a task is running log information is generated. If there are red error messages and the task did not complete,  click on the task name to check the log information to see what happened.
+* **Troubleshooting errors - Check the Log Information**: As a task is running, the log information is generated. If there are red error messages and the task did not complete,  click on the task name to check the log information to see what happened.
 ![image](https://user-images.githubusercontent.com/115739667/223230970-69f7445e-5df4-41b2-961f-355484441d49.png)
     * Scroll down to see log information - the following is an example of part of the log (not all lines are shown).
 [[/interface-guides/user-guides/images/processing_log.png]]
 
-* **Another Troubleshooting Tip - Trigger Error Recovery**: Usually if a task doesn’t complete, the issue is related to problems with the input files, but occasionally the task may stop because of a server error. If this occurs, one option you have is to restart the task using "Trigger Error Recovery". If this does not resolve the issue, the problem is likely with the input files.
+* **Troubleshooting Tip - Trigger Error Recovery**: Usually if a task doesn’t complete, the issue is related to problems with the input files, but occasionally the task may stop because of a server error. If this occurs, one option you have is to restart the task using "Trigger Error Recovery". If this does not resolve the issue, the problem is likely with the input files.
   * Steps for Trigger Error Recovery:
     * Click on "Projects" menu, then name of project.
     * Click on "Tasks" tab, then check box to select failed task.
@@ -287,9 +288,9 @@ This will take you to the Tasks list, where you can see all of the tasks that yo
 
 <a name="viewing_output" />
 
-## 6. Viewing the output of a finished task
+## 6. Task result: the output
 
-* Click on "Diagnostics" (name of task)
+* Click on the task name to open it
 [[/interface-guides/user-guides/images/go_to_task.png]]
 * Go to the section "Parameters"
 * Click on the link after "Report"
