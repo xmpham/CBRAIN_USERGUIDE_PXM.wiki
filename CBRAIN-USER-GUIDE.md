@@ -21,7 +21,7 @@ CBRAIN is a simple user interface with no computer programming expertise require
 4. [Launch Task](#start_task)
 5. [Task Status](#check_progress)
 6. [Task Result: the output](#viewing_output)
-7. [Downloading processed output files form finished task](#downloading_output)
+7. [Download output files ](#downloading_output)
    1. [Download files one by one using Web Browser](#7.1)
    2. [Download files all at once using SFTP Server](#7.2)
        * [Method 1: Filezilla or other GUI interface SFTP client](#method_7_1)
@@ -292,9 +292,10 @@ This will take you to the Tasks list, where you can see all of the tasks that yo
 ![image](https://user-images.githubusercontent.com/115739667/223526153-38576e78-4631-4b32-b55a-9b957daf69a2.png)
 <a name="downloading_output" />
 
-## 7. Downloading processed output files from finished task
+## 7. Download output files
 
-Follow the same procedure you used for uploading files but in reverse (See Section [3](#upload_files) ). You may find it convenient to download files one by one if you just have a few files (Section [7.1](#7.1)), or if you have many files, to download them all at once (Section [7.2](#7.2)).
+If needed, you have the option to download your outputs.
+The same way you did to upload your files, you can follow the same procedure described in Section [3](#upload_files) ). You will be able  to download files one by one if you just have a few files (Section [7.1](#7.1)), or if you have many files, to download them all at once (Section [7.2](#7.2)).
 
 <a name="7.1" />
 
