@@ -279,7 +279,7 @@ This will take you to the Tasks list, where you can see all of the tasks that yo
    * Scroll down to see log information - the following is an example of part of the log (not all lines are shown).
 ![image](https://user-images.githubusercontent.com/115739667/223544494-f4b995ad-83bf-49ab-9927-28f8dce3d01e.png)
 
-<img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50"> **Trigger Error Recovery/ Retry failed** Usually if a task doesn’t complete, the issue is related to problems with the input files, but occasionally the task may stop because of a server error. If this occurs, you have the possibility to restart the task either from the task itself or from the project page:
+<img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50"> **Trigger Error Recovery/ Retry failed** If a task fails, you can try to recover the error from the task itself or from the project page:
  * Steps for Trigger Error Recovery:
     * Click on "Projects" menu, then name of project.
     * Click on "Tasks" tab, then check box to select failed task.
