@@ -1,10 +1,10 @@
+# **Welcome to the CBRAIN User Guide!**
 
 This manual is intended to provide a friendly guide to walk with you through every step of your research journey. CBRAIN will simplify ways to access, store, process and share data with your community. CBRAIN has been developed with support from [CANARIE](http://www.canarie.ca), in professor [Alan Evans'](http://mcin-cnim.ca/people/alans-cv/) lab at [the McConnell Brain Imaging Centre](http://www.mcgill.ca/bic/research-0/ace-lab-evans) and the McGill Centre for Integrative Neuroscience ([MCIN](http://mcin-cnim.ca)), at [McGill University](http://www.mcgill.ca/).
 CBRAIN is a simple user interface with no computer programming expertise required. All you need is a web browser (recent versions of Firefox, Safari or Chrome, Internet Explorer) without the need to install any specialized software.
 
 ## Table of contents
-
-1. [Let's start!](1.0.Let's_start!)
+####1. [Let's start!](1.0.Let's_start!)
 2. [Create a project](2.0.create_a_project)
 3. [Transfer files](#upload_files)
     1. [Upload files one by one using Web Browser](#3.1)
