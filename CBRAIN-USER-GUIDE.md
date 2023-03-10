@@ -8,8 +8,8 @@ CBRAIN is a simple user interface with no computer programming expertise require
 
 ## Table of contents
 
-1. [Let's start!](#get)
-2. [Create a project](#create_project)
+1. [Let's start!](1.0.Let's_start!)
+2. [Create a project](2.0.create_a_project)
 3. [Transfer files](#upload_files)
     1. [Upload files one by one using Web Browser](#3.1)
     2. [Upload files all at once using  SFTP server](#3.2)
