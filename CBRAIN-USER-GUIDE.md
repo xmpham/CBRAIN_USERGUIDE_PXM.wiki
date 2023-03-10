@@ -39,7 +39,7 @@ CBRAIN is a simple user interface with no computer programming expertise require
 
 #### i. Get an account
 
-First and foremost, please follow the steps below to request an account:
+First and foremost,  you will have to get an account! To do so, please follow the steps below to request an account:
 
 1. Go to [www.neurohub.ca](https://neurohub.ca/)  
 2. Click on “**Portal**” in the upper right corner 
@@ -53,7 +53,7 @@ First and foremost, please follow the steps below to request an account:
 9. You will receive your username and your temporary password to log in. Click on the link and log in to the [CBRAIN](http://www.cbrain.ca/) component of NeuroHub and change your temporary password:
 ![](img/cbrain_login2.png) 
 
-After completing these steps, everything necessary should be set up and you should be ready to explore CBRAIN!  
+After completing these steps, everything necessary should be set up and you will be ready to explore CBRAIN!  
 
 Once successfully registered, you can access the portal [HERE](https://portal.neurohub.ca).
 
@@ -66,7 +66,7 @@ When running your task(s) in CBRAIN, the typical data workflow will be the follo
 * Upload your files 
 * Launch a task (e.g. "Diagnostics") on your file(s)
 * Examine your processed output files 
-* Download (if needed) or view on browser your output files
+* Download or view directly your output files on the browser 
 
 <a name="uploading_downloading" />
 
@@ -86,12 +86,10 @@ This guide explains how to carry out the steps of typical data workflow in the o
 
 ## 2. Create a project
 
-Please follow the steps below to learn how to create a project.
-
-Within a project, you can upload and analyze data, as well as invite other researchers to collaborate with you on your data. A project can either be publicly available or private.
+Within a project, you can upload and analyze data, as well as invite other researchers to collaborate with you on your data. A project can either be publicly available or private. Please follow the steps below to learn how to create a project.
 
 * Log in to [CBRAIN](https://portal.cbrain.mcgill.ca/)
-When you log on you are sent to a project summary page.  A project is a storage space unit for your files and tasks.  You can either open an existing project by clicking on it or create a new one.
+When you log in you are sent to the project summary page.  A project is a storage space unit for your files and tasks.  You can either open an existing project by clicking on it or create a new one.
 * Click on "Create Project"
 
 ![image](https://user-images.githubusercontent.com/115739667/222529995-1020953a-9196-4755-a318-57250609eaeb.png)
@@ -107,7 +105,7 @@ When you log on you are sent to a project summary page.  A project is a storage 
 
 ## 3. Upload files
 
-As mentioned, you will have 4 different ways to upload your files depending on the number or size of files you need for your project that will be stored on one of CBRAIN data providers.
+As mentioned before, you have 4 different ways to upload your files depending on the number or size of files you need for your project that will be stored on one of CBRAIN's data providers.
 
 **Data Providers - Network Storage Space**: The files in CBRAIN are stored in a "Data Provider", which is a network storage space for files on a computer. This could be on your own computer or on another computer you connect to using CBRAIN.
 
@@ -117,7 +115,7 @@ As mentioned, you will have 4 different ways to upload your files depending on t
 
 #### i. Upload files one by one using Web Browser
 
-If you only have a few files to upload, you may find it convenient to upload them one by one:
+If you only have a few files to upload, you may simply upload them one by one:
 
 * Click on the project you created where you want files to go
 * Click on "Upload File"
@@ -155,6 +153,7 @@ If you are using Mac, Windows or Linux/Unix Operating systems, we recommend that
 * Under "Advanced" tab in "Site Manager"
     * Select "Bypass proxy"
     * Click connect
+
 ![image](https://user-images.githubusercontent.com/115739667/220480672-42631307-22a7-41b4-bbe3-e148b6a5066b.png)
   * Files on your local computer are listed on the left
   * Files on the remote computer are listed on the right
@@ -172,7 +171,7 @@ Command-line users of MacOS X or Linux can connect using this sftp command, for 
 
 unix% sftp -o port=7500 myusername@ace-cbrain-1.cbrain.mcgill.ca
 
-Once your data files are uploaded, you need to register them into CBRAIN for them to be available for processing. 
+Once your data files are uploaded, you need to register them into CBRAIN to be available for processing. 
 
 <a name="common_part_3" />
  
