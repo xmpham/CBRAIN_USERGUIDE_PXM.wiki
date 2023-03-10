@@ -27,7 +27,10 @@ CBRAIN is a simple user interface with no computer programming expertise require
        * [Method 1: Filezilla or other GUI interface SFTP client](#method_7_1)
        * [Method 2: Command line SFTP](#method_7_2)
        * [Common part: Delete your data from the temporary storage SFTP Server](#common_part_7)
-8. [Optional advanced feature of CBRAIN](#advanced_feature)
+8. [Available Tools and Datasets](#Available_Tools_data)
+   1. Available Datasets
+   2. Available Tools
+
 9. [Help and technical support](#help)
 10. [Citation](#citation)
 
@@ -385,10 +388,31 @@ Use commands to change to the right directory and download files:
 * Check boxes for all files that you want to delete and click "Delete Files"
 [[/interface-guides/user-guides/images/delete_files.png]]
 
-<a name="advanced_feature" />
+<a name="Available_Tools_data" />
 
-## 8. Help and technical support
+## 8. Available Tools and Datasets 
 
+An overview of all available tools and datasets offered by CBRAIN can be found [here](https://portal.cbrain.mcgill.ca/available).
+
+# Available Datasets
+
+Please notet that not all of Datasets are available to all users and will depend if the dataset is open or with controlled access as established by the ethics and data governance associated with the data collection for the specific study.
+
+![](https://github.com/neurohub/neurohub_documentation/blob/master/images/neurohub-datasets-20220927-01.png)
+
+![](https://github.com/neurohub/neurohub_documentation/blob/master/images/neurohub-datasets-20220927-02.png)
+
+# Available Tools
+ 
+Same as for the Datasets, not all tools are available to all users depending on the tool and version of release.
+
+![](https://github.com/neurohub/neurohub_documentation/blob/master/images/neurohub-cbrain-tools-20220927-01.png)
+![](https://github.com/neurohub/neurohub_documentation/blob/master/images/neurohub-cbrain-tools-20220927-02.png)
+![](https://github.com/neurohub/neurohub_documentation/blob/master/images/neurohub-cbrain-tools-20220927-03.png)
+![](https://github.com/neurohub/neurohub_documentation/blob/master/images/neurohub-cbrain-tools-20220927-04.png)
+![](https://github.com/neurohub/neurohub_documentation/blob/master/images/neurohub-cbrain-tools-20220927-05.png)
+
+## 9. Help and technical support
 **Methods for Getting Help**:
 * There are "Help" buttons at many places on the on-line system.
 *** For descriptions of different tools and their parameters, go to "Resources" menu and click on "Tools".
