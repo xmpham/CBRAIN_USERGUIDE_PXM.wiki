@@ -313,10 +313,13 @@ Same as for the failed task, you can restart a completed task at the task level 
 
 ## 6. Task result: the output
 
-* Click on the task name to open it
+To see the results of your task, please go the Tasks tab from your project page.
+* Click on that specific task name to open it
+
 ![image](https://user-images.githubusercontent.com/115739667/223525572-bab49dda-5d36-4b8e-80d4-33003fa2c9ed.png)
 
 * The ouptput results will show up on the page
+
 ![image](https://user-images.githubusercontent.com/115739667/223526153-38576e78-4631-4b32-b55a-9b957daf69a2.png)
 <a name="downloading_output" />
 
@@ -332,24 +335,21 @@ The same way you did to upload your files, you can follow the same procedure des
 #### i. Download files one by one using Web Browser
 
 * Click on "Projects" menu, then click on name of project
-* Click on "Files" and check box next to file you want to download
-[[/interface-guides/user-guides/images/file_to_download.png]]
-* Click on "File Management" (1)*
-* Enter the name for downloaded file (2)
-* Click on "Download Files" (3) - file will download to Downloads folder on your computer
-[[/interface-guides/user-guides/images/download_files.png]]
+* Click on "Files" and select the file(s) you want to download
+* Click on "Download"
 
 <a name="7.2" />
 
 #### ii. Download files all at once using SFTP Server
 
-* Check boxes for all output files to download (1)
-* Or you may find it easy to use the "Filter" feature to select just the output files to download
-* **Note**: that you have to click on "Clear" next to "Active Filters" if you want to clear the filter. If you forget this you might come back later and think that files are missing.
-* Click on "File Management" (2)
-* Select a SFTP data provider in this case "SFTP-Brainstorm" from drop down menu (3)
-* Click "Copy Files" (4)
-[[/interface-guides/user-guides/images/files_to_download.png]]
+* Select the file(s) you want to download (1)
+* Click "copy"
+
+![image](https://user-images.githubusercontent.com/115739667/224405424-79d94315-c2c6-42ea-adc4-a3811f9345db.png)
+* Select a SFTP data provider in this case "SFTP-1" from drop down menu 
+* Click "copy"
+
+![image](https://user-images.githubusercontent.com/115739667/224405613-117c400a-c0f4-4f14-a332-c289ad8aeb61.png)
 
 <a name="method_7_1" />
 
@@ -357,7 +357,7 @@ The same way you did to upload your files, you can follow the same procedure des
 
 * Open Filezilla (or other) application
 * Use same SFTP settings as before (section (#3.2)), but transfer files in the opposite direction
-*Drag/drop files from SFTP-Brainstorm to your computer
+*Drag/drop files from SFTP-1 to your computer
 
 <a name="method_7_2" />
 
