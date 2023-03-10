@@ -28,8 +28,8 @@ CBRAIN is a simple user interface with no computer programming expertise require
        * [Method 2: Command line SFTP](#method_7_2)
        * [Common part: Delete your data from the temporary storage SFTP Server](#common_part_7)
 8. [Available Tools and Datasets](#Available_Tools_data)
-   1. Available Datasets
-   2. Available Tools
+   1. [Available Datasets](#8.1)
+   2. [Available Tools](#8.2)
 
 9. [Help and technical support](#help)
 10. [Citation](#citation)
@@ -394,6 +394,8 @@ Use commands to change to the right directory and download files:
 
 An overview of all available tools and datasets offered by CBRAIN can be found [here](https://portal.cbrain.mcgill.ca/available).
 
+<a name="8.1" />
+
 # Available Datasets
 
 Please notet that not all of Datasets are available to all users and will depend if the dataset is open or with controlled access as established by the ethics and data governance associated with the data collection for the specific study.
@@ -401,6 +403,8 @@ Please notet that not all of Datasets are available to all users and will depend
 ![](https://github.com/neurohub/neurohub_documentation/blob/master/images/neurohub-datasets-20220927-01.png)
 
 ![](https://github.com/neurohub/neurohub_documentation/blob/master/images/neurohub-datasets-20220927-02.png)
+
+<a name="8.2" />
 
 # Available Tools
  
