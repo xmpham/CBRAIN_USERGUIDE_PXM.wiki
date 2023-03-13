@@ -22,7 +22,7 @@ CBRAIN is a simple user interface with no computer programming expertise require
 
 #### 4. [Launch Task](4.Launch-Task)
 
-#### 5. [Task Status](#check_progress)
+#### 5. [Task Status](5.Task-Status)
 
 #### 6. [Task Result: the output](#viewing_output)
 
