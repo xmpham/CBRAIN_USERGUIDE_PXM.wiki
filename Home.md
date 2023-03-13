@@ -37,7 +37,7 @@ CBRAIN is a simple user interface with no computer programming expertise require
    1. [Available Datasets](#8.1)
    2. [Available Tools](#8.2)
 
-#### 9. [Help and technical support](#help)
+#### 9. [Help and technical support](9.Help-and-technical-support)
 
 #### 10. [Citation](#citation)
 
