@@ -7,7 +7,7 @@ CBRAIN is a simple user interface with no computer programming expertise require
 #### 1. [Let's start!](1.0.Let's-start!)
  1. [Get a NeuroHub account](1.1.Get-a-NeuroHub-account)
  2. [CBRAIN workflow](1.2.CBRAIN-workflow)
- 3. [Four ways to transfer files in CBRAIN](1.3.Transfer-files)
+ 3. [ How to Transfer files](1.3.How-to-Transfer-files)
 
 #### 2. [Create a project](2.Create-a-project)
 
