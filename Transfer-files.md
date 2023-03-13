@@ -1,4 +1,4 @@
-As mentioned before, you have 4 different ways to upload your files depending on the number or size of files you need for your project that will be stored on one of CBRAIN's data providers.
+As mentioned before, you will have 4 different ways to upload your files depending on the number or size of files you need for your project that will be stored on one of CBRAIN's data providers.
 
 **Data Providers - Network Storage Space**: The files in CBRAIN are stored in a "Data Provider", which is a network storage space for files on a computer. This could be on your own computer or on another computer you connect to using CBRAIN.
 
