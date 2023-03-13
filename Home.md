@@ -12,8 +12,8 @@ CBRAIN is a simple user interface with no computer programming expertise require
 #### 2. [Create a project](2.Create-a-project)
 
 #### 3. [Upload files](3.Upload-files)
-   1. [Upload files one by one using Web Browser](#3.1)
-   2. [Upload files all at once using  SFTP server](#3.2)
+   1. [Upload files one by one](3.1.Upload-files-one-by-one)
+   2. [Upload files with SFTP server](3.2.Upload-files-all-with-SFTP-server)
        * [Method 1: Filezilla or another GUI SFTP Client](#method_3_1)
        * [Method 2: Command line](#method_3_2)
        * [Common part: Move Files from Temporary Storage SFTP Server to Data Provider](#common_part_3)
