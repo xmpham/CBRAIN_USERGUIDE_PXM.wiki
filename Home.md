@@ -6,7 +6,9 @@ CBRAIN is a simple user interface with no computer programming expertise require
 ## Table of contents
 #### 1. [Let's start!](1.0.Let's_start!)
  1. [Get a NeuroHub account](1.1.Get-a-NeuroHub-account)
-#### 2. [Create a project](2.0.create_a_project)
+
+#### 2. [Create a project](2.Create_a_project)
+
 #### 3. [Transfer files](#upload_files)
    1. [Upload files one by one using Web Browser](#3.1)
    2. [Upload files all at once using  SFTP server](#3.2)
@@ -15,18 +17,25 @@ CBRAIN is a simple user interface with no computer programming expertise require
        * [Common part: Move Files from Temporary Storage SFTP Server to Data Provider](#common_part_3)
    3. [Request for a Site Data Provider](#3.3)
    4. [Create your private Data Provider](#3.4) 
+
 #### 4. [Launch Task](#start_task)
+
 #### 5. [Task Status](#check_progress)
+
 #### 6. [Task Result: the output](#viewing_output)
+
 #### 7. [Download output files ](#downloading_output)
    1. [Download files one by one using Web Browser](#7.1)
    2. [Download files all at once using SFTP Server](#7.2)
        * [Method 1: Filezilla or other GUI interface SFTP client](#method_7_1)
        * [Method 2: Command line SFTP](#method_7_2)
        * [Common part: Delete your data from the temporary storage SFTP Server](#common_part_7)
+
 #### 8. [Available Tools and Datasets](#Available_Tools_data)
    1. [Available Datasets](#8.1)
    2. [Available Tools](#8.2)
+
 #### 9. [Help and technical support](#help)
+
 #### 10. [Citation](#citation)
 
