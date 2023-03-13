@@ -11,7 +11,7 @@ CBRAIN is a simple user interface with no computer programming expertise require
 
 #### 2. [Create a project](2.Create-a-project)
 
-#### 3. [Upload files](Upload-files)
+#### 3. [Upload files](3.Upload-files)
    1. [Upload files one by one using Web Browser](#3.1)
    2. [Upload files all at once using  SFTP server](#3.2)
        * [Method 1: Filezilla or another GUI SFTP Client](#method_3_1)
