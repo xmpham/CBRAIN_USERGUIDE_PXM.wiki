@@ -9,9 +9,9 @@ CBRAIN is a simple user interface with no computer programming expertise require
  2. [CBRAIN workflow](1.2.CBRAIN-workflow)
  3. [Four ways to transfer files in CBRAIN](1.3.Transfer-files)
 
-#### 2. [Create a project](2.Create_a_project)
+#### 2. [Create a project](2.Create-a-project)
 
-#### 3. [Transfer files](#upload_files)
+#### 3. [Transfer files](#Transfer-files)
    1. [Upload files one by one using Web Browser](#3.1)
    2. [Upload files all at once using  SFTP server](#3.2)
        * [Method 1: Filezilla or another GUI SFTP Client](#method_3_1)
