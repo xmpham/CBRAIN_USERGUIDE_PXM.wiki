@@ -33,7 +33,7 @@ CBRAIN is a simple user interface with no computer programming expertise require
        * [Method 2: Command line SFTP](#method_7_2)
        * [Common part: Delete your data from the temporary storage SFTP Server](#common_part_7)
 
-#### 8. [Available Tools and Datasets](#Available_Tools_data)
+#### 8. [Available Tools and Datasets](8.0.Available-Tools-data)
    1. [Available Datasets](#8.1)
    2. [Available Tools](#8.2)
 
