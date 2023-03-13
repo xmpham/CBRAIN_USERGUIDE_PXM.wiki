@@ -20,7 +20,7 @@ CBRAIN is a simple user interface with no computer programming expertise require
    3. [Request for a Site Data Provider](#3.3)
    4. [Create your private Data Provider](#3.4) 
 
-#### 4. [Launch Task](#start_task)
+#### 4. [Launch Task](4.Launch-Task)
 
 #### 5. [Task Status](#check_progress)
 
