@@ -1,4 +1,4 @@
-If you are using CBRAIN and happy about it, we kindly request and be very grateful to you to acknowledge NeuroHub/CBRAIN in your publication:
+If you are using CBRAIN and happy about it, we kindly request you (and would be very grateful to you) to acknowledge NeuroHub/CBRAIN in your publication:
 [Sherif T, Rioux P, Rousseau M-E, Kassis N, Beck N, Adalat R, Das S, Glatard T and Evans AC (2014) CBRAIN: a web-based, distributed computing platform for collaborative neuroimaging research.](http://journal.frontiersin.org/article/10.3389/fninf.2014.00054/abstract)
 
 This section contains the acknowledgement text that must be included in any research publications, presentations, conference materials or other communications, using one or both of the following statements, as appropriate.
@@ -19,5 +19,6 @@ This research was enabled in part by support provided by Calcul Québec and Comp
 
 This research has been conducted using the UK Biobank Resource under Application Number 45551. / Cette recherche a été menée grâce aux données de la "UK Biobank" numéro de dossier 45551.
 
+Thank you in advance for your support by acknowledging our work as a growing community to make Science moves forward and beyond!
 
 **Note**: original author of this user guide is Athena Buckthought
