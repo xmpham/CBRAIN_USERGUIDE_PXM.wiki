@@ -19,6 +19,6 @@ This research was enabled in part by support provided by Calcul Québec and Comp
 
 This research has been conducted using the UK Biobank Resource under Application Number 45551. / Cette recherche a été menée grâce aux données de la "UK Biobank" numéro de dossier 45551.
 
-Thank you in advance for your support by acknowledging our work as a growing community to make Science moves forward and beyond!
+Thank you for your support by acknowledging our work as a growing community to make Science moves forward and beyond!
 
 **Note**: original author of this user guide is Athena Buckthought
