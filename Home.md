@@ -1,8 +1,11 @@
 # **Welcome to the CBRAIN User Guide!**
 
-
 <p align="center"><img src="https://user-images.githubusercontent.com/115739667/226413035-88c8f252-6892-42fe-9b23-ef3bc8dc2bef.png">
 </p>
+
+What if you are in New York, want to process data from Toronto Super Computer and launch a task in Germany?
+What if that's something you can actually do today in a very short time?
+Don't look further [CBRAIN](https://cbrain.ca/) can make that happen for you!
 
 This manual is intended to provide a friendly guide to walk with you through every step of your research journey. CBRAIN will simplify ways to access, store, process and share data with your community. CBRAIN has been developed with support from [CANARIE](http://www.canarie.ca), in professor [Alan Evans'](http://mcin-cnim.ca/people/alans-cv/) lab at [the McConnell Brain Imaging Centre](http://www.mcgill.ca/bic/research-0/ace-lab-evans) and the McGill Centre for Integrative Neuroscience ([MCIN](http://mcin-cnim.ca)), at [McGill University](http://www.mcgill.ca/).
 CBRAIN is a simple user interface with no computer programming expertise required. All you need is a web browser (recent versions of Firefox, Safari or Chrome, Internet Explorer) without the need to install any specialized software.
