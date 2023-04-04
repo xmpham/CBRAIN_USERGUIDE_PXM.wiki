@@ -3,7 +3,7 @@
 <p align="center"><img src="https://user-images.githubusercontent.com/115739667/226413035-88c8f252-6892-42fe-9b23-ef3bc8dc2bef.png">
 </p>
 
-What if you are in New York, want to process data from Toronto Super Computer and launch a task in Germany?
+What if you are in New York, want to process data from a Toronto cluster and run a task in Germany?
 What if that's something you can actually do today in a very short time?
 Don't look further [CBRAIN](https://cbrain.ca/) can make that happen for you!
 
