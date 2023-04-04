@@ -24,8 +24,8 @@ CBRAIN is a simple user interface with no computer programming expertise require
        * [Method 1: Filezilla or another GUI SFTP Client](#method_3_1)
        * [Method 2: Command line](#method_3_2)
        * [Common part: Move Files from Temporary Storage SFTP Server to Data Provider](#common_part_3)
-   3. [Request for a Site Data Provider](#3.3)
-   4. [Create your private Data Provider](#3.4) 
+   3. [Request for a Site Data Provider](3.3.Request-for-a-Site-Data-Provider)
+   4. [Create your private Data Provider](3.4.Create-your-private-Data-Provider) 
 
 #### 4. [Launch Task](4.Launch-Task)
 
