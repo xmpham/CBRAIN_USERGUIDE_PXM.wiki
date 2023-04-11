@@ -3,6 +3,6 @@ It includes the following parts:
 
 1.1. [[Get a NeuroHub account]]
 
-[1.2. CBRAIN workflow](1.2.CBRAIN-workflow)
+1.2. [[CBRAIN workflow]]
 
-[1.3. How to Transfer files](1.3.How-to-Transfer-files)
+1.3. [[How to Transfer files]]
