@@ -41,8 +41,8 @@ CBRAIN is a simple user interface with no computer programming expertise require
        * [Common part: Delete your data from the temporary storage SFTP Server](#common_part_7)
 
 #### 8. [[Available Tools and Datasets]]
-   1. [Available Datasets](#8.1)
-   2. [Available Tools](#8.2)
+   1. [[Available Datasets]]
+   2. [[Available Tools]]
 
 #### 9. [[Help and User Support]]
 
