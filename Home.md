@@ -31,7 +31,7 @@ CBRAIN is a simple user interface with no computer programming expertise require
 
 #### 5. [[Task Status]]
 
-#### 6. [[Task Results: the output]]
+#### 6. [[Task Results]]
 
 #### 7. [[Download files]]
    1. [Download files one by one using Web Browser](7.1.Download-files-one-by-one-using-Web-Browser) 
