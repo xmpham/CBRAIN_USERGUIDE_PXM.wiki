@@ -1,6 +1,6 @@
 An overview of all available tools and datasets offered by CBRAIN can be found [here](https://portal.cbrain.mcgill.ca/available).
 
-# Available Datasets
+Available Datasets
 
 Please note that not all of Datasets are available to all users and will depend if the dataset is open or with controlled access as established by the ethics and data governance associated with the data collection for the specific study.
 
