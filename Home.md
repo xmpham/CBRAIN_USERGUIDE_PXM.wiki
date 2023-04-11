@@ -27,24 +27,24 @@ CBRAIN is a simple user interface with no computer programming expertise require
    3. [[Request for a Site Data Provider]]
    4. [[Create your private Data Provider]]
 
-#### 4. [Launch Task](4.Launch-Task)
+#### 4. [[Launch Task]]
 
-#### 5. [Task Status](5.Task-Status)
+#### 5. [[Task Status]]
 
-#### 6. [Task Results: the output](6.Task-Results)
+#### 6. [[Task Results: the output]]
 
-#### 7. [Download files](7.Download-files)
+#### 7. [[Download files]]
    1. [Download files one by one using Web Browser](7.1.Download-files-one-by-one-using-Web-Browser) 
    2. [Download files all at once with SFTP Server](7.2.Download-files-all-at-once-with-SFTP-Server)
        * [Method 1: Filezilla or other GUI interface SFTP client](#method_7_1)
        * [Method 2: Command line SFTP](#method_7_2)
        * [Common part: Delete your data from the temporary storage SFTP Server](#common_part_7)
 
-#### 8. [Available Tools and Datasets](8.0.Available-Tools-and-datasets)
+#### 8. [[Available Tools and Datasets]]
    1. [Available Datasets](#8.1)
    2. [Available Tools](#8.2)
 
-#### 9. [Help and User Support](9.Help-and-User-Support)
+#### 9. [[Help and User Support]]
 
-#### [Acknowledging NeuroHub and CBRAIN](Acknowledging-NeuroHub-and-CBRAIN)
+#### [[Acknowledging NeuroHub and CBRAIN]]
 
