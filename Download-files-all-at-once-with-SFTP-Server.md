@@ -13,7 +13,7 @@
 * Use same SFTP settings as before (section (#3.2)), but transfer files in the opposite direction
 *Drag/drop files from SFTP-1 to your computer
 
-##### Method 2:  Command line SFTP
+##### Method 2: Command line SFTP
 
 Use commands to change to the right directory and download files:
 * cd < directory_name_to_download_files >
