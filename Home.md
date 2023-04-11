@@ -11,7 +11,7 @@ This manual is intended to provide a friendly guide to walk with you through eve
 CBRAIN is a simple user interface with no computer programming expertise required. All you need is a web browser (recent versions of Firefox, Safari or Chrome, Internet Explorer) without the need to install any specialized software.
 
 ## Table of contents
-#### 1. [[Lets start]]
+#### 1. [[Let's start!]]
  1. [Get a NeuroHub account](1.1.Get-a-NeuroHub-account)
  2. [CBRAIN workflow](1.2.CBRAIN-workflow)
  3. [ How to Transfer files](1.3.How-to-Transfer-files)
