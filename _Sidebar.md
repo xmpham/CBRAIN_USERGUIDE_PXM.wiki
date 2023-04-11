@@ -1,2 +1,4 @@
 
 [[Home]]
+
+  * [[Table of contents]]
