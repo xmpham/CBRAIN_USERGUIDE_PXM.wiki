@@ -1,6 +1,6 @@
 If you have many files or files greater than 500 mb, please follow one of the 2 methods to upload them all at once.
 
-###### Method 1: Filezilla or another GUI SFTP Client
+#### Method 1: Filezilla or another GUI SFTP Client
 
 If you are using Mac, Windows or Linux/Unix Operating systems, we recommend that you use Filezilla or another graphical user interface SFTP Client to transfer files.
 
@@ -28,7 +28,7 @@ If you are using Mac, Windows or Linux/Unix Operating systems, we recommend that
 
 <a name="method_3_2" />
 
-###### Method 2: Command line
+#### Method 2: Command line
 
 It is very convenient to use a graphical user interface SFTP Client as described above.  However, you also have the option of performing these operations at the command line.
 
