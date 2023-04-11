@@ -4,10 +4,10 @@ As mentioned before, you will have 4 different ways to upload your files dependi
 
 <img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50"> _Note: you can not upload a file with a name already in use, you will get an error message advising the same._
 
-[3.1 Upload files one by one](3.1.Upload-files-one-by-one)
+3.1 [[Upload files one by one]]
 
-[3.2 Upload files all at once with SFTP server](3.2.Upload-files-all-at-once-with-SFTP-server)
+3.2 [[Upload files all at once with SFTP server]]
 
-[3.3 Request for a Site Data Provider](3.3.Request-for-a-Site-Data-Provider)
+3.3 [[Request for a Site Data Provider]]
 
-[3.4 Create your private data provider](3.4.Create-your-private-data-provider)
+3.4 [[Create your private data provider]]
