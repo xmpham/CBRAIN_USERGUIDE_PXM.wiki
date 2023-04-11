@@ -34,9 +34,9 @@ CBRAIN is a simple user interface with no computer programming expertise require
 #### 6. [[Task Results]]
 
 #### 7. [[Download files]]
-   1. [Download files one by one using Web Browser](7.1.Download-files-one-by-one-using-Web-Browser) 
-   2. [Download files all at once with SFTP Server](7.2.Download-files-all-at-once-with-SFTP-Server)
-       * [Method 1: Filezilla or other GUI interface SFTP client](#method_7_1)
+   1. [[Download files one by one using Web Browser]]
+   2. [[Download files all at once with SFTP Server]]
+       * [Method 1: Filezilla or other GUI interface SFTP client](Download-files-all-at-once-with-SFTP-Server#Method-1:-Filezilla-or-other GUI-interface-SFTP-client)
        * [Method 2: Command line SFTP](#method_7_2)
        * [Common part: Delete your data from the temporary storage SFTP Server](#common_part_7)
 
