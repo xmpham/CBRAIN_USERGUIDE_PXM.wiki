@@ -13,15 +13,15 @@ CBRAIN is a simple user interface with no computer programming expertise require
 ## Table of contents
 #### 1. [[Let's start!]]
  1. [[Get a NeuroHub account]]
- 2. [CBRAIN workflow](1.2.CBRAIN-workflow)
- 3. [ How to Transfer files](1.3.How-to-Transfer-files)
+ 2. [[CBRAIN workflow]]
+ 3. [[How to Transfer files]]
 
-#### 2. [Create a project](2.Create-a-project)
+#### 2. [[Create a project]]
 
-#### 3. [Upload files](3.0.Upload-files)
-   1. [Upload files one by one](3.1.Upload-files-one-by-one)
-   2. [Upload files all at once with SFTP server](3.2.Upload-files-all-at-once-with-SFTP-server)
-       * [Method 1: Filezilla or another GUI SFTP Client](3.2.Upload-files-all-at-once-with-SFTP-server#method-1-filezilla-or-another-gui-sftp-client)
+#### 3. [[Upload files]]
+   1. [[Upload files one by one]]
+   2. [[Upload files all at once with SFTP server]]
+       * [[Method 1: Filezilla or another GUI SFTP Client]](3.2.Upload-files-all-at-once-with-SFTP-server#method-1-filezilla-or-another-gui-sftp-client)
        * [Method 2: Command line](3.2.Upload-files-all-at-once-with-SFTP-server#method-2-command-line)
        * [Common part: Move Files from Temporary Storage SFTP Server to Data Provider](#common_part_3)
    3. [Request for a Site Data Provider](3.3.Request-for-a-Site-Data-Provider)
