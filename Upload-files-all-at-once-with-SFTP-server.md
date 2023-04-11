@@ -26,8 +26,6 @@ If you are using Mac, Windows or Linux/Unix Operating systems, we recommend that
     * Options for managing files are displayed by selecting the file and right clicking on the file
 ![image](https://user-images.githubusercontent.com/115739667/220482265-d5b6a2ad-3d1b-4270-b996-47a864da5b5d.png)
 
-<a name="method_3_2" />
-
 #### Method 2: Command line
 
 It is very convenient to use a graphical user interface SFTP Client as described above.  However, you also have the option of performing these operations at the command line.
@@ -38,8 +36,6 @@ unix% sftp -o port=7500 myusername@ace-cbrain-1.cbrain.mcgill.ca
 
 Once your data files are uploaded, you need to register them into CBRAIN to be available for processing. 
 
-<a name="common_part_3" />
- 
 #### Common part: Move Files from Temporary Storage SFTP Server to Data Provider
 
 At the very top of all CBRAIN pages is a link called _Resources_ which expands into a list. In that list, click 'Data Providers'. 
