@@ -1,2 +1,2 @@
 
-[Home](Home# Table of contents)
+[[Home]]
