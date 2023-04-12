@@ -26,8 +26,6 @@ Use commands to change to the right directory and download files:
 * sftp -o port=7500 myusername@ace-cbrain-1.cbrain.mcgill.ca
 * get */*.tar.gz
 
-<a name="common_part_7" />
-
 ##### Common part: Delete your data from the temporary storage SFTP Server
 
 * Click on "Resources" and drop down menu to "Data Providers"
