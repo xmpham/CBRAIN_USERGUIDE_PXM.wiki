@@ -1,4 +1,4 @@
 
 [[Home]]
 
-  * [Table of Contents](CBRAIN_USERGUIDE_PXM/wiki#table-of-contents)
+  * [Table of Contents](#table-of-contents)
