@@ -1,9 +1,17 @@
 If you only have a few files to upload, you may simply upload them one by one:
 
-* Click on the required project 
+* Click on the required project (remember you can search project by name)
+
+<kbd>![image](https://user-images.githubusercontent.com/115739667/233456822-03f2bc26-0e36-4822-94bb-43b9baeba152.png)</kbd>
+
+* Click on Files
+
+<kbd>![image](https://user-images.githubusercontent.com/115739667/233457427-85bd7e50-c148-4f3e-b788-1668778756f3.png)</kbd>
+
 * Click on "Upload File"
 
-![image](https://user-images.githubusercontent.com/115739667/222531369-ced896d9-6658-4203-b8de-7d15aa3698c9.png)
+<kbd>![image](https://user-images.githubusercontent.com/115739667/222531369-ced896d9-6658-4203-b8de-7d15aa3698c9.png)</kbd>
+
 * Select files to upload
 * You have the option of uploading zipped (archived) files and extracting them
 
