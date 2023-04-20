@@ -1,4 +1,4 @@
-In this first section, you will find the necessary steps to get started with [CBRAIN](https://portal.cbrain.mcgill.ca/login) giving you sufficient luggage to get all the benefits of using CBRAIN and much more!
+In this first section, you will find the necessary steps to start with [CBRAIN](https://portal.cbrain.mcgill.ca/login) giving you sufficient luggage to get all the benefits of using CBRAIN and much more!
 
 As such, you will learn the following:
 
