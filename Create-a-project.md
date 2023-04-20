@@ -1,7 +1,7 @@
 Within a project, you can upload and analyze data, as well as invite other members to collaborate with you. A project can either be publicly available or private. Please follow the steps below to learn how to create a project.
 
-* Log in to [CBRAIN](https://portal.cbrain.mcgill.ca/)
-When you log in you are sent to the project summary page.  A project is a storage space unit for your files and tasks.  You can either open an existing project by clicking on it or create a new one.
+* Log in to [CBRAIN](https://portal.cbrain.mcgill.ca/):
+You are sent to the project summary page.  A project is a storage space unit for your files and tasks.  You can either open an existing project by clicking on it or create a new one.
 * Click on "Create Project"
 
 ![image](https://user-images.githubusercontent.com/115739667/222529995-1020953a-9196-4755-a318-57250609eaeb.png)
