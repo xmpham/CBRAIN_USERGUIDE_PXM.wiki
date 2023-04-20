@@ -1,6 +1,6 @@
 If you only have a few files to upload, you may simply upload them one by one:
 
-* Click on the project you created where you want files to go
+* Click on the required project 
 * Click on "Upload File"
 
 ![image](https://user-images.githubusercontent.com/115739667/222531369-ced896d9-6658-4203-b8de-7d15aa3698c9.png)
