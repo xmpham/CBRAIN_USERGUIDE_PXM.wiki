@@ -30,7 +30,7 @@ If this does not resolve the issue, the problem is likely with the input files.
 <img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50"> **For Completed Tasks** If for some reasons, you would like to restart a completed task on, you can do the same using the Completed Tasks feature.
 
 * Steps for Completed tasks:
-    * Click on "Projects" menu, then name of project.
+    * Click on "Projects" menu, then select the project.
     * Click on "Tasks" tab, then check box to select the task.
     * Click on For _Completed Tasks_
 
