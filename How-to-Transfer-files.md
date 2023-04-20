@@ -1,4 +1,4 @@
-You will have 4 different ways to transfer files, depending on the file size and your preference.
+You will have 4 different ways to transfer files, depending on the size and your preference.
 Each workflow step is explained in detail in each section whether you want to [Upload](https://github.com/xmpham/CBRAIN_USERGUIDE_PXM/wiki/Upload-files) or [Download](https://github.com/xmpham/CBRAIN_USERGUIDE_PXM/wiki/Download-files) files.
 
 1. If you just have a few files, you can upload the files one by one using the web browser.
