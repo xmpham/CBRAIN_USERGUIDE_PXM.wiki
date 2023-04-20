@@ -3,7 +3,7 @@ The same way you did to upload, you can download file(s) one by one if you just 
 
  7.1. [[Download files one by one using Web Browser]]
 
-* Click on "Projects" menu, then click on name of project
+* Click on "Projects" menu, then select the required project
 * Click on "Files" and select the file(s) you want to download
 * Click on "Download"
 
