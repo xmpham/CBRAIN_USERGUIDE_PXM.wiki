@@ -1,7 +1,7 @@
 
 Last but not least, you can configure a private data provider only accessible to you. 
 
-To do so, please go to the [NeuroHub Storage](https://portal.cbrain.mcgill.ca/nh_storages) and follow the following steps:
+To do so, please go to the [NeuroHub Storage](https://portal.cbrain.mcgill.ca/nh_storages) and follow those steps:
 * Click on "Storage Configuration"
 * Configure your private Data provider by completing the form on the page. That will allow to set up the connection to a directory located on a remote server or workstation
 * Configuration of the SSH key on the host storage: A public SSH key needs to be added to an authorized_keys file on the host server. 
