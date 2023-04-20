@@ -1,5 +1,5 @@
 You will have 4 different ways to transfer files, depending on the file size and your preference.
-Each workflow step is explained in detail in each section whether you want to [upload](CBRAIN_USERGUIDE_PXM/#Upload-files) or [download] files.
+Each workflow step is explained in detail in each section whether you want to [upload](CBRAIN_USERGUIDE_PXM//wiki/#Upload-files) or [download] files.
 
 1. If you just have a few files, you can upload the files one by one using the web browser.
 1. If you have many files or file(s) greater than 500 Mb, it will be easier to upload them all at once using an SFTP server.
