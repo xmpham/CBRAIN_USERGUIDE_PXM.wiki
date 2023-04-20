@@ -32,7 +32,7 @@ If this does not resolve the issue, the problem is likely with the input files.
 * Steps for Completed tasks:
     * Click on "Projects" menu, then select the project.
     * Click on "Tasks" tab, then check box to select the task.
-    * Here you can choose at which stage you want to restart the task
+    * Here you can choose at which stage you want to restart the task (Set up, Cluster, Post-processing)
     * Click on For _Completed Tasks_
 
 ![image](https://user-images.githubusercontent.com/115739667/223806305-1819d6dd-303b-4f49-9730-5c7851c12fb4.png)
