@@ -1,4 +1,4 @@
-To transfer files, you will have 4 different ways to do it, depending on the file size and your preference.
+You will have 4 different ways to transfer files, depending on the file size and your preference.
 Each workflow step is explained in detail in section [3.0](3.0.upload-files)(upload)and section [7.0](7.0.Download-files)(download).
 
 1. If you just have a few files, you can upload the files one by one using the web browser.
