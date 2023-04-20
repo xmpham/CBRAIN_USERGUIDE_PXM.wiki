@@ -1,4 +1,4 @@
 
 [[Home]]
 
-  * [[Get a NeuroHub account]]
+  * [[Table of Contents]]
