@@ -14,9 +14,9 @@ Once the files are uploaded in the project of your interest, you will be able to
 **Note**: Once you choose a server, you will get a message with approximate time that it might take to start running. You may choose to switch to a different server if the time estimate is too long.
 ![image](https://user-images.githubusercontent.com/115739667/223189816-c02bcfe8-e7ae-48d5-8fe1-f83144e4544f.png)
 
-* Click "Launch _tool_"
+* Click "Launch tool"
 
-This will then take you to a page that will allow you to set input options for the selected **Tool**. 
+This will take you to a page that will allow you to set input options for the selected **Tool**. 
 You will see the following sections:
    * **Task Control** - This contains parameters that are used to control the running of the tool. 
 First, you have to select where you would like to **save your results**.  By default, this is set to the data provider "MainStore", but you are able to save them anywhere in the ecosystem that you have access.  
