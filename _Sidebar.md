@@ -1,4 +1,4 @@
 
 [[Home]]
 
-  * [[Let's start!]]
+  * [Table of Contents](#table-of-contents)
