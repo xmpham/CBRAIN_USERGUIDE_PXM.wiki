@@ -8,14 +8,23 @@ To get a NeuroHub account please follow the steps:
 
 1. Go to [www.neurohub.ca](https://neurohub.ca/)  
 2. Click on “**Portal**” in the upper right corner 
-![](https://github.com/neurohub/neurohub_documentation/blob/master/images/Portal%20screen%20shot.png)
+
+<kbd>![image](https://user-images.githubusercontent.com/115739667/233448932-9215754c-c406-47c5-bd6f-767bf786f5be.png)</kbd>
+
 3. You will land on the [Portal information page](https://portal.neurohub.ca/neurohub)  
-4. Click on “**REQUEST AN ACCOUNT**”:
-![Request an account page](https://user-images.githubusercontent.com/115739667/200424532-5cb4f6a0-0c27-4db3-8301-40b913f47b1c.png)
-6. Fill in the registration form using your institutional email address and click on “**REQUEST AN ACCOUNT**”: ![](img/register.png)  
+
+4. Click on [REQUEST AN ACCOUNT](https://portal.neurohub.ca/nh_signups/new):
+
+<kbd>![image](https://user-images.githubusercontent.com/115739667/233447582-afde9e83-1173-44b0-afbd-214692f54341.png)</kbd>
+
+5. Fill in the registration form using your institutional email address and click on “**REQUEST AN ACCOUNT**”:![](img/register.png)
+  
 7. You will receive an email; click on the link to confirm your email address  
+
 8. Wait until you receive the approval of your account via email  
+
 9. You will receive your username and your temporary password to log in. Click on the link and log in to the [CBRAIN](http://www.cbrain.ca/) component of NeuroHub and change your temporary password:
-![](img/cbrain_login2.png) 
+
+<kbd>![](img/cbrain_login2.png)</kbd> 
 
 Once successfully registered, you can access the portal [HERE](https://portal.neurohub.ca) and you will be ready to explore CBRAIN!  
