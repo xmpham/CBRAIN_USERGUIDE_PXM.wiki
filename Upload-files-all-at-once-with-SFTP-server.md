@@ -34,11 +34,11 @@ Command-line users of MacOS X or Linux can connect using this sftp command, for 
 
 unix% sftp -o port=7500 myusername@ace-cbrain-1.cbrain.mcgill.ca
 
-Once your data files are uploaded, you need to register them into CBRAIN to be available for processing. 
+Once your data files are uploaded, you need to **register** the files into CBRAIN before they can be processed. 
 
 #### Common part: Move Files from Temporary Storage SFTP Server to Data Provider
 
-At the very top of all CBRAIN pages is a link called _Resources_ which expands into a list. In that list, click 'Data Providers'. 
+At the very top of CBRAIN page is a link called _Resources_ which expands into a list. From that list, click on 'Data Providers'. 
 
 ![data provider](https://user-images.githubusercontent.com/115739667/222544801-b1314dff-75d0-4a54-9cad-7bbbbdc1cee6.png)
 
