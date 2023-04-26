@@ -19,7 +19,7 @@ A new window will pop up, allowing you to enter the name and description of your
 
 ## 2. Upload your file(s) from Compute Canada to CBRAIN 
 
-There are four ways to [Transfer data]( in and out of CBRAIN:
+There are four ways to [Transfer data](Upload-files) and out of CBRAIN:
 * Transfer files using the Web browser
 * Upload or download files using a SFTP client to a special Data Provider
 * Ask the CBRAIN admins to configure one or several Data Providers directly on a user's machine or at a user's lab.
