@@ -25,7 +25,7 @@ There are four ways to [Transfer data](Upload-files) and out of CBRAIN:
 * Ask the CBRAIN admins to configure one or several Data Providers directly on a user's machine or at a user's lab.
 * Create your own private data provider
 
-Example: Process by creating your own private data provider
+##### Example: Process by creating your own private data provider
 Please follow the steps as per below:
 
 1. Go to NEUROHOB ->MAIN PAGE->STORAGE
