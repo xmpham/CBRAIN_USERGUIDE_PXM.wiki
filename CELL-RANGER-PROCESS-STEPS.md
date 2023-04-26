@@ -1,4 +1,4 @@
-#1. Create YOUR project 
+## 1. Create YOUR project 
 
 * Select Create Project
 
@@ -17,7 +17,7 @@ A new window will pop up, allowing you to enter the name and description of your
 
 ![image](https://user-images.githubusercontent.com/115739667/234658166-0e25a640-e1ba-4918-871e-028fadb50852.png)
 
-#2. Upload your file(s) from Compute Canada to CBRAIN 
+## 2. Upload your file(s) from Compute Canada to CBRAIN 
 
 There are four ways to Transfer data in and out of CBRAIN:
 * Transfer files using the Web browser
@@ -28,24 +28,24 @@ There are four ways to Transfer data in and out of CBRAIN:
 Example: Process by creating your own private data provider
 Please follow the steps as per below:
 
-STET 1: Go to NEUROHOB ->MAIN PAGE->STORAGE
+1. Go to NEUROHOB ->MAIN PAGE->STORAGE
 
 ![image](https://user-images.githubusercontent.com/115739667/234659957-e1c06adf-b98e-4d27-84d9-94f1f7a372b6.png)
  
-STEP 2: Create Storage Configuration
+2.  Create Storage Configuration
 
 ![image](https://user-images.githubusercontent.com/115739667/234660027-fca7dadf-d9b0-405d-9588-7506822b49de.png) 
 
-STEP 3: Configuration of your private data provider
+3. Configuration of your private data provider
 
-1.	HOSTNAME: this is the server’s name where you are getting the file from. 
+* HOSTNAME: this is the server’s name where you are getting the file from. 
 In this example, I want to move a file from Compute Canada Beluga to the private data provider hosted in CBRAIN
-2.	USERNAME of your Compute Canada Account
-3.	PATH -> where the file is located in Beluga
+* USERNAME of your Compute Canada Account
+* PATH: where the file is located in Beluga
 
 ![image](https://user-images.githubusercontent.com/115739667/234660210-db0bac95-86fa-4b2c-8094-082c9229b344.png)
 
-STEP 4: SSH KEY SET UP
+4. SSH KEY SET UP
 
 Before saving your configuration, you will need to configure the SSH in your host storage.
 A public SSH key needs to be added to the authorized keys of the user on the host. Paste the SSH key bellow in a text file 
@@ -68,22 +68,22 @@ Now, you can save the configuration by clicking on **SAVE CONFIGURATION**
 ![image](https://user-images.githubusercontent.com/115739667/234661086-d9398b5b-0df2-445b-860a-bba5c34cfe49.png)
  
 
-STEP 5 TEST CONFIGURATION & AUTO REGISTER FILES
+5. TEST CONFIGURATION & AUTO REGISTER FILES
 
-1. TEST CONFIGURATION by clicking on the button 
+* TEST CONFIGURATION by clicking on the button 
 A message will pop up confirming the configuration is successful
 
 ![image](https://user-images.githubusercontent.com/115739667/234661194-91603ef6-d92b-46dc-9208-fccbb6801f4d.png)
 
-2. AUTO REGISTER FILES by clicking on the button will confirm you how many files have been registered
+* AUTO REGISTER FILES by clicking on the button will confirm you how many files have been registered
 
 ![image](https://user-images.githubusercontent.com/115739667/234661593-f75ab506-41b6-4393-babe-e991d65a5e82.png)
 
-You can now go to your** Projects**, and you will see the new file(s) uploaded under **Files**
+You can now go to your ** Projects**, and you will see the new file(s) uploaded under **Files**
 
 ![image](https://user-images.githubusercontent.com/115739667/234661753-061b7bf3-239c-4533-88ed-6829e54ccd80.png)
 
-#2. Launch Cellranger count task
+##2. Launch Cellranger count task
 
 * Select your files and create a file list
 
