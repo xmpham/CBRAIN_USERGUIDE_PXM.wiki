@@ -87,14 +87,14 @@ You can now go to your ** Projects**, and you will see the new file(s) uploaded 
 
 * Select your files and create a file list
 
-![image](https://user-images.githubusercontent.com/115739667/234661924-f59bc27e-65b5-4d01-8848-838e5a11ef36.png)
+![Screenshot 2023-04-26 at 3 55 43 PM](https://user-images.githubusercontent.com/115739667/234689229-18619543-743d-49fc-b45a-ffbc80c49317.png)
 
 Note: In most cases, more than one file is needed to run your Cellranger project. 
 However, if you only use one file, file creation will not be required. Simply select the file and launch the task as it is.
 
-* File list creation
+* File/ FastQL list creation
 
-![image](https://user-images.githubusercontent.com/115739667/234662274-6703f84d-8269-46bd-94ed-22ae1e1acfa1.png)
+![image](https://user-images.githubusercontent.com/115739667/234689511-ba7f0a54-fa7e-4716-a045-8e02ce021f4c.png)
 
  * Launch 
 
