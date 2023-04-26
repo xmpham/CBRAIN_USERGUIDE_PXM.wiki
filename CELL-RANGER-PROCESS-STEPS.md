@@ -83,7 +83,7 @@ You can now go to your ** Projects**, and you will see the new file(s) uploaded 
 
 ![image](https://user-images.githubusercontent.com/115739667/234661753-061b7bf3-239c-4533-88ed-6829e54ccd80.png)
 
-##2. Launch Cellranger count task
+## 3. Launch Cellranger count task
 
 * Select your files and create a file list
 
@@ -114,19 +114,28 @@ Click on the Launch button, select the tool and **Launch cellranger count**
 
 3. Set up your Task parameters (transcription path and FASTQS data and prefix)
 
-![image](https://user-images.githubusercontent.com/115739667/234663615-4213b4f9-1ee8-4d46-a02f-676e8aef4654.png)
+![image](https://user-images.githubusercontent.com/115739667/234687496-6bf3a95f-4e2f-4b82-af06-282d70922658.png)
 
-4.	 Click Start cellranger-count
+4. Click Start cellranger-count
 
-	Once the task is running, you will get a notification advising the task is launched
+Once the task is running, you will get a notification advising the task is launched
 
- 
+![image](https://user-images.githubusercontent.com/115739667/234668851-447eec40-1403-4917-9ecf-16f3f243a85d.png)
 
-	From there, click on Tasks to monitor the status of your task(s)
+* click on Tasks to monitor the status of your task(s)
 
+![image](https://user-images.githubusercontent.com/115739667/234668953-5669ab2e-eb1a-45ef-a9e5-c354de0f3112.png)
 
-	Once your task is completed (or failed), you will get a new notification
-	Go back to your task (by clicking on the task name) where you can see the information of your task including the input and output results
+* Once your task is completed (or failed), you will get a new notification
+* Go back to your task (by clicking on the task name) where you can see the information of your task including the input and output results
+
+![image](https://user-images.githubusercontent.com/115739667/234684960-d47f680f-1153-49c0-b632-99d6b3d1a54b.png)
+
+* Click on the Output files to view your results
+
+![image](https://user-images.githubusercontent.com/115739667/234685323-7570b03b-cd16-48e2-be05-40f960dc0d82.png)
+
+![image](https://user-images.githubusercontent.com/115739667/234685379-18d7257b-9dfc-4cf5-ad13-211607f53f26.png)
 
  
 
