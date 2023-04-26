@@ -13,115 +13,108 @@ A new window will pop up, allowing you to enter the name and description of your
 * The new project will be available on your Projects list view
 * You can invite others to join your project by clicking on the Edit button
 
-	Upload your file(s) from Compute Canada to CBRAIN 
-There are four ways to transfer data in and out of CBRAIN:
-1	Transfer files using the Web browser
-2	Upload or download files using a SFTP client to a special Data Provider
-3	Ask the CBRAIN admins to configure one or several Data Providers directly on a user's machine or at a user's lab.
-4	Create your own private data provider
-Ultimately, the idea is to set up a Site data provider for Cell Ranger
+![image](https://user-images.githubusercontent.com/115739667/234656839-02493d0c-457b-4274-b468-0e0d8e3a637a.png)
 
-More information can be found [HERE](https://portal.cbrain.mcgill.ca/doc/manual/uploading.html) :
+![image](https://user-images.githubusercontent.com/115739667/234658166-0e25a640-e1ba-4918-871e-028fadb50852.png)
 
-In the meantime, you can process with the 4th way by creating your own private data provider
+#2. Upload your file(s) from Compute Canada to CBRAIN 
+
+There are four ways to Transfer data in and out of CBRAIN:
+* Transfer files using the Web browser
+* Upload or download files using a SFTP client to a special Data Provider
+* Ask the CBRAIN admins to configure one or several Data Providers directly on a user's machine or at a user's lab.
+* Create your own private data provider
+
+Example: Process by creating your own private data provider
 Please follow the steps as per below:
 
-STET 1: Go to NEUROHOB -> MAIN PAGE -> STORAGE
+STET 1: Go to NEUROHOB ->MAIN PAGE->STORAGE
 
+![image](https://user-images.githubusercontent.com/115739667/234659957-e1c06adf-b98e-4d27-84d9-94f1f7a372b6.png)
  
-
-
 STEP 2: Create Storage Configuration
 
- 
+![image](https://user-images.githubusercontent.com/115739667/234660027-fca7dadf-d9b0-405d-9588-7506822b49de.png) 
 
 STEP 3: Configuration of your private data provider
 
-
-
 1.	HOSTNAME: this is the server’s name where you are getting the file from. 
-In this example I want to move a file from Compute Canada Beluga to the private data provider hosted in CBRAIN
+In this example, I want to move a file from Compute Canada Beluga to the private data provider hosted in CBRAIN
 2.	USERNAME of your Compute Canada Account
 3.	PATH -> where the file is located in Beluga
 
- 
+![image](https://user-images.githubusercontent.com/115739667/234660210-db0bac95-86fa-4b2c-8094-082c9229b344.png)
 
 STEP 4: SSH KEY SET UP
 
 Before saving your configuration, you will need to configure the SSH in your host storage.
 A public SSH key needs to be added to the authorized keys of the user on the host. Paste the SSH key bellow in a text file 
 •	If you use the nano or pico text editor, please make sure to use the
--w
+`-w`
 option to prevent the editor from splitting the line of the key. The SSH key must all be in a single long line
 •	Run a command to add it to the authorized keys file on the host, as for an example the below one:
 ssh-copy-id -f -i key.pub username@hostname
 
- 
+![image](https://user-images.githubusercontent.com/115739667/234660697-de9acbe1-d903-48e4-ba86-fc4475890fff.png)
 
-If you prefer, you can also directly create a .ssh directory on your host server, add the authorized key file in .ssh and copy the SSH key in that file without using the previous command line.
+If you prefer, you can also directly create a `.ssh` directory on your host server, add the `authorized key` file in `.ssh` and copy the SSH key in that file without using the previous command line.
 
- 
+![image](https://user-images.githubusercontent.com/115739667/234660916-06c5ba4c-3c7b-4570-b8cd-1dc5a39521b5.png)
 
+Now, you can save the configuration by clicking on **SAVE CONFIGURATION**
 
+![image](https://user-images.githubusercontent.com/115739667/234661034-d1882ecf-0371-452b-9123-6c42b0618c4d.png)
 
-Now, you can save the configuration by clicking on SAVE CONFIGURATION
-
- 
-
+![image](https://user-images.githubusercontent.com/115739667/234661086-d9398b5b-0df2-445b-860a-bba5c34cfe49.png)
  
 
 STEP 5 TEST CONFIGURATION & AUTO REGISTER FILES
 
-1.	TEST CONFIGURATION by clicking on the button 
-	A message will pop up confirming the configuration is successful
+1. TEST CONFIGURATION by clicking on the button 
+A message will pop up confirming the configuration is successful
 
- 
- 
-2.	AUTO REGISTER FILES by clicking on the button will confirm you how many files have been registered
+![image](https://user-images.githubusercontent.com/115739667/234661194-91603ef6-d92b-46dc-9208-fccbb6801f4d.png)
 
- 
+2. AUTO REGISTER FILES by clicking on the button will confirm you how many files have been registered
 
-You can now go to your Projects, and you will see the new file(s) uploaded under Files
+![image](https://user-images.githubusercontent.com/115739667/234661593-f75ab506-41b6-4393-babe-e991d65a5e82.png)
 
- 
+You can now go to your** Projects**, and you will see the new file(s) uploaded under **Files**
 
+![image](https://user-images.githubusercontent.com/115739667/234661753-061b7bf3-239c-4533-88ed-6829e54ccd80.png)
 
-	In CBRAIN: Launch Cellranger count task
+#2. Launch Cellranger count task
 
-1	Select your files and create a file list
+* Select your files and create a file list
 
- 
+![image](https://user-images.githubusercontent.com/115739667/234661924-f59bc27e-65b5-4d01-8848-838e5a11ef36.png)
 
 Note: In most cases, more than one file is needed to run your Cellranger project. 
-However, if you only use one file, the file creation will not be required. Simply select the file and launch the task as it is.
+However, if you only use one file, file creation will not be required. Simply select the file and launch the task as it is.
 
-2	File list creation
+* File list creation
 
- 
+![image](https://user-images.githubusercontent.com/115739667/234662274-6703f84d-8269-46bd-94ed-22ae1e1acfa1.png)
 
-3	Launch 
+ * Launch 
 
-Click on the Launch button, select the tool and Launch cellranger count
+Click on the Launch button, select the tool and **Launch cellranger count**
 
- 
+ ![image](https://user-images.githubusercontent.com/115739667/234662388-f97ce882-8c9d-4842-887e-ec6a9e759057.png)
 
+* Task parameters settings
 
+1. Choose the data provider to save your results to (for example MainStore)
 
-4	Task parameters settings
+![image](https://user-images.githubusercontent.com/115739667/234662517-6aa3af69-cb75-426e-89b3-60e3ac45cfb3.png)
 
-1.	Choose the data provider to save your results to (for example MainStore)
+2. Select your Project
 
- 
+![image](https://user-images.githubusercontent.com/115739667/234662646-ad4fba77-6432-4bec-b182-0a0b95064c4c.png)
 
+3. Set up your Task parameters (transcription path and FASTQS data and prefix)
 
-2.	Select your Project
-
- 
-
-3.	Set up your Task parameters (transcription path and FASTQS data and prefix – this section is pending on the final solution of the prefix part)
-
- 
-
+![image](https://user-images.githubusercontent.com/115739667/234663615-4213b4f9-1ee8-4d46-a02f-676e8aef4654.png)
 
 4.	 Click Start cellranger-count
 
