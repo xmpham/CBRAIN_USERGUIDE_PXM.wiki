@@ -1,23 +1,17 @@
-CELLRANGER_CBRAIN
+#1. Create YOUR project 
 
+* Select Create Project
 
-
-	In CBRAIN: Create YOUR project 
-
-	Select Create Project
-
+![image](https://user-images.githubusercontent.com/115739667/234653949-822300d7-c6da-4857-85d7-f619b7489598.png)
  
+A new window will pop up, allowing you to enter the name and description of your project 
 
-	A new window will pop up, allowing you to enter the name and description of your project 
-	Click Create
-	CBRAIN will confirm the creation 
-	The new project will be available on your Projects list view
-	You can invite others to join your project by clicking on the Edit button
+![image](https://user-images.githubusercontent.com/115739667/234654394-78fc450c-e41a-4357-8624-770a1e49afa0.png)
 
-
-
- 
- 
+* Click Create
+* CBRAIN will confirm the creation 
+* The new project will be available on your Projects list view
+* You can invite others to join your project by clicking on the Edit button
 
 	Upload your file(s) from Compute Canada to CBRAIN 
 There are four ways to transfer data in and out of CBRAIN:
