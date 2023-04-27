@@ -2,20 +2,20 @@
 
 * Select Create Project
 
-![image](https://user-images.githubusercontent.com/115739667/234653949-822300d7-c6da-4857-85d7-f619b7489598.png)
- 
+<kbd>![image](https://user-images.githubusercontent.com/115739667/234963069-b12b289b-43aa-4f52-8bb6-71a9d6096e5a.png)</kbd> 
+
 A new window will pop up, allowing you to enter the name and description of your project 
 
-![image](https://user-images.githubusercontent.com/115739667/234654394-78fc450c-e41a-4357-8624-770a1e49afa0.png)
+<kbd>![image](https://user-images.githubusercontent.com/115739667/234963333-6819c164-09f2-4779-bf6f-bb2fd1ae4d16.png)</kbd>
 
 * Click Create
 * CBRAIN will confirm the creation 
 * The new project will be available on your Projects list view
 * You can invite others to join your project by clicking on the Edit button
 
-![image](https://user-images.githubusercontent.com/115739667/234656839-02493d0c-457b-4274-b468-0e0d8e3a637a.png)
+<kbd>![Screenshot 2023-04-27 at 2 55 13 PM](https://user-images.githubusercontent.com/115739667/234964476-74913960-171f-493e-9ae2-8fb42908e5cd.png)</kbd>
 
-![image](https://user-images.githubusercontent.com/115739667/234658166-0e25a640-e1ba-4918-871e-028fadb50852.png)
+<kbd>![image](https://user-images.githubusercontent.com/115739667/234964772-e9dfd5d4-064b-42a4-bbb3-4c0e2049d338.png)</kbd>
 
 ## 2. Upload your file(s) from Compute Canada to CBRAIN 
 
@@ -26,7 +26,7 @@ There are four ways to [Transfer data](Upload-files) and out of CBRAIN:
 * Create your own private data provider
 
 ##### Example: Process by creating your own private data provider
-Please follow the steps as per below:
+To create a private data provider, please follow the steps:
 
 1. Go to NEUROHOB ->MAIN PAGE->STORAGE
 
@@ -79,9 +79,9 @@ A message will pop up confirming the configuration is successful
 
 ![image](https://user-images.githubusercontent.com/115739667/234661593-f75ab506-41b6-4393-babe-e991d65a5e82.png)
 
-You can now go to your ** Projects**, and you will see the new file(s) uploaded under **Files**
+You can now go to your **Projects**, and you will see the new file(s) uploaded under **Files** with the private data provider name:
 
-![image](https://user-images.githubusercontent.com/115739667/234661753-061b7bf3-239c-4533-88ed-6829e54ccd80.png)
+<kbd>![image](https://user-images.githubusercontent.com/115739667/234966098-814dc918-4772-4adc-a602-fcb58e8d5fad.png)</kbd>
 
 ## 3. Launch Cellranger count task
 
