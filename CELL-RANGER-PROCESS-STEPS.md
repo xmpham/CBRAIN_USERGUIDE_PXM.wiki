@@ -38,10 +38,10 @@ To create a private data provider, please follow the steps:
 
 3. Configuration of your private data provider
 
-* HOSTNAME: this is the server’s name where you are getting the file from. 
+* **HOSTNAME**: this is the server’s name where you are getting the file from. 
 In this example, I want to move a file from Compute Canada Beluga to the private data provider hosted in CBRAIN
-* USERNAME of your Compute Canada Account
-* PATH: where the file is located in Beluga
+* **USERNAME** of your Compute Canada Account
+* **PATH**: where the file is located in Beluga
 
 ![image](https://user-images.githubusercontent.com/115739667/234660210-db0bac95-86fa-4b2c-8094-082c9229b344.png)
 
