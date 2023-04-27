@@ -32,7 +32,7 @@ To create a private data provider, please follow the steps:
 
 ![image](https://user-images.githubusercontent.com/115739667/234659957-e1c06adf-b98e-4d27-84d9-94f1f7a372b6.png)
  
-2.  Create Storage Configuration
+2. Create Storage Configuration
 
 ![image](https://user-images.githubusercontent.com/115739667/234660027-fca7dadf-d9b0-405d-9588-7506822b49de.png) 
 
@@ -67,7 +67,6 @@ Now, you can save the configuration by clicking on **SAVE CONFIGURATION**
 
 ![image](https://user-images.githubusercontent.com/115739667/234661086-d9398b5b-0df2-445b-860a-bba5c34cfe49.png)
  
-
 5. TEST CONFIGURATION & AUTO REGISTER FILES
 
 * TEST CONFIGURATION by clicking on the button 
@@ -75,7 +74,7 @@ A message will pop up confirming the configuration is successful
 
 ![image](https://user-images.githubusercontent.com/115739667/234661194-91603ef6-d92b-46dc-9208-fccbb6801f4d.png)
 
-* AUTO REGISTER FILES by clicking on the button will confirm you how many files have been registered
+* AUTO REGISTER FILES by clicking on the button will confirm  how many files have been registered
 
 ![image](https://user-images.githubusercontent.com/115739667/234661593-f75ab506-41b6-4393-babe-e991d65a5e82.png)
 
@@ -85,16 +84,12 @@ You can now go to your **Projects**, and you will see the new file(s) uploaded u
 
 ## 3. Launch Cellranger count task
 
-* Select your files and create a file list
+* Select your Fasq collection
 
-![Screenshot 2023-04-26 at 3 55 43 PM](https://user-images.githubusercontent.com/115739667/234689229-18619543-743d-49fc-b45a-ffbc80c49317.png)
+<kbd>![image](https://user-images.githubusercontent.com/115739667/234977275-2860c0a1-7c7e-4f4e-b536-abc84978c49d.png)</kbd>
 
 Note: In most cases, more than one file is needed to run your Cellranger project. 
 However, if you only use one file, file creation will not be required. Simply select the file and launch the task as it is.
-
-* File/ FastQL list creation
-
-![image](https://user-images.githubusercontent.com/115739667/234689511-ba7f0a54-fa7e-4716-a045-8e02ce021f4c.png)
 
  * Launch 
 
@@ -114,8 +109,7 @@ Click on the Launch button, select the tool and **Launch cellranger count**
 
 3. Set up your Task parameters (transcription path and FASTQS data and prefix)
 
-![image](https://user-images.githubusercontent.com/115739667/234687496-6bf3a95f-4e2f-4b82-af06-282d70922658.png)
-
+![image](https://user-images.githubusercontent.com/115739667/234977064-6ffa608f-52ba-4930-858f-ed6d6db3343e.png)
 4. Click Start cellranger-count
 
 Once the task is running, you will get a notification advising the task is launched
