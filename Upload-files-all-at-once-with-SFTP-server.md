@@ -46,7 +46,10 @@ This will show a list of Data Providers you have access to. The two special Data
 
 ![image](https://user-images.githubusercontent.com/115739667/235228558-66f78556-9834-42b7-ac46-fd403b7fa03c.png)
 
-Click the 'Browse' link
+Click the 'Browse' link and you should see a list of files you already uploaded
+
+  * Check boxes for all files
+  * If the file format is not automatically detected correctly (e.g. "TextFile"), fix this by selecting the file format with the drop down menu under "Type" (click on "All files as…").
 
 ![image](https://user-images.githubusercontent.com/115739667/235228939-0c61991c-218f-4240-870a-3d4e92e5d62a.png)
 
