@@ -97,17 +97,16 @@ However, new collection creation will not be required if you only use one file. 
 
 Click on the Launch button, select the tool and execution server then **Launch cellranger count**
 
-![image](https://user-images.githubusercontent.com/115739667/235201113-2ad66f5e-c9dc-4f4c-af5f-ec6d3342579a.png)
-
+<kbd>[image](https://user-images.githubusercontent.com/115739667/235201113-2ad66f5e-c9dc-4f4c-af5f-ec6d3342579a.png)</kbd>
 * Task parameters settings
 
 1. Choose the data provider to save your results to (for example MainStore)
 
-![image](https://user-images.githubusercontent.com/115739667/234662517-6aa3af69-cb75-426e-89b3-60e3ac45cfb3.png)
+<kbd>[image](https://user-images.githubusercontent.com/115739667/234662517-6aa3af69-cb75-426e-89b3-60e3ac45cfb3.png)</kbd>
 
 2. Select your Project
 
-![image](https://user-images.githubusercontent.com/115739667/234662646-ad4fba77-6432-4bec-b182-0a0b95064c4c.png)
+<kbd>![image](https://user-images.githubusercontent.com/115739667/234662646-ad4fba77-6432-4bec-b182-0a0b95064c4c.png)</kbd>
 
 3. Set up your Task parameters (transcription path and FASTQS data and prefix)
 
@@ -117,27 +116,27 @@ Click on the Launch button, select the tool and execution server then **Launch c
 
 Once the task is running, you will get a notification advising the task is launched
 
-![image](https://user-images.githubusercontent.com/115739667/235202748-812000e4-809c-44d4-bdfc-7e171d278647.png)
+<kbd>![image](https://user-images.githubusercontent.com/115739667/235202748-812000e4-809c-44d4-bdfc-7e171d278647.png)</kbd>
 
-![image](https://user-images.githubusercontent.com/115739667/235206198-52a43758-437a-4e87-aa30-b5653b0f1fdc.png)
+<kbd>![image](https://user-images.githubusercontent.com/115739667/235206198-52a43758-437a-4e87-aa30-b5653b0f1fdc.png)</kbd>
 
 Note: 2 tasks are created as they are 2 FASTQfiles in the FASTQ collection.
 
 * click on Tasks to monitor the status of your task(s)
 
-![image](https://user-images.githubusercontent.com/115739667/235203252-78fc05d9-dddc-4dc1-a589-75c21d385b52.png)
+<kbd>![image](https://user-images.githubusercontent.com/115739667/235203252-78fc05d9-dddc-4dc1-a589-75c21d385b52.png)</kbd>
 
 * Once your task is completed (or failed), you will get a new notification
 
 * Go back to your task (by clicking on the task name) where you can see the information of your task including the input and output results
 
-![image](https://user-images.githubusercontent.com/115739667/235205394-3e7e1b22-f483-482c-8b6f-9183caa176ff.png)
+<kbd>![image](https://user-images.githubusercontent.com/115739667/235205394-3e7e1b22-f483-482c-8b6f-9183caa176ff.png)</kbd>
 
 * Click on the Output files to view your results
 
-![image](https://user-images.githubusercontent.com/115739667/234685323-7570b03b-cd16-48e2-be05-40f960dc0d82.png)
+<kbd>![image](https://user-images.githubusercontent.com/115739667/234685323-7570b03b-cd16-48e2-be05-40f960dc0d82.png)</kbd>
 
-![image](https://user-images.githubusercontent.com/115739667/234685379-18d7257b-9dfc-4cf5-ad13-211607f53f26.png)
+<kbd>![image](https://user-images.githubusercontent.com/115739667/234685379-18d7257b-9dfc-4cf5-ad13-211607f53f26.png)</kbd>
 
 * Expand the outs file, as an example click on the web_summary_html and you will see the Cell Ranger counts results of your task
 
