@@ -38,6 +38,6 @@
 #### 9. [[Help and User Support]]
 
 #### [[APPENDIX]] 
-###### [[CELL RANGER TOOL]]
+###### [[CELLRANGER COUNT TOOL]]
       
 #### [[Acknowledging NeuroHub and CBRAIN]]
