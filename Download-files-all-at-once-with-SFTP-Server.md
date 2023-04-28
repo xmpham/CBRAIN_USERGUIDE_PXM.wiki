@@ -1,4 +1,4 @@
-* Select the file(s) you want to download (1)
+* Select the file(s) you want to download 
 * Click "copy"
 
 <kbd>![image](https://user-images.githubusercontent.com/115739667/224405424-79d94315-c2c6-42ea-adc4-a3811f9345db.png)</kbd>
