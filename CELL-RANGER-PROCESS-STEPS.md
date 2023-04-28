@@ -11,7 +11,7 @@ A new window will pop up, allowing you to enter the name and description of your
 * Click Create
 * CBRAIN will confirm the creation 
 * The new project will be available on your Projects list view
-* You can invite others to join your project by clicking on _ Edit_ 
+* You can invite others to join your project by clicking on _Edit_ 
 
 <kbd>![Screenshot 2023-04-27 at 2 55 13 PM](https://user-images.githubusercontent.com/115739667/234964476-74913960-171f-493e-9ae2-8fb42908e5cd.png)</kbd>
 
