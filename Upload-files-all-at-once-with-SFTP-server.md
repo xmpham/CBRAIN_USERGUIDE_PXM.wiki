@@ -40,7 +40,7 @@ Once your data files are uploaded, you need to **register** the files into CBRAI
 
 At the very top of CBRAIN page is a link called _Resources_ which expands into a list. From that list, click on 'Data Providers'. 
 
-![data provider](https://user-images.githubusercontent.com/115739667/222544801-b1314dff-75d0-4a54-9cad-7bbbbdc1cee6.png)
+<kbd>![Screenshot 2023-04-28 at 2 10 16 PM](https://user-images.githubusercontent.com/115739667/235222472-08058556-0a17-474a-ac8a-a9bb22400fa5.png)</kbd>
 
 This will show a list of Data Providers you have access to. The two special Data Providers SFTP-1 and SFTP-2 will be listed and each will be provided with a 'Browse' link. Click the 'Browse' link, which will get you to one of these pages:
 
