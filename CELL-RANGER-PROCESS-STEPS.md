@@ -23,9 +23,7 @@ There are four ways to [Transfer data](How-to-Transfer-files) in and out of CBRA
 * Transfer files using the Web browser
 * Upload or download files using a SFTP client to a special Data Provider
 * Ask the CBRAIN admins to configure one or several Data Providers directly on a user's machine or at a user's lab.
-* Create your own private data provider
-
-##### If you are wondering, you can check the process of how to [[Configure a private data provider]]
+* [[Configure a private data provider]]
 
 1. Go to NEUROHOB ->MAIN PAGE->STORAGE
 
