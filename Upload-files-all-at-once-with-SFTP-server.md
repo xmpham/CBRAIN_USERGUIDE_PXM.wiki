@@ -53,8 +53,6 @@ Click the 'Browse' link and you should see a list of files you already uploaded
 
 ![image](https://user-images.githubusercontent.com/115739667/235228939-0c61991c-218f-4240-870a-3d4e92e5d62a.png)
 
-![image](https://user-images.githubusercontent.com/115739667/221960793-abea36f5-b841-4bf7-86dc-0e628ce97d19.png)
-
 * Move Files from Temporary Storage SFTP Server to Data Provider
   * Click on "Resources", drop down menu to "Data Providers"
 [[/interface-guides/user-guides/images/go_to_dp.png]]
