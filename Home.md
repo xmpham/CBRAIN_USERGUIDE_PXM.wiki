@@ -47,7 +47,6 @@ CBRAIN is a simple user interface with no computer programming expertise require
 #### 9. [[Help and User Support]]
 
 #### [[APPENDIX]]
-       * [[CELL RANGER PROCESS STEPS]]
 
 #### [[Acknowledging NeuroHub and CBRAIN]]
 
