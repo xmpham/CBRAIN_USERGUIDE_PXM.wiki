@@ -95,9 +95,9 @@ However, new collection creation will not be required if you only use one file. 
 
  * Launch 
 
-Click on the Launch button, select the tool and **Launch cellranger count**
+Click on the Launch button, select the tool and execution server then **Launch cellranger count**
 
- ![image](https://user-images.githubusercontent.com/115739667/234662388-f97ce882-8c9d-4842-887e-ec6a9e759057.png)
+![image](https://user-images.githubusercontent.com/115739667/235201113-2ad66f5e-c9dc-4f4c-af5f-ec6d3342579a.png)
 
 * Task parameters settings
 
@@ -112,20 +112,22 @@ Click on the Launch button, select the tool and **Launch cellranger count**
 3. Set up your Task parameters (transcription path and FASTQS data and prefix)
 
 ![image](https://user-images.githubusercontent.com/115739667/234977064-6ffa608f-52ba-4930-858f-ed6d6db3343e.png)
+
 4. Click Start cellranger-count
 
 Once the task is running, you will get a notification advising the task is launched
 
-![image](https://user-images.githubusercontent.com/115739667/234668851-447eec40-1403-4917-9ecf-16f3f243a85d.png)
+![image](https://user-images.githubusercontent.com/115739667/235202748-812000e4-809c-44d4-bdfc-7e171d278647.png)
 
 * click on Tasks to monitor the status of your task(s)
 
-![image](https://user-images.githubusercontent.com/115739667/234668953-5669ab2e-eb1a-45ef-a9e5-c354de0f3112.png)
+![image](https://user-images.githubusercontent.com/115739667/235203252-78fc05d9-dddc-4dc1-a589-75c21d385b52.png)
 
 * Once your task is completed (or failed), you will get a new notification
+
 * Go back to your task (by clicking on the task name) where you can see the information of your task including the input and output results
 
-![image](https://user-images.githubusercontent.com/115739667/234684960-d47f680f-1153-49c0-b632-99d6b3d1a54b.png)
+![image](https://user-images.githubusercontent.com/115739667/235205394-3e7e1b22-f483-482c-8b6f-9183caa176ff.png)
 
 * Click on the Output files to view your results
 
@@ -133,26 +135,7 @@ Once the task is running, you will get a notification advising the task is launc
 
 ![image](https://user-images.githubusercontent.com/115739667/234685379-18d7257b-9dfc-4cf5-ad13-211607f53f26.png)
 
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-	Click on the Output files link to view your results
-
- 
-	Expand the outs file, as an example click on the web_summary_html and you will see the Cell Ranger counts results of your task
+* Expand the outs file, as an example click on the web_summary_html and you will see the Cell Ranger counts results of your task
 
 
  
