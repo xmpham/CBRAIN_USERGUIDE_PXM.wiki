@@ -1,17 +1,17 @@
 * Select the file(s) you want to download (1)
 * Click "copy"
 
-![image](https://user-images.githubusercontent.com/115739667/224405424-79d94315-c2c6-42ea-adc4-a3811f9345db.png)
+<kbd>![image](https://user-images.githubusercontent.com/115739667/224405424-79d94315-c2c6-42ea-adc4-a3811f9345db.png)</kbd>
 * Select a SFTP data provider in this case "SFTP-1" from drop down menu 
 * Click "copy"
 
-![image](https://user-images.githubusercontent.com/115739667/224405613-117c400a-c0f4-4f14-a332-c289ad8aeb61.png)
+<kbd>![image](https://user-images.githubusercontent.com/115739667/224405613-117c400a-c0f4-4f14-a332-c289ad8aeb61.png)</kbd>
 
 ##### Method 1: Filezilla or other GUI interface SFTP client
 
 * Open Filezilla (or other) application
 * Use same SFTP settings as before (section (#3.2)), but transfer files in the opposite direction
-*Drag/drop files from SFTP-1 to your computer
+* Drag/drop files from SFTP-1 to your computer
 
 ##### Method 2: Command line SFTP
 
