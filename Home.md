@@ -25,7 +25,7 @@ CBRAIN is a simple user interface with no computer programming expertise require
        * [Method 2: Command line SFTP](Upload-files-all-at-once-with-SFTP-server#method-2-Command-line-sftp)
        * [Common part: Move Files from Temporary Storage SFTP Server to Data Provider](Upload-files-all-at-once-with-SFTP-server#common_part_3)
    3. [[Request for a Site Data Provider]]
-   4. [[Create your private Data Provider]]
+   4. [[Configure a private data provider]]
 
 #### 4. [[Launch Task]]
 
@@ -47,7 +47,6 @@ CBRAIN is a simple user interface with no computer programming expertise require
 #### 9. [[Help and User Support]]
 
 ###  [[APPENDIX]]
-######   [[
 ######   [[CELL RANGER PROCESS STEPS]]
       
 
