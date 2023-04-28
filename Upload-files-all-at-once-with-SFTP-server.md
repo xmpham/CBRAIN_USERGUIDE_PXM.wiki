@@ -38,7 +38,7 @@ Once your data files are uploaded, you need to **register** the files into CBRAI
 
 #### Common part: Move Files from Temporary Storage SFTP Server to Data Provider
 
-At the very top of CBRAIN page is a link called _Resources_ which expands into a list. From that list, click on 'Data Providers'. 
+At the top of CBRAIN page, go to _Resources_  and click on 'Data Providers' 
 
 <kbd>![Screenshot 2023-04-28 at 2 10 16 PM](https://user-images.githubusercontent.com/115739667/235222472-08058556-0a17-474a-ac8a-a9bb22400fa5.png)</kbd>
 
