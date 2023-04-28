@@ -10,7 +10,7 @@
 ##### Method 1: Filezilla or other GUI interface SFTP client
 
 * Open Filezilla (or other) application
-* Use same SFTP settings as before (section (#3.2)), but transfer files in the opposite direction
+* Use same SFTP settings as before ([3.2](Upload-files-all-at-once-with-SFTP-server)), but transfer files in the opposite direction
 * Drag/drop files from SFTP-1 to your computer
 
 ##### Method 2: Command line SFTP
