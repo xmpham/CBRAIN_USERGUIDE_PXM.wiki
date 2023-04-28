@@ -37,4 +37,7 @@
 
 #### 9. [[Help and User Support]]
 
+###  [[APPENDIX]]
+######   [[CELL RANGER PROCESS STEPS]]
+
 #### [[Acknowledging NeuroHub and CBRAIN]]
