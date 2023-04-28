@@ -119,6 +119,10 @@ Once the task is running, you will get a notification advising the task is launc
 
 ![image](https://user-images.githubusercontent.com/115739667/235202748-812000e4-809c-44d4-bdfc-7e171d278647.png)
 
+![image](https://user-images.githubusercontent.com/115739667/235206198-52a43758-437a-4e87-aa30-b5653b0f1fdc.png)
+
+Note: 2 tasks are created as they are 2 FASTQfiles in the FASTQ collection.
+
 * click on Tasks to monitor the status of your task(s)
 
 ![image](https://user-images.githubusercontent.com/115739667/235203252-78fc05d9-dddc-4dc1-a589-75c21d385b52.png)
