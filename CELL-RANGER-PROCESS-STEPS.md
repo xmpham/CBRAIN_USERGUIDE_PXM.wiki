@@ -19,14 +19,13 @@ A new window will pop up, allowing you to enter the name and description of your
 
 ## 2. Upload your file(s) from Compute Canada to CBRAIN 
 
-There are four ways to [Transfer data](Upload-files) and out of CBRAIN:
+There are four ways to [Transfer data](Upload-files) in and out of CBRAIN:
 * Transfer files using the Web browser
 * Upload or download files using a SFTP client to a special Data Provider
 * Ask the CBRAIN admins to configure one or several Data Providers directly on a user's machine or at a user's lab.
 * Create your own private data provider
 
-##### Example: Process by creating your own private data provider
-To create a private data provider, please follow the steps:
+##### Example: Configure a private data provider
 
 1. Go to NEUROHOB ->MAIN PAGE->STORAGE
 
@@ -49,11 +48,13 @@ In this example, I want to move a file from Compute Canada Beluga to the private
 
 Before saving your configuration, you will need to configure the SSH in your host storage.
 A public SSH key needs to be added to the authorized keys of the user on the host. Paste the SSH key bellow in a text file 
-•	If you use the nano or pico text editor, please make sure to use the
+
+* If you use the nano or pico text editor, please make sure to use the
 `-w`
 option to prevent the editor from splitting the line of the key. The SSH key must all be in a single long line
-•	Run a command to add it to the authorized keys file on the host, as for an example the below one:
-ssh-copy-id -f -i key.pub username@hostname
+
+* Run a command to add it to the authorized keys file on the host, as for an example the below one:
+`ssh-copy-id -f -i key.pub username@hostname`
 
 ![image](https://user-images.githubusercontent.com/115739667/234660697-de9acbe1-d903-48e4-ba86-fc4475890fff.png)
 
@@ -69,7 +70,8 @@ Now, you can save the configuration by clicking on **SAVE CONFIGURATION**
  
 5. TEST CONFIGURATION & AUTO REGISTER FILES
 
-* TEST CONFIGURATION by clicking on the button 
+* TEST CONFIGURATION by clicking on the button
+ 
 A message will pop up confirming the configuration is successful
 
 ![image](https://user-images.githubusercontent.com/115739667/234661194-91603ef6-d92b-46dc-9208-fccbb6801f4d.png)
@@ -84,12 +86,12 @@ You can now go to your **Projects**, and you will see the new file(s) uploaded u
 
 ## 3. Launch Cellranger count task
 
-* Select your Fasq collection
+* Select a FASTQ collection
 
 <kbd>![image](https://user-images.githubusercontent.com/115739667/234977275-2860c0a1-7c7e-4f4e-b536-abc84978c49d.png)</kbd>
 
 Note: In most cases, more than one file is needed to run your Cellranger project. 
-However, if you only use one file, file creation will not be required. Simply select the file and launch the task as it is.
+However, new collection creation will not be required if you only use one file. Simply select the file and launch the task as it is.
 
  * Launch 
 
