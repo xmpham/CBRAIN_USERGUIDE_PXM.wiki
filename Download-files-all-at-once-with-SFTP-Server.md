@@ -28,9 +28,9 @@ Use commands to change to the right directory and download files:
 
 ##### Common part: Delete your data from the temporary storage SFTP Server
 
-* Click on "Resources" and drop down menu to "Data Providers"
-[[/interface-guides/user-guides/images/go_to_dp.png]]
-* Click on "Browse" to right of your Data Provider (e.g. SFTP-Brainstorm)
-[[/interface-guides/user-guides/images/go_browse.png]]
-* Check boxes for all files that you want to delete and click "Delete Files"
-[[/interface-guides/user-guides/images/delete_files.png]]
+* Click on "Resources" and drop-down menu to "Data Providers"
+<kbd>![Screenshot 2023-04-28 at 2 10 16 PM](https://user-images.githubusercontent.com/115739667/235222472-08058556-0a17-474a-ac8a-a9bb22400fa5.png)</kbd>
+* Click on "Browse" to the right of your Data Provider (e.g. SFTP-Brainstorm)
+<kbd>![image](https://user-images.githubusercontent.com/115739667/235222728-c7faeedb-9466-4462-8c3b-fb2a4e9cd856.png)[[/interface-guides/user-guides/images/go_browse.png]]</kbd>
+* Select the files you want to delete and click "Delete Files"
+<kbd>![image](https://user-images.githubusercontent.com/115739667/235223109-0b104a3d-4bda-4502-b53c-e62bd4ea3f66.png)</kbd>
