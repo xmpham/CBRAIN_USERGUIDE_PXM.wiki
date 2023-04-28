@@ -97,20 +97,15 @@ However, new collection creation will not be required if you only use one file. 
 
 Click on the Launch button, select the tool and execution server then **Launch cellranger count**
 
-<kbd>[image](https://user-images.githubusercontent.com/115739667/235201113-2ad66f5e-c9dc-4f4c-af5f-ec6d3342579a.png)</kbd>
+<kbd>![image](https://user-images.githubusercontent.com/115739667/235201113-2ad66f5e-c9dc-4f4c-af5f-ec6d3342579a.png)</kbd>
+
 * Task parameters settings
 
 1. Choose the data provider to save your results to (for example MainStore)
-
-<kbd>[image](https://user-images.githubusercontent.com/115739667/234662517-6aa3af69-cb75-426e-89b3-60e3ac45cfb3.png)</kbd>
-
-2. Select your Project
-
-<kbd>![image](https://user-images.githubusercontent.com/115739667/234662646-ad4fba77-6432-4bec-b182-0a0b95064c4c.png)</kbd>
-
+2. Choose your project
 3. Set up your Task parameters (transcription path and FASTQS data and prefix)
 
-![image](https://user-images.githubusercontent.com/115739667/234977064-6ffa608f-52ba-4930-858f-ed6d6db3343e.png)
+<kbd>![image](https://user-images.githubusercontent.com/115739667/234977064-6ffa608f-52ba-4930-858f-ed6d6db3343e.png)</kbd>
 
 4. Click Start cellranger-count
 
