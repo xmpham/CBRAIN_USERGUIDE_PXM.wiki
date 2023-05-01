@@ -1,4 +1,5 @@
-[Cellranger count](https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/using/count)
+
+This Cheat Sheet section will provide the step-by-step process of one of CBRAIN genetic tool [Cellranger count](https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/using/count)
 
 
 ## 1. Create YOUR project 
