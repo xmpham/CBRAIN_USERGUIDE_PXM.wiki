@@ -55,18 +55,21 @@ Click the 'Browse' link and you should see a list of files you already uploaded
 
 * Move Files from Temporary Storage SFTP Server to Data Provider
   * Click on "Resources", drop down menu to "Data Providers"
-[[/interface-guides/user-guides/images/go_to_dp.png]]
   * Click on "Browse" to the right of your "Data Provider"
-[[/interface-guides/user-guides/images/go_browse.png]]
   * You should see a list of files you already uploaded
   * Check boxes for all files
   * If the file format is not automatically detected correctly (e.g. "TextFile"), fix this by selecting the file format with the drop down menu under "Type" (click on "All files as…").
-[[/interface-guides/user-guides/images/browse.png]]
+
+![image](https://user-images.githubusercontent.com/115739667/235514719-f4a72ece-9509-4ca2-9a53-14c38046cc73.png)
+
 * Move your files from the temporary server to "MainStore":
   * Click on "Register Files" tab
   * Choose project where the files will go (e.g. "Example")
   * Select "Move the files to Data Provider"
   * Choose Data Provider where the files will go (e.g. "MainStore")
   * Click "Register the files"
-[[/interface-guides/user-guides/images/register.png]]
+
+![image](https://user-images.githubusercontent.com/115739667/235515137-04bfccf8-e79b-480d-9f3c-c251ca01ecdb.png)
+
+
   * Note that if you register a large number of files, this can take some time
