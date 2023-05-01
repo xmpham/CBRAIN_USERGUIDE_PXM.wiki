@@ -13,7 +13,7 @@ A new window will pop up, allowing you to enter the name and description of your
 <kbd>![image](https://user-images.githubusercontent.com/115739667/234963333-6819c164-09f2-4779-bf6f-bb2fd1ae4d16.png)</kbd>
 
 * Click Create
-* CBRAIN will confirm the creation 
+* CBRAIN will confirm the project creation 
 * The new project will be available on your Projects list view
 * You can invite others to join your project by clicking on _Edit_ 
 
