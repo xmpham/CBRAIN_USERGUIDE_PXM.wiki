@@ -1,4 +1,4 @@
-If you only have a few files to upload, you may simply upload them one by one:
+If you only have a few files (up to 400MB by file) to upload, you may simply upload them one by one:
 
 * Click on the required project (remember you can search project by name)
 
