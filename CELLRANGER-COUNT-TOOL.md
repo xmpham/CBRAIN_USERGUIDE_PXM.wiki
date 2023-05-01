@@ -21,7 +21,7 @@ A new window will pop up, allowing you to enter the name and description of your
 
 <kbd>![image](https://user-images.githubusercontent.com/115739667/234964772-e9dfd5d4-064b-42a4-bbb3-4c0e2049d338.png)</kbd>
 
-## 2. Upload your file(s) from Compute Canada to CBRAIN 
+## 2. Upload your file(s) to CBRAIN 
 
 There are four ways to [Transfer data](How-to-Transfer-files) in and out of CBRAIN:
 * Transfer files using the Web browser
