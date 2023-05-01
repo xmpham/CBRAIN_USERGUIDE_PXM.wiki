@@ -24,7 +24,7 @@ A new window will pop up, allowing you to enter the name and description of your
 ## 2. Upload your file(s) to CBRAIN 
 
 There are four ways to [Transfer data](How-to-Transfer-files) in and out of CBRAIN:
-* Transfer files using the Web browser
+* Transfer files [one by one](Upload-files-one-by-one) using the Web browser (works only for small files)
 * Upload or download files using a [SFTP](Upload-files-all-at-once-with-SFTP-server) client to a special Data Provider
 * Ask the CBRAIN admins to configure one or several Data Providers directly on a user's machine or at a user's lab.
 * [[Configure a private data provider]]
