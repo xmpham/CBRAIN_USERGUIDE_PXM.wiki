@@ -48,16 +48,7 @@ This will show a list of Data Providers you have access to. The two special Data
 
 Click the 'Browse' link and you should see a list of files you already uploaded
 
-  * Check boxes for all files
-  * If the file format is not automatically detected correctly (e.g. "TextFile"), fix this by selecting the file format with the drop down menu under "Type" (click on "All files as…").
-
-![image](https://user-images.githubusercontent.com/115739667/235228939-0c61991c-218f-4240-870a-3d4e92e5d62a.png)
-
-* Move Files from Temporary Storage SFTP Server to Data Provider
-  * Click on "Resources", drop down menu to "Data Providers"
-  * Click on "Browse" to the right of your "Data Provider"
-  * You should see a list of files you already uploaded
-  * Check boxes for all files
+  * Select the files to be registered
   * If the file format is not automatically detected correctly (e.g. "TextFile"), fix this by selecting the file format with the drop down menu under "Type" (click on "All files as…").
 
 ![image](https://user-images.githubusercontent.com/115739667/235514719-f4a72ece-9509-4ca2-9a53-14c38046cc73.png)
