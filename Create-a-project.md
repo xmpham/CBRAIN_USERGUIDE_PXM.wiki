@@ -14,4 +14,4 @@ You are sent to the project summary page.  A project is a storage space unit for
   * Projects are colour coded according to whether each project is Personal (blue), Shared (green), Site (purple), Public (brown) or  All (white).
   * In this case, the "Example" we created is Personal (blue).
 
-<kbd>[image](https://user-images.githubusercontent.com/115739667/222528874-67d37bdf-e3b7-4fc7-a2d9-48c6ece416da.png</kbd>
+<kbd>![image](https://user-images.githubusercontent.com/115739667/222528874-67d37bdf-e3b7-4fc7-a2d9-48c6ece416da.png)</kbd>
