@@ -32,7 +32,7 @@ It is very convenient to use a graphical user interface SFTP Client as described
 
 Command-line users of MacOS X or Linux can connect using this sftp command, for instance:
 
-`unix% sftp -o port=7500 myusername@ace-cbrain-1.cbrain.mcgill.ca`
+``unix% sftp -o port=7500 myusername@ace-cbrain-1.cbrain.mcgill.ca``
 
 Once your data files are uploaded, you need to **register** the files into CBRAIN before they can be processed. 
 
