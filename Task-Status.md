@@ -1,5 +1,6 @@
 
-You can continuously check the _Task_ page to monitor the status of your task(s)
+You can continuously check the _Task_ page to monitor the status of your task(s) by looking at the **Current Status**.
+
 ![image](https://user-images.githubusercontent.com/115739667/223229497-742b868f-9a74-45f6-ba42-08aaafe9bf3c.png)
 
 ![image](https://user-images.githubusercontent.com/115739667/223230228-5e4532e8-74b6-4124-8b0b-3e84cb2b45f1.png)
