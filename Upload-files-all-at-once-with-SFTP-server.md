@@ -48,7 +48,7 @@ At the top of CBRAIN page, go to _Resources_  and click on 'Data Providers'
 
 This will show a list of Data Providers you have access to. The two special Data Providers SFTP-1 and SFTP-2 will be listed and each will be provided with a 'Browse' link.
 
-<kbd>[image](https://user-images.githubusercontent.com/115739667/235228558-66f78556-9834-42b7-ac46-fd403b7fa03c.png)</kbd>
+<kbd>![image](https://user-images.githubusercontent.com/115739667/235228558-66f78556-9834-42b7-ac46-fd403b7fa03c.png)</kbd>
 
 Click the 'Browse' link and you should see a list of files you already uploaded
 
