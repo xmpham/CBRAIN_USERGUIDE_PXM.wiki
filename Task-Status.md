@@ -1,18 +1,23 @@
 
 You can continuously check the _Task_ page to monitor the status of your task(s) by looking at the **Current Status**.
 
-![image](https://user-images.githubusercontent.com/115739667/223229497-742b868f-9a74-45f6-ba42-08aaafe9bf3c.png)
+<kbd>![image](https://user-images.githubusercontent.com/115739667/223229497-742b868f-9a74-45f6-ba42-08aaafe9bf3c.png)</kbd>
 
-![image](https://user-images.githubusercontent.com/115739667/223230228-5e4532e8-74b6-4124-8b0b-3e84cb2b45f1.png)
+<kbd>![image](https://user-images.githubusercontent.com/115739667/223230228-5e4532e8-74b6-4124-8b0b-3e84cb2b45f1.png)</kbd>
 
 * **Troubleshooting errors - Check the Log Information**: As a task is running, the log information is generated. If there are red error messages and the task did not complete,  click on the task name to check the log information to see what happened.
 
-![image](https://user-images.githubusercontent.com/115739667/223230970-69f7445e-5df4-41b2-961f-355484441d49.png)
-   * Scroll down to see log information - the following is an example of part of the log (not all lines are shown).
-![image](https://user-images.githubusercontent.com/115739667/223544494-f4b995ad-83bf-49ab-9927-28f8dce3d01e.png)
+<kbd>![image](https://user-images.githubusercontent.com/115739667/223230970-69f7445e-5df4-41b2-961f-355484441d49.png)</kbd>
 
-<img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50"> **Trigger Error Recovery/ Retry failed** If a task fails, you can try to recover the error from the task itself or from the project page:
- * Steps for Trigger Error Recovery:
+   * Scroll down to see log information - the following is an example of part of the log (not all lines are shown).
+
+<kbd>![image](https://user-images.githubusercontent.com/115739667/223544494-f4b995ad-83bf-49ab-9927-28f8dce3d01e.png)</kbd>
+
+<kbd>!img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50"></kbd>
+
+**Trigger Error Recovery/ Retry failed** If a task fails, you can try to recover the error from the task itself or from the project page:
+ 
+* Steps for Trigger Error Recovery:
     * Click on "Projects" menu, then name of project.
     * Click on "Tasks" tab, then check box to select failed task.
     * Click on "For Failed Tasks", then _Trigger Error Recovery_
