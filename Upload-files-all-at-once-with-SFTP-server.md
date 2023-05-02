@@ -55,7 +55,7 @@ Click the 'Browse' link and you should see a list of files you already uploaded
   * Select the files to be registered
   * If the file format is not automatically detected correctly (e.g. "TextFile"), fix this by selecting the file format with the drop down menu under "Type" (click on "All files as…").
 
-![image](https://user-images.githubusercontent.com/115739667/235514719-f4a72ece-9509-4ca2-9a53-14c38046cc73.png)
+<kbd>![image](https://user-images.githubusercontent.com/115739667/235514719-f4a72ece-9509-4ca2-9a53-14c38046cc73.png)</kbd>
 
 * Move your files from the temporary server to "MainStore":
   * Click on "Register Files" tab
@@ -64,6 +64,6 @@ Click the 'Browse' link and you should see a list of files you already uploaded
   * Choose Data Provider where the files will go (e.g. "MainStore")
   * Click "Register the files"
 
-<kbd>[image](https://user-images.githubusercontent.com/115739667/235515137-04bfccf8-e79b-480d-9f3c-c251ca01ecdb.png)</kbd>
+<kbd>![image](https://user-images.githubusercontent.com/115739667/235515137-04bfccf8-e79b-480d-9f3c-c251ca01ecdb.png)</kbd>
 
   * Note that if you register a large number of files, this can take some time
