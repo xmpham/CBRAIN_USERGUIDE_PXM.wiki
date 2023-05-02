@@ -13,9 +13,8 @@ You can continuously check the _Task_ page to monitor the status of your task(s)
 
 <kbd>![image](https://user-images.githubusercontent.com/115739667/223544494-f4b995ad-83bf-49ab-9927-28f8dce3d01e.png)</kbd>
 
-<kbd>!img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50"></kbd>
-
-**Trigger Error Recovery/ Retry failed** If a task fails, you can try to recover the error from the task itself or from the project page:
+<img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50">
+**Trigger Error Recovery/ Retry failed** If a task fails, you can try to recover the error from the task itself or from the project page
  
 * Steps for Trigger Error Recovery:
     * Click on "Projects" menu, then name of project.
@@ -33,7 +32,8 @@ You can continuously check the _Task_ page to monitor the status of your task(s)
 
 If this does not resolve the issue, the problem is likely with the input files.
 
-<img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50"> **For Completed Tasks** If for some reasons, you would like to restart a completed task on, you can do the same using the Completed Tasks feature.
+<img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50"> **For Completed Tasks** 
+If for some reason, you would like to restart a completed task, you can do the same using the Completed Tasks feature.
 
 * Steps for Completed tasks:
     * Click on "Projects" menu, then select the project.
