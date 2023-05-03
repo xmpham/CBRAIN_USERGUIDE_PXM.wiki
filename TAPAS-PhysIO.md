@@ -15,6 +15,8 @@ Select your BIDS single subject directory or dataset and launch TAPAS_PhysIO.
 * Use Case: Select bids_directory.
 * FMRI Input: Select your BIDS directory.
 
+Note: In order to be run, the tool requires two types of files, the fMRI BOLD images and files containing physiological recordings from ECG or PPU devices for example. If the input file does not meet the requirement, the task will fail.
+
 <kbd>![image](https://user-images.githubusercontent.com/115739667/236021518-dbc5e60e-5e4e-4461-8a86-99d35a718441.png)</kbd>
 
 ## Log file parameters
