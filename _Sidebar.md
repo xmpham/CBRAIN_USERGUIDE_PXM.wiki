@@ -38,6 +38,11 @@
 #### 9. [[Help and User Support]]
 
 #### [[APPENDIX]] 
-###### [[CELLRANGER COUNT TOOL]]
+1. [[Tool inventory]]
+      * [[CELLRANGER COUNT TOOL]]
+      * [[fMRI prep]]
+      * [[SimpleFileExtractor]]
+      * [[TAPAS PhysIO]]      
+      * [[Oxford ASL]]
       
 #### [[Acknowledging NeuroHub and CBRAIN]]
