@@ -45,4 +45,4 @@
       * [[SimpleFileExtractor]]
       * [[TAPAS PhysIO]]      
      
-#### [[Acknowledging NeuroHub and CBRAIN]]
+#### [[Acknowledging CBRAIN]]
