@@ -33,13 +33,13 @@ This case is similar to the native MATLAB version of PhysIO. The user must separ
 * A physiological logfile containing cardiac and/or respiratory data.
 Select your fMRI file and physlogfile and launch TAPAS_PhysIO.
 
-##Task Parameters
+## Task Parameters
 * Use Case: Select manual_input.
 * FMRI Input: Select your fMRI file in .nii or .nii.gz format.
 
-##Log file parameters
+## Log file parameters
 * Set Logfile vendor to the appropriate physlogfile vendor format.
 * If your physlogfile contains cardiac data only, select it for Cardiac Logfile. If it is respiratory data only, select it for Respiration Logfile. OR, if it contains both, select it for Cardiac and Respiratory File.
 
-##Output
+## Output
 The PhysIO output will be placed in a single file collection in your project.
