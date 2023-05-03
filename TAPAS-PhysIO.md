@@ -15,6 +15,8 @@ Select your BIDS single subject directory or dataset and launch TAPAS_PhysIO.
 * Use Case: Select bids_directory.
 * FMRI Input: Select your BIDS directory.
 
+<kbd>![image](https://user-images.githubusercontent.com/115739667/236021518-dbc5e60e-5e4e-4461-8a86-99d35a718441.png)</kbd>
+
 ## Log file parameters
 * Set **Logfile vendor** to "Philips" or "BIDS" depending on the format of your physlog data (.txt or .log for Philips, .tsv for BIDS).
 * Leave **Cardiac logfile, Respiration logfile, and Cardiac and Respiratory logfile** blank. These will be read automatically from the input directory, assuming that the naming scheme is consistent and BIDS-valid for BOLD files and physlog files.
