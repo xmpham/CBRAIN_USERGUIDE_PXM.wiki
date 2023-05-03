@@ -41,8 +41,8 @@
 1. [[Tool inventory]]
       * [[CELLRANGER COUNT]]
       * [[fMRI prep]]
+      * [[Oxford ASL]]
       * [[SimpleFileExtractor]]
       * [[TAPAS PhysIO]]      
-      * [[Oxford ASL]]
-      
+     
 #### [[Acknowledging NeuroHub and CBRAIN]]
