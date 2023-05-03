@@ -48,7 +48,7 @@ CBRAIN is a simple user interface with no computer programming expertise require
 
 #### [[APPENDIX ]] 
   1. [[Tool inventory]]
-      * [[CELLRANGER COUNT TOOL]]
+      * [[CELLRANGER COUNT]]
       * [[fMRI prep]]
       * [[SimpleFileExtractor]]
       * [[TAPAS PhysIO]]      
