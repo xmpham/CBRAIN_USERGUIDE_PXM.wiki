@@ -1,3 +1,6 @@
-* [[CELLRANGER COUNT TOOL]]
-
-* [[TAPAS PhysIO]]
+  1. [[Tool inventory]]
+      * [[CELLRANGER COUNT TOOL]]
+      * [[fMRI prep]]
+      * [[SimpleFileExtractor]]
+      * [[TAPAS PhysIO]]      
+      * [[Oxford ASL]]
