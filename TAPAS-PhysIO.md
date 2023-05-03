@@ -2,7 +2,7 @@
 
 This page will walk through the process of running a PhysIO task through the CBRAIN interface.
 
-PhysIO on CBRAIN has two use cases: a BIDS single subject as input (bids_directory), or the individual BOLD and physlog files (manual_input).
+TAPASPhysIO has two use cases: a BIDS single subject as input (bids_directory), or the individual BOLD and physlog files (manual_input).
 
 # Case 1: BIDS directory
 This is currently only supported for Philips and BIDS format physlog files and there are no plans to expand to other file formats. It is recommended to convert your physlog data to BIDS format (.tsv) when organizing your data into a BIDS directory.
