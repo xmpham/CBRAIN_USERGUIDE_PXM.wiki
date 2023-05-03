@@ -7,8 +7,8 @@ Here is an example.
 
 Let say you have 20 CivetOuputs and you are interested in some of the thickness and surface files, deep in them. You select those 20 CivetOuputs and launch the SimpleFileExtractor tool. Then you provide your file patterns:
 
-*/thickness/*_30mm.txt
-*/surfaces/_30mm.txt
+`*/thickness/*_30mm.txt`
+`*/surfaces/_30mm.txt`
 
 When you run the tool, all the files matching these patterns will be extracted (copied) into a new FileCollection.
 
