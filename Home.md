@@ -46,12 +46,15 @@ CBRAIN is a simple user interface with no computer programming expertise require
 
 #### 9. [[Help and User Support]]
 
-#### [[APPENDIX]] 
-###### [[CELLRANGER COUNT TOOL]]
-###### [[fMRI prep]]
-###### [[SimpleFileExtractor]]
-###### [[TAPAS PhysIO]]      
-###### [[Oxford ASL]]
+#### [[APPENDIX ]] 
 
-#### [[Acknowledging NeuroHub and CBRAIN]]
+##### [[Tool inventory]]
+
+####### [[CELLRANGER COUNT TOOL]]
+####### [[fMRI prep]]
+####### [[SimpleFileExtractor]]
+####### [[TAPAS PhysIO]]      
+####### [[Oxford ASL]]
+
+##### [[Acknowledging NeuroHub and CBRAIN]]
 
