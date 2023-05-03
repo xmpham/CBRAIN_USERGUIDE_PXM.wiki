@@ -54,5 +54,5 @@ CBRAIN is a simple user interface with no computer programming expertise require
       * [[SimpleFileExtractor]]
       * [[TAPAS PhysIO]]       
 
-##### [[Acknowledging NeuroHub and CBRAIN]]
+##### [[Acknowledging CBRAIN]]
 
