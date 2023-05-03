@@ -40,7 +40,7 @@
 #### [[APPENDIX]] 
 1. [[Tool inventory]]
       * [[CELLRANGER COUNT]]
-      * [[fMRI prep]]
+      * [[FMRI prep]]
       * [[Oxford ASL]]
       * [[SimpleFileExtractor]]
       * [[TAPAS PhysIO]]      
