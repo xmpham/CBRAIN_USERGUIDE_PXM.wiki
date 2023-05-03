@@ -39,7 +39,7 @@
 
 #### [[APPENDIX]] 
 1. [[Tool inventory]]
-      * [[CELLRANGER COUNT TOOL]]
+      * [[CELLRANGER COUNT]]
       * [[fMRI prep]]
       * [[SimpleFileExtractor]]
       * [[TAPAS PhysIO]]      
