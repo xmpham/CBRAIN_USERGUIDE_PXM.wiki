@@ -34,7 +34,7 @@ There are four ways to [Transfer data](How-to-Transfer-files) in and out of CBRA
 
 ## 3. Launch Cellranger count task
 
-* Select a FASTQ collection
+* Select a [FASTQ](https://en.wikipedia.org/wiki/FASTQ_format) collection
 
 <kbd>![image](https://user-images.githubusercontent.com/115739667/234977275-2860c0a1-7c7e-4f4e-b536-abc84978c49d.png)</kbd>
 
