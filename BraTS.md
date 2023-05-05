@@ -27,28 +27,33 @@ There are four ways to [Transfer data](How-to-Transfer-files) in and out of CBRA
 
 ## 3. Launch BraTS task
 
-1. Select your input files
+* Select your input files
 
 Input requirements: 
-* One of the 4 structural MRI images (T1, T1CE, T2, FLAIR), preferably in NIfTI format
-* DICOM (to confirm)
+      * One of the 4 structural MRI images (T1, T1CE, T2, FLAIR), preferably in NIfTI format
+      * DICOM (to confirm)
 
 ![image](https://user-images.githubusercontent.com/115739667/236532203-1e5d1668-84e6-4af0-9f65-b6d99966fc87.png)
 
- * Launch 
+* Launch 
 
-Click on the Launch button, select the tool and execution server then **Launch cellranger count**
+Click on the Launch button, select the tool and execution server then **Launch BraTSpipeline**
 
-<kbd>![image](https://user-images.githubusercontent.com/115739667/235201113-2ad66f5e-c9dc-4f4c-af5f-ec6d3342579a.png)</kbd>
+<kbd>![image](https://user-images.githubusercontent.com/115739667/236537884-80e4d331-23e1-4ce7-a442-4997b114a384.png)</kbd>
 
 * Task parameters settings
 
 1. Choose the data provider to save your results to (for example MainStore)
 2. Choose your project
-3. Set up your Task parameters (transcription path and FASTQS data and prefix)
 
-<kbd>![image](https://user-images.githubusercontent.com/115739667/234977064-6ffa608f-52ba-4930-858f-ed6d6db3343e.png)</kbd>
+![image](https://user-images.githubusercontent.com/115739667/236539044-19a655e7-d660-4a17-8c53-9a724f7cd7b4.png)
 
-4. Click Start cellranger-count
+3. Set up your Task parameters
+
+<kbd>![image](https://user-images.githubusercontent.com/115739667/236539271-623a1965-7940-4a8a-bc21-f054270f8836.png)</kbd>
+
+<kbd>![image](https://user-images.githubusercontent.com/115739667/236539504-d0143fa0-fa70-46d9-a9c1-419b7a37ada5.png)</kbd>
+
+4. Click Start BraTS pipeline
 
 Once the task is running, you will get a notification advising the task is launched
