@@ -52,7 +52,7 @@ Click on the Launch button, select the tool and execution server then **Launch B
 
 <kbd>![image](https://user-images.githubusercontent.com/115739667/236539271-623a1965-7940-4a8a-bc21-f054270f8836.png)</kbd>
 
-<kbd>![image](https://user-images.githubusercontent.com/115739667/236539504-d0143fa0-fa70-46d9-a9c1-419b7a37ada5.png)</kbd>
+<kbd>![image](https://user-images.githubusercontent.com/115739667/236540189-30d86284-5e28-4834-b1fe-bb5a5fa8f1ba.png)</kbd>
 
 4. Click Start BraTS pipeline
 
