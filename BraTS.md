@@ -15,6 +15,7 @@ A new window will pop up, allowing you to enter the name and description of your
 
 <kbd>!<img width="1425" alt="Screenshot 2023-05-05 at 1 57 51 PM" src="https://user-images.githubusercontent.com/115739667/236533564-0f306842-d890-4897-a021-28c3a6e8846a.png"></kbd>
 
+<kbd>![image](https://user-images.githubusercontent.com/115739667/236534186-6e4f3c94-fba2-4182-84f2-4c8a94df31e3.png)</kbd>
 
 Input
 
