@@ -27,11 +27,11 @@ There are four ways to [Transfer data](How-to-Transfer-files) in and out of CBRA
 
 ## 3. Launch BraTS task
 
-Select your input files
+1. Select your input files
 
 Input requirements: 
-    * One of the 4 structural MRI images (T1, T1CE, T2, FLAIR), preferably in NIfTI format
-    * DICOM (to confirm)
+* One of the 4 structural MRI images (T1, T1CE, T2, FLAIR), preferably in NIfTI format
+* DICOM (to confirm)
 
 ![image](https://user-images.githubusercontent.com/115739667/236532203-1e5d1668-84e6-4af0-9f65-b6d99966fc87.png)
 
