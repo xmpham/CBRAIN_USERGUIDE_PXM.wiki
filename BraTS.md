@@ -18,3 +18,5 @@ Input
 One of the 4 structural MRI images (T1, T1CE, T2, FLAIR), preferably in NIfTI format
 DICOM
 
+![image](https://user-images.githubusercontent.com/115739667/236532203-1e5d1668-84e6-4af0-9f65-b6d99966fc87.png)
+
