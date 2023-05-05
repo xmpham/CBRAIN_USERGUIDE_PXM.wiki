@@ -59,3 +59,16 @@ Click on the Launch button, select the tool and execution server then **Launch B
 Once the task is running, you will get a notification advising the task is launched
 
 <kbd>![image](https://user-images.githubusercontent.com/115739667/236540543-12d08390-092d-4c72-839f-f0bbd8c36eaa.png)</kbd>
+
+* click on Tasks to monitor the status of your task(s)
+
+<kbd>[image](https://user-images.githubusercontent.com/115739667/236542122-29986642-7023-43c7-aced-df8f621105df.png)</kbd>
+
+* Once your task is completed (or failed), you will get a new notification
+
+* Go back to your task (by clicking on the task name) where you can see the information of your task including the input and output results
+
+<kbd>![image](https://user-images.githubusercontent.com/115739667/235205394-3e7e1b22-f483-482c-8b6f-9183caa176ff.png)</kbd>
+
+* Click on the Output files to view your results
+
