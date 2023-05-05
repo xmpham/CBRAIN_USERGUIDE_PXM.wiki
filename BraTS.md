@@ -66,6 +66,8 @@ Once the task is running, you will get a notification advising the task is launc
 
 * Once your task is completed (or failed), you will get a new notification
 
+<kbd>![image](https://user-images.githubusercontent.com/115739667/236542993-6b337d7f-2c9f-4d4b-9c1f-cf14792df1e9.png)</kbd>
+
 * Go back to your task (by clicking on the task name) where you can see the information of your task including the input and output results
 
 <kbd>![image](https://user-images.githubusercontent.com/115739667/235205394-3e7e1b22-f483-482c-8b6f-9183caa176ff.png)</kbd>
