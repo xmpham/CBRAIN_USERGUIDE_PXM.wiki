@@ -1,8 +1,8 @@
 
 Cell Ranger's pipelines analyze sequencing data produced from Chromium Single Cell Gene Expression. 
-To know more about Cell Ranger please visit [Cellranger page](https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/what-is-cell-ranger)!
+To know more about Cell Ranger please visit [10xgenomics](https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/what-is-cell-ranger)!
 
-This section gives you a step-by-step process of [Cellranger count](https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/using/count) tool.
+This section gives you a step-by-step process of the [Cellranger count](https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/using/count) tool.
 
 
 ## 1. Create YOUR project 
