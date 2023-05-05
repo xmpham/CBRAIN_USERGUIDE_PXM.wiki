@@ -13,6 +13,9 @@ A new window will pop up, allowing you to enter the name and description of your
 * The new project will be available on your Projects list view
 * You can invite others to join by clicking on _Edit_ 
 
+<kbd>!<img width="1425" alt="Screenshot 2023-05-05 at 1 57 51 PM" src="https://user-images.githubusercontent.com/115739667/236533564-0f306842-d890-4897-a021-28c3a6e8846a.png"></kbd>
+
+
 Input
 
 One of the 4 structural MRI images (T1, T1CE, T2, FLAIR), preferably in NIfTI format
