@@ -1,5 +1,18 @@
 BraTS Toolkit is a holistic approach to brain tumor segmentation 
 
+* Select _Create Project_
+
+<kbd>![image](https://user-images.githubusercontent.com/115739667/234963069-b12b289b-43aa-4f52-8bb6-71a9d6096e5a.png)</kbd> 
+
+A new window will pop up, allowing you to enter the name and description of your project 
+
+<kbd>![image](https://user-images.githubusercontent.com/115739667/234963333-6819c164-09f2-4779-bf6f-bb2fd1ae4d16.png)</kbd>
+
+* Click Create
+* CBRAIN will confirm the project creation 
+* The new project will be available on your Projects list view
+* You can invite others to join by clicking on _Edit_ 
+
 Input
 
 One of the 4 structural MRI images (T1, T1CE, T2, FLAIR), preferably in NIfTI format
