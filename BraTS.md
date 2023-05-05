@@ -6,7 +6,7 @@ BraTS Toolkit is a holistic approach to brain tumor segmentation
 
 A new window will pop up, allowing you to enter the name and description of your project 
 
-<kbd>![image](https://user-images.githubusercontent.com/115739667/234963333-6819c164-09f2-4779-bf6f-bb2fd1ae4d16.png)</kbd>
+<kbd>![image](https://user-images.githubusercontent.com/115739667/236532750-3ce8d79f-e120-4bf1-bdd8-060d5d1dfb3e.png)</kbd>
 
 * Click Create
 * CBRAIN will confirm the project creation 
