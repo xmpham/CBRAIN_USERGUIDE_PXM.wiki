@@ -57,3 +57,5 @@ Click on the Launch button, select the tool and execution server then **Launch B
 4. Click Start BraTS pipeline
 
 Once the task is running, you will get a notification advising the task is launched
+
+<kbd>![image](https://user-images.githubusercontent.com/115739667/236540543-12d08390-092d-4c72-839f-f0bbd8c36eaa.png)</kbd>
