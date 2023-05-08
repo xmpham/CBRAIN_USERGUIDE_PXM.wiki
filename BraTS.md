@@ -27,21 +27,19 @@ There are four ways to [Transfer data](How-to-Transfer-files) in and out of CBRA
 
 ## 3. Launch BraTS task
 
-* Select your input files
+### Select your input files
+* One of the 4 structural MRI images (T1, T1CE, T2, FLAIR), preferably in NIfTI format
+* DICOM (to confirm)
 
-Input requirements: 
-      * One of the 4 structural MRI images (T1, T1CE, T2, FLAIR), preferably in NIfTI format
-      * DICOM (to confirm)
+<kbd>![image](https://user-images.githubusercontent.com/115739667/236532203-1e5d1668-84e6-4af0-9f65-b6d99966fc87.png)</kbd>
 
-![image](https://user-images.githubusercontent.com/115739667/236532203-1e5d1668-84e6-4af0-9f65-b6d99966fc87.png)
-
-* Launch 
+### Launch 
 
 Click on the Launch button, select the tool and execution server then **Launch BraTSpipeline**
 
 <kbd>![image](https://user-images.githubusercontent.com/115739667/236537884-80e4d331-23e1-4ce7-a442-4997b114a384.png)</kbd>
 
-* Task parameters settings
+### Task parameters settings
 
 1. Choose the data provider to save your results to (for example MainStore)
 2. Choose your project
@@ -60,7 +58,9 @@ Once the task is running, you will get a notification advising the task is launc
 
 <kbd>![image](https://user-images.githubusercontent.com/115739667/236540543-12d08390-092d-4c72-839f-f0bbd8c36eaa.png)</kbd>
 
-* click on Tasks to monitor the status of your task(s)
+### Task monitoring
+
+You can continuously monitor your task by clicking on Tasks
 
 <kbd>[image](https://user-images.githubusercontent.com/115739667/236542122-29986642-7023-43c7-aced-df8f621105df.png)</kbd>
 ![image](https://user-images.githubusercontent.com/115739667/236543725-32a341c5-1fc0-4914-96cc-944ef442ffb8.png)
