@@ -44,7 +44,7 @@ Click on the Launch button, select the tool and execution server then **Launch B
 1. Choose the data provider to save your results to (for example MainStore)
 2. Choose your project
 
-![image](https://user-images.githubusercontent.com/115739667/236539044-19a655e7-d660-4a17-8c53-9a724f7cd7b4.png)
+<kbd>![image](https://user-images.githubusercontent.com/115739667/236539044-19a655e7-d660-4a17-8c53-9a724f7cd7b4.png)</kbd>
 
 3. Set up your Task parameters
 
@@ -60,10 +60,11 @@ Once the task is running, you will get a notification advising the task is launc
 
 ### Task monitoring
 
-You can continuously monitor your task by clicking on Tasks
+* You can continuously monitor your task by clicking on Tasks
 
 <kbd>[image](https://user-images.githubusercontent.com/115739667/236542122-29986642-7023-43c7-aced-df8f621105df.png)</kbd>
 ![image](https://user-images.githubusercontent.com/115739667/236543725-32a341c5-1fc0-4914-96cc-944ef442ffb8.png)
+
 * Once your task is completed (or failed), you will get a new notification
 
 <kbd>![image](https://user-images.githubusercontent.com/115739667/236542993-6b337d7f-2c9f-4d4b-9c1f-cf14792df1e9.png)</kbd>
