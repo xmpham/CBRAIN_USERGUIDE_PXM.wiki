@@ -1,6 +1,6 @@
 BraTS Toolkit is a holistic approach to brain tumor segmentation 
 
-# CREATE YOUR PROJECT
+## 1. Create your project
 
 * Select _Create Project_
 
