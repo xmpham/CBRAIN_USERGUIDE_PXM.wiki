@@ -1,5 +1,7 @@
 BraTS Toolkit is a holistic approach to brain tumor segmentation 
 
+** @Mai - can you add a couple more sentences about what BraTS does, as well as provide a link to the source website about BraTS?
+
 ## 1. Create your project
 
 * Select _Create Project_
@@ -35,6 +37,8 @@ The input pules required to launch the task are 4 mandatory structural MRI image
 * T1CE 
 * T2
 * FLAIR
+
+** @Mai - Can you please indicate the source location from where you downloaded the 4 example input data files to BraTS?
 
 <kbd>![image](https://user-images.githubusercontent.com/115739667/236532203-1e5d1668-84e6-4af0-9f65-b6d99966fc87.png)</kbd>
 
