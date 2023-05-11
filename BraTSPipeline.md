@@ -76,7 +76,7 @@ Once the task is running, you will get a notification advising the task is launc
 
 ### Task monitoring
 
-You can continuously monitor your task by clicking on Tasks and check the _current status_
+You can continuously monitor your task by clicking on Tasks and check the _Current Status_
 
 <kbd>![image](https://user-images.githubusercontent.com/115739667/236543725-32a341c5-1fc0-4914-96cc-944ef442ffb8.png)</kbd>
 
