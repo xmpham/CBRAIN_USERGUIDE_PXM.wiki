@@ -1,13 +1,12 @@
 As highlighted in [BraTS Toolkit: Translating BraTS Brain Tumor Segmentation Algorithms Into Clinical and Scientific Practice](https://www.frontiersin.org/articles/10.3389/fnins.2020.00125/full) remains a major challenge.
 
-When it comes to neuroinformatics, data standardization and preprocessing can be challenging and slow down clinical and scientific practices such as brain tumour segmentation.
+When it comes to neuroinformatics, data standardization and preprocessing can be challenging and slow down clinical and scientific practices such as brain tumor segmentation.
 To overcome these issues, BraTS Toolkit has been implemented and is now fully integrated in CBRAIN.
 
 > BraTS Toolkit is a holistic approach to brain tumour segmentation and consists of three components: First, the BraTS Preprocessor facilitates data standardization and preprocessing for researchers and clinicians alike. It covers the entire image analysis workflow prior to tumor segmentation, from image conversion and registration to brain extraction. Second, BraTS Segmentor enables orchestration of BraTS brain tumor segmentation algorithms for generation of fully-automated segmentations. Finally, Brats Fusionator can combine the resulting candidate segmentations into consensus segmentations using fusion methods such as majority voting and iterative SIMPLE fusion. 
 
+For more information about the BraTS toolkit, please visit the [Cancer Imaging Phenomics Toolkit ](https://cbica.github.io/CaPTk/preprocessing_brats.html)
 
-
-All rights reserved. See https://www.med.upenn.edu/cbica/software-agreement.html
 ** @Mai - can you add a couple more sentences about what BraTS does, as well as provide a link to the source website about BraTS?
 
 ## 1. Create your project
