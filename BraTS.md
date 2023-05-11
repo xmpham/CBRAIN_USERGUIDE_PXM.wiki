@@ -84,8 +84,6 @@ Once the task is running, you will get a notification advising the task is launc
 
 * Go back to your task (by clicking on the task name) where you can see the information of your task including the input and output results
 
-<kbd>![image](https://user-images.githubusercontent.com/115739667/235205394-3e7e1b22-f483-482c-8b6f-9183caa176ff.png)</kbd>
-
 * Click on the Output files to view your results
 
 <kbd>![image](https://user-images.githubusercontent.com/115739667/236903004-6e4ae816-39f7-42e4-995b-38a9b4b589d1.png)</kbd>
