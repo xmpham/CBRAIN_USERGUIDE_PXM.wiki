@@ -36,7 +36,7 @@ There are four ways to [Transfer data](How-to-Transfer-files) in and out of CBRA
 * Ask the CBRAIN admins to configure one or several Data Providers directly on a user's machine or at a user's lab.
 * [[Configure a private data provider]]
 
-For our example here, we are getting the files from [Github BraTS Toolkit example data](https://github.com/neuronflow/BraTS-Toolkit/tree/master/example_data) and uploading using the web browser.
+For our example, we are getting the files from [Github BraTS Toolkit example data](https://github.com/neuronflow/BraTS-Toolkit/tree/master/example_data) and transfering them using the web browser.
 
 ## 3. Launch BraTS task
 
