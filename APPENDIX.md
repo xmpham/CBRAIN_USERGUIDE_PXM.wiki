@@ -1,4 +1,5 @@
-  # [[Tool inventory]]
+## [[Tool inventory]]
+
       * [[CELLRANGER COUNT TOOL]]
       * [[fMRI prep]]
       * [[SimpleFileExtractor]]
