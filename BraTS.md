@@ -5,7 +5,7 @@ To overcome these issues, BraTS Toolkit has been implemented and is now fully in
 
 > BraTS Toolkit is a holistic approach to brain tumour segmentation and consists of three components: First, the BraTS Preprocessor facilitates data standardization and preprocessing for researchers and clinicians alike. It covers the entire image analysis workflow prior to tumor segmentation, from image conversion and registration to brain extraction. Second, BraTS Segmentor enables orchestration of BraTS brain tumor segmentation algorithms for generation of fully-automated segmentations. Finally, Brats Fusionator can combine the resulting candidate segmentations into consensus segmentations using fusion methods such as majority voting and iterative SIMPLE fusion. 
 
-For more information about the BraTS toolkit, please visit the [Cancer Imaging Phenomics Toolkit ](https://cbica.github.io/CaPTk/preprocessing_brats.html)
+For more information about the BraTS toolkit, please visit the [Cancer Imaging Phenomics Toolkit ] page.(https://cbica.github.io/CaPTk/preprocessing_brats.html)
 
 ** @Mai - can you add a couple more sentences about what BraTS does, as well as provide a link to the source website about BraTS?
 
