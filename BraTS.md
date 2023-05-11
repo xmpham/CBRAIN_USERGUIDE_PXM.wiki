@@ -87,6 +87,7 @@ Once the task is running, you will get a notification advising the task is launc
 * Go back to your task (by clicking on the task name) where you can see the information of your task including the input and output results
 
 * Click on the Output files to view your results
+
 <kbd>![image](https://github.com/xmpham/CBRAIN_USERGUIDE_PXM/assets/115739667/76490edd-b302-4c95-b403-2cbf77b4ad66)</kbd>
 
 * Select the file you want to open by clicking on it
