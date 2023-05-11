@@ -76,8 +76,7 @@ Once the task is running, you will get a notification advising the task is launc
 
 * You can continuously monitor your task by clicking on Tasks
 
-<kbd>![image](https://user-images.githubusercontent.com/115739667/236542122-29986642-7023-43c7-aced-df8f621105df.png)</kbd>
-![image](https://user-images.githubusercontent.com/115739667/236543725-32a341c5-1fc0-4914-96cc-944ef442ffb8.png)
+<kbd>![image](https://user-images.githubusercontent.com/115739667/236543725-32a341c5-1fc0-4914-96cc-944ef442ffb8.png)</kbd>
 
 * Once your task is completed (or failed), you will get a new notification
 
