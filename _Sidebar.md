@@ -38,7 +38,7 @@
 #### 9. [[Help and User Support]]
 
 #### [[APPENDIX]] 
-1. [[Tool inventory]]
+## [[Tool inventory]]
       * [[BraTSPipeline]]
       * [[CELLRANGER COUNT]]
       * [[fMRI prep]]
