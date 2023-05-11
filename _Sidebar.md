@@ -37,13 +37,12 @@
 
 #### 9. [[Help and User Support]]
 
-#### [[APPENDIX]] 
-## [[Tool inventory]]
-      * [[BraTSPipeline]]
-      * [[CELLRANGER COUNT]]
-      * [[fMRI prep]]
-      * [[Oxford ASL]]
-      * [[SimpleFileExtractor]]
-      * [[TAPAS PhysIO]]      
+####    [[Tool inventory]] 
+    * [[BraTSPipeline]]
+    * [[CELLRANGER COUNT]]
+    * [[fMRI prep]]
+    * [[Oxford ASL]]
+    * [[SimpleFileExtractor]]
+    * [[TAPAS PhysIO]]      
      
 #### [[Acknowledging CBRAIN]]
