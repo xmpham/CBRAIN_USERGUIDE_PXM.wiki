@@ -1,4 +1,4 @@
-As highlighted in that scientific paper [BraTS Toolkit](https://www.frontiersin.org/articles/10.3389/fnins.2020.00125/full): Translating BraTS Brain Tumor Segmentation Algorithms Into Clinical and Scientific Practice, remains a major challenge.
+As highlighted in that [scientific paper](https://www.frontiersin.org/articles/10.3389/fnins.2020.00125/full) _Translating BraTS Brain Tumor Segmentation Algorithms Into Clinical and Scientific Practice, remains a major challenge._
 
 When it comes to neuroinformatics, data standardization and preprocessing can be challenging and slow down clinical and scientific practices such as brain tumour segmentation.
 To overcome these issues, BraTS Toolkit has been implemented and is now fully integrated in CBRAIN.
