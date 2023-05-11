@@ -15,7 +15,7 @@ For more information about the BraTS pipeline, please visit the [Cancer Imaging 
 
 <kbd>![image](https://user-images.githubusercontent.com/115739667/234963069-b12b289b-43aa-4f52-8bb6-71a9d6096e5a.png)</kbd> 
 
-A new window will pop up, allowing you to enter the name and description of your project 
+* A new window will pop up, allowing you to enter the name and description of your project 
 
 <kbd>![image](https://user-images.githubusercontent.com/115739667/236532750-3ce8d79f-e120-4bf1-bdd8-060d5d1dfb3e.png)</kbd>
 
