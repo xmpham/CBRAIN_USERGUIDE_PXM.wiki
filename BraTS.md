@@ -78,6 +78,8 @@ Once the task is running, you will get a notification advising the task is launc
 
 <kbd>![image](https://user-images.githubusercontent.com/115739667/236543725-32a341c5-1fc0-4914-96cc-944ef442ffb8.png)</kbd>
 
+### Visualize the Output
+
 * Once your task is completed (or failed), you will get a new notification
 
 <kbd>![image](https://user-images.githubusercontent.com/115739667/236542993-6b337d7f-2c9f-4d4b-9c1f-cf14792df1e9.png)</kbd>
@@ -85,8 +87,13 @@ Once the task is running, you will get a notification advising the task is launc
 * Go back to your task (by clicking on the task name) where you can see the information of your task including the input and output results
 
 * Click on the Output files to view your results
+<kbd>![image](https://github.com/xmpham/CBRAIN_USERGUIDE_PXM/assets/115739667/76490edd-b302-4c95-b403-2cbf77b4ad66)</kbd>
 
-<kbd>![image](https://user-images.githubusercontent.com/115739667/236903004-6e4ae816-39f7-42e4-995b-38a9b4b589d1.png)</kbd>
+* Select the file you want to open by clicking on it
 
-<kbd>![image](https://user-images.githubusercontent.com/115739667/236904092-e295a3bd-95aa-420e-bb2e-3b4cb2f0bd8a.png)</kbd>
+<kbd>![image](https://github.com/xmpham/CBRAIN_USERGUIDE_PXM/assets/115739667/4c9e54e9-8595-4120-b2bf-71ef741e48a9)</kbd>
+
+* Wait a few seconds to view the image that will show up directly on the browser
+
+<kbd>![image](https://github.com/xmpham/CBRAIN_USERGUIDE_PXM/assets/115739667/80e81f20-83da-4bc7-a225-fea86b6a21c9)</kbd>
 
