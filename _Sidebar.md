@@ -38,7 +38,7 @@
 #### 9. [[Help and User Support]]
 
 #### 10. [[Tool inventory]] 
-   * [[BraTS]]
+   * [[BraTSPipeline]]
    * [[CELLRANGER COUNT]]
    * [[fMRI prep]]
    * [[Oxford ASL]]
