@@ -39,7 +39,7 @@
 
 #### [[APPENDIX]] 
 1. [[Tool inventory]]
-      * [[BraTS]]
+      * [[BraTSPipeline]]
       * [[CELLRANGER COUNT]]
       * [[fMRI prep]]
       * [[Oxford ASL]]
