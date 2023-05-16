@@ -100,15 +100,14 @@ Fastql file
 
  
 Mai note (will be removed )
-Only have 2 tasks ( that is normal)
+ds le fasq collection there are 4 files 
+![image](https://github.com/xmpham/CBRAIN_USERGUIDE_PXM/assets/115739667/0eda5db5-4730-4c84-9d7d-95c21df17ced)
+but it Only creates 2 tasks ( that is normal)
 2 tasks 
 •	HA776-s1 L007
 •	HA800-S1 L006
-•	les fichier vont par 2 voir 3
-•	(https://mcin.slack.com/archives/D0467G7CFDL/p1681758865548579)
-•	Les HA776 vont ensemble (mais il pourrais y en avoir un 4eme)
-•	(https://mcin.slack.com/archives/D0467G7CFDL/p1681758877940899)
-•	et le HA800 vont ensemble.
+•	les fichier vont par 2 voir 3	
+•	Les HA776 vont ensemble (mais il pourrais y en avoir un 4eme)et les HA800 vont ensemble.
 
 *Note* you can have HA800 and HA776 files in a single FASTQ Collection if you do so you will have to select both samples in the --sample field and then 
 CBRAIN will launch 2 tasks one for HA800 and one for HA776.
