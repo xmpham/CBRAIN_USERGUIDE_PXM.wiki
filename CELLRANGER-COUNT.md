@@ -101,8 +101,10 @@ Fastql file
  
 Mai note (will be removed )
 ds le fasq collection there are 4 files 
+
 ![image](https://github.com/xmpham/CBRAIN_USERGUIDE_PXM/assets/115739667/0eda5db5-4730-4c84-9d7d-95c21df17ced)
-but it Only creates 2 tasks ( that is normal)
+
+however it creates 2 tasks ( that is normal)
 2 tasks 
 •	HA776-s1 L007
 •	HA800-S1 L006
