@@ -101,18 +101,13 @@ Fastql file
  
 Mai note (will be removed )
 Only have 2 tasks ( that is normal)
-
- 
-
- 
-
 2 tasks 
 •	HA776-s1 L007
 •	HA800-S1 L006
 •	les fichier vont par 2 voir 3
-•	[3:14](https://mcin.slack.com/archives/D0467G7CFDL/p1681758865548579)
+•	(https://mcin.slack.com/archives/D0467G7CFDL/p1681758865548579)
 •	Les HA776 vont ensemble (mais il pourrais y en avoir un 4eme)
-•	[3:14](https://mcin.slack.com/archives/D0467G7CFDL/p1681758877940899)
+•	(https://mcin.slack.com/archives/D0467G7CFDL/p1681758877940899)
 •	et le HA800 vont ensemble.
 
 *Note* you can have HA800 and HA776 files in a single FASTQ Collection if you do so you will have to select both samples in the --sample field and then 
