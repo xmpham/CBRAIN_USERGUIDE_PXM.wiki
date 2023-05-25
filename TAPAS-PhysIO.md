@@ -1,4 +1,4 @@
-This page will walk you through the process of running a TAPAS PhysIO task in CBRAIN but first, let's give some background of the Physio tool.
+This page will walk you through the process of running TAPAS PhysIO in CBRAIN but first, let's give some background of the Physio tool.
 
 ## What is Physio 
 
