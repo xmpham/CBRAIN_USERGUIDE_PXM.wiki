@@ -56,7 +56,7 @@ If you want to run a quick run test, we recommend selecting Converter-1 or Conve
 
 * Task parameters settings
 
-1. Choose the data provider to save your results to (for example MainStore)
+1. Choose the data provider where you want to save your results (for example MainStore)
 2. Choose your project
 3. Set up your Task parameters (transcription path and FASTQS data and prefix)
 
