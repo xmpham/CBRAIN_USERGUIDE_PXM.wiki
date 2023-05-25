@@ -46,9 +46,9 @@ However, new collection creation will not be required if you only use one file. 
 
 Click on the Launch button, select the tool, **execution server** and the version then **Launch cellranger count**
 
-<kbd>![image](https://user-images.githubusercontent.com/115739667/235201113-2ad66f5e-c9dc-4f4c-af5f-ec6d3342579a.png)</kbd>
+<kbd>![image](https://github.com/xmpham/CBRAIN_USERGUIDE_PXM/assets/115739667/7f9096f0-bcf7-4b2d-a497-d8ccd497605c)</kbd>
 
-If you want to run a quick run test, like we are doing here, you can select Converter-1 or Converter-2.
+If you want to run a quick run test, we recommend selecting Converter-1 or Converter-2.
 
 <kbd>![Screenshot 2023-05-25 at 3 07 06 PM](https://github.com/xmpham/CBRAIN_USERGUIDE_PXM/assets/115739667/d091d8f9-59ed-496b-afcd-71074ddab18b)</kbd>
 
