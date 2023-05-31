@@ -33,9 +33,9 @@ There are four ways to [Transfer data](How-to-Transfer-files) in and out of CBRA
 
 ## 3. Launch Cellranger count task
 
-* Select a [FASTQ](https://en.wikipedia.org/wiki/FASTQ_format) collection
+* File requirement: file(s) has to be registered as a [FASTQ](https://en.wikipedia.org/wiki/FASTQ_format) collection.
 
-Please note that is it preferable to have the file registered as a `FASTQ Collection`.
+* Select a FASTQ Collection`.
 
 For the purpose of this tutorial, the data have been downloaded directly from [10xgenomics](https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/using/tutorial_ct) and available [here](https://cf.10xgenomics.com/samples/cell-exp/3.0.0/pbmc_1k_v3/pbmc_1k_v3_fastqs.tar).
 
