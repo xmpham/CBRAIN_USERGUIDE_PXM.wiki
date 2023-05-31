@@ -64,10 +64,6 @@ If you want to run a quick run test, we recommend selecting Converter-1 or Conve
 
 Once the task is running, you will get a notification advising the task is launched
 
-<kbd>![image](https://user-images.githubusercontent.com/115739667/235202748-812000e4-809c-44d4-bdfc-7e171d278647.png)</kbd>
-
-<kbd>![image](https://user-images.githubusercontent.com/115739667/235206198-52a43758-437a-4e87-aa30-b5653b0f1fdc.png)</kbd>
-
 * click on **Tasks** to monitor the status of your task(s)
 
 <kbd>![image](https://github.com/xmpham/CBRAIN_USERGUIDE_PXM/assets/115739667/9b6c6a30-998b-4472-960d-288bd94dbc3d)</kbd>
