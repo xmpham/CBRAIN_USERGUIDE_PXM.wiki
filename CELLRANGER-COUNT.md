@@ -54,8 +54,6 @@ If you want to run a quick run test, we recommend selecting Converter-1 or Conve
 <kbd>![tool_server](https://github.com/xmpham/CBRAIN_USERGUIDE_PXM/assets/115739667/082828ec-511d-416d-9d50-2b688daa5a0f)
 )</kbd>
 
-<kbd>![image](https://github.com/xmpham/CBRAIN_USERGUIDE_PXM/assets/115739667/90150777-ac1d-415c-b8f0-4a56d4859564)</kbd>
-
 * Task parameters settings
 
 1. Choose the data provider where you want to save your results (for example MainStore)
