@@ -1,4 +1,4 @@
-If you have a script that can be executed by the command line, any tool can be integrated into CBRAIN with Boutiques. The script will just need to take one or more inputs and produce one or more outputs.
+If you have a script that can be executed by the command line, any tool can be integrated into CBRAIN using Boutiques. The script will take one or more inputs and produce one or more outputs.
 
 #### How to integrate a tool in CBRAIN with Boutiques
 
