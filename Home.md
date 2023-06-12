@@ -44,9 +44,12 @@ CBRAIN is a simple user interface with no computer programming expertise require
    1. [[Available Datasets]]
    2. [[Available Tools]]
 
-#### 9. [[Help and User Support]]
+#### 9. [[Boutique integration]]
 
-#### 10. [[Tool inventory]] 
+
+#### 10. [[Help and User Support]]
+
+#### 11. [[Tool inventory]] 
    * [[BraTSPIpeline]]
    * [[CELLRANGER COUNT]]
    * [[fMRI prep]]
