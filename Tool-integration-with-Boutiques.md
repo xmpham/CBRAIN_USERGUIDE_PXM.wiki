@@ -1,6 +1,6 @@
 If you have a script that can be executed by the command line, any tool can be integrated into CBRAIN with Boutiques. The script will just need to take one or more inputs and produce one or more outputs.
 
-### 1.1 [[How to integrate a tool in CBRAIN with Boutiques]]
+#### How to integrate a tool in CBRAIN with Boutiques
 
 1. Containerize your tool, with Docker or Singularity.
     - For Docker see here: https://docker-curriculum.com/#dockerfile
