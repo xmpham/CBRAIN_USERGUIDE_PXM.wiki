@@ -1,5 +1,5 @@
 
-When running your task(s) in CBRAIN, the typical data workflow will be the following:
+When running your task(s) in CBRAIN, the typical workflow will be the following:
 
 * Upload your files 
 * Launch a task on your file(s)
