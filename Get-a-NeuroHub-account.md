@@ -27,4 +27,4 @@ To get a NeuroHub account please follow the steps:
 
 <kbd>![](img/cbrain_login2.png)</kbd> 
 
-Once successfully registered, you can access the portal [HERE](https://portal.neurohub.ca) and you will be ready to explore CBRAIN!  
+Once successfully registered, you can access the portal [HERE](https://portal.neurohub.ca) and you will be ready to explore CBRAIN(by clicking on the CBRAIN logo at the left corner).  
