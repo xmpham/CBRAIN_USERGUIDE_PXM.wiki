@@ -8,7 +8,7 @@ New scientific softwares are constantly being developed and updated, and the int
 Initially, each tool integration required the web form and related logic to be coded directly within the CBRAIN framework. 
 Since 2015, the platform use Boutiques to describe the command line inokation and parameters in a JSON format. Based on the Boutiques descriptor CBRAIN will generate the user interface in order to select pipeline parameters, and will use parameter validation built-in Boutiques to improve the user interface. 
 
-Tools have been integrated via 3 different methods: 
+#### Tools have been integrated via 3 different methods: 
 * From 2009 to 2015: by writing Ruby files, it required a developer to do the integration. 
 * From 2015 to 2020: by using Boutiques descriptor. Code to run the tool and to generate the UI was created at boot time. This method facilitated tool integration some limitations persisted:
          * When we have multiple versions of the same pipeline, it was integrated as two different pipelines.
