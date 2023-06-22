@@ -35,9 +35,11 @@
    1. [[Available Datasets]]
    2. [[Available Tools]]
 
-#### 9. [[Help and User Support]]
+#### 9. [[Tool integration with Boutiques or Scientific tool integration in CBRAIN]]
 
-#### 10. [[Tool inventory]] 
+#### 10. [[Help and User Support]]
+
+#### 11. [[Tool inventory]] 
    * [[BraTSPipeline]]
    * [[CELLRANGER COUNT]]
    * [[fMRI prep]]
