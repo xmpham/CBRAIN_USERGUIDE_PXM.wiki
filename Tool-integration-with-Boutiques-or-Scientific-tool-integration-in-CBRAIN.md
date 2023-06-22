@@ -9,12 +9,12 @@ Initially, each tool integration required the web form and related logic to be c
 Since 2015, the platform use Boutiques to describe the command line inokation and parameters in a JSON format. Based on the Boutiques descriptor CBRAIN will generate the user interface in order to select pipeline parameters, and will use parameter validation built-in Boutiques to improve the user interface. 
 
 #### Tools have been integrated via 3 different methods: 
-* From 2009 to 2015: by writing Ruby files, it required a developer to do the integration. 
-* From 2015 to 2020: by using Boutiques descriptor. Code to run the tool and to generate the UI was created at boot time. This method facilitated tool integration some limitations persisted:
+* From 2009 to 2015: Developers integrate the tools by writing Ruby files
+* From 2015 to 2020: Boutiques descriptor method. Code to run the tool and to generate the UI was created at boot time. This method facilitated tool integration, however, some limitations persisted:
          * When we have multiple versions of the same pipeline, it was integrated as two different pipelines.
          * No easy way to add logic to modify pre-processing or post-processing step of the pipeline. 
-* Since 2020: by using Boutiques descriptors. Code to run tool and to generate the UI is now created at run time. 
-Now it is easy to introduce CBRAIN specific properties to Boutiques that enhance and adjust standard behaviour. 
+* Since 2020: by using Boutiques descriptors. Code to run the tool and to generate the UI is now created at run time. 
+         * Now, it is easy to introduce CBRAIN-specific properties to Boutiques that enhance and adjust standard behaviour. 
 
 ## How to integrate a tool in CBRAIN with Boutiques
 
