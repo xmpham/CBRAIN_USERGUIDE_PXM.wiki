@@ -44,7 +44,7 @@ CBRAIN is a simple user interface with no computer programming expertise require
    1. [[Available Datasets]]
    2. [[Available Tools]]
 
-#### 9. [[Tool integration with Boutiques]]
+#### 9. [[Tool integration with Boutiques or Scientific tool integration in CBRAIN]]
 
 #### 10. [[Help and User Support]]
 
