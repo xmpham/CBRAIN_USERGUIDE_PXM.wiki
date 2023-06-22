@@ -16,7 +16,7 @@ Tools have been integrated via 3 different methods:
 * Since 2020: by using Boutiques descriptors. Code to run tool and to generate the UI is now created at run time. 
 Now it is easy to introduce CBRAIN specific properties to Boutiques that enhance and adjust standard behaviour. 
 
-#### How to integrate a tool in CBRAIN with Boutiques
+## How to integrate a tool in CBRAIN with Boutiques
 
 1. Containerize your tool, with Docker or Singularity.
     - For Docker see here: https://docker-curriculum.com/#dockerfile
