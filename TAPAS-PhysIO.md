@@ -2,7 +2,7 @@ This page will walk you through the process of running TAPAS PhysIO in CBRAIN bu
 
 ## What is Physio 
 
-From the [PhysIO github page:](https://github.com/translationalneuromodeling/tapas/blob/master/PhysIO/README.md)
+Quote From the [PhysIO github page:](https://github.com/translationalneuromodeling/tapas/blob/master/PhysIO/README.md)
 
 > The PhysIO Toolbox provides physiological noise correction for fMRI-data from peripheral measures (ECG/pulse oximetry, breathing belt). It is model-based, i.e. creates nuisance regressors from the physiological monitoring that can enter a General Linear Model (GLM) analysis, e.g. SPM8/12. Furthermore, for scanner vendor logfiles (PHILIPS, GE, Siemens), it provides means to statistically assess peripheral data (e.g. heart rate variability) and recover imperfect measures (e.g. distorted R-peaks of the ECG).
 
