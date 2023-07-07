@@ -19,7 +19,7 @@ This is currently only supported for Philips and BIDS format physlog files and t
 
 ## Task Parameters
 *  For that use case: bids_directory.
-* FMRI Input: Select your BIDS directory.
+* FMRI Input: select your BIDS directory.
 
 **Note**: In order to be launched, the tool requires two types of files, the fMRI BOLD images and files containing physiological recordings from ECG or PPU devices for example. If the input file does not meet the requirement, the task will fail.
 
