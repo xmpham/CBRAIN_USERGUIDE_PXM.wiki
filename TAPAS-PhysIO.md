@@ -37,6 +37,10 @@ The [model]_corrected.nii.gz images will be in the place of the rawdata images, 
 
 <kbd>![image](https://github.com/xmpham/CBRAIN_USERGUIDE_PXM/assets/115739667/608b977e-97d5-4697-af7c-07ab410bd952)</kbd>
 
+#### Visualization enable directly from the web browser
+
+<kbd>![image](https://github.com/xmpham/CBRAIN_USERGUIDE_PXM/assets/115739667/b38b0326-0b84-4815-84ec-7178d9d23745)</kbd>
+
 # Case 2: Manual input
 This case is similar to the native MATLAB version of PhysIO. The user must separately input an fMRI run and a physlogfile to be analyzed.
 
