@@ -11,7 +11,7 @@ TAPAS PhysIO has two use cases: a BIDS single subject as input (bids_directory),
 # Case 1: BIDS directory
 This is currently only supported for Philips and BIDS format physlog files and there are no plans to expand to other file formats. It is recommended to convert your physlog data to BIDS format (.tsv) when organizing your data into a BIDS directory.
 
-## Requirements
+## File Requirements
 * A single file collection, which is either a single BIDS subject or a BIDS dataset.
 Select your BIDS single subject directory or dataset and launch TAPAS_PhysIO.
 
