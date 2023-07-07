@@ -35,6 +35,8 @@ The output of BIDS directory processing will have a BIDS-valid derivatives struc
 
 The [model]_corrected.nii.gz images will be in the place of the rawdata images, and additional PhysIO outputs and diagnostic information will be placed inside subdirectories.
 
+<kbd>![image](https://github.com/xmpham/CBRAIN_USERGUIDE_PXM/assets/115739667/608b977e-97d5-4697-af7c-07ab410bd952)</kbd>
+
 # Case 2: Manual input
 This case is similar to the native MATLAB version of PhysIO. The user must separately input an fMRI run and a physlogfile to be analyzed.
 
