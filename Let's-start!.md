@@ -4,6 +4,7 @@ As a [Neurohub](https://neurohub.ca/) user, you have access to diverse multimoda
 
 The typical workflow in CBRAIN will be the following:
 
+* [[Create a project]]
 * Select files (from the [[Available Datasets]] or [[Upload files]]) 
 * [[Launch task]] 
 * Analyses the [[Task results]] 
