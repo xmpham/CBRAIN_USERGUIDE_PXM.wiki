@@ -1,5 +1,6 @@
-In this first section, you will find the necessary steps to start with [CBRAIN](https://portal.cbrain.mcgill.ca/login) and explore the different benefits of it. 
-The first step is to [[ Get a NeuroHub account]]. Once it is done, you will have access to diverse multimodal and multidisciplinary large-scale research data, create your own projects, invite collaborators, run and share analyses.
+In this first section, we will provide information on how to [[ Get a NeuroHub account]] so you can unlock the potential of [CBRAIN](https://portal.cbrain.mcgill.ca/login).
+
+Once it is done, you will have access to diverse multimodal and multidisciplinary large-scale research data, be able to create your own projects, invite collaborators, run, store and share analyses.
 
 The typical workflow will be the following:
 
