@@ -10,7 +10,3 @@ The typical workflow will be the following:
 
 
 
-
-1.2. [[CBRAIN workflow]]
-
-1.3. [[How to Transfer files]]
