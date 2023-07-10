@@ -28,15 +28,17 @@
        * [Method 2: Command line SFTP](Download-files-all-at-once-with-SFTP-Server#Method-2-Command-line-SFTP)
        * [ Common part: Delete your data from the temporary storage SFTP Server](Download-files-all-at-once-with-SFTP-Server#Common-part-Delete-your-data-from-the-temporary-storage-SFTP-Server)
 
-#### 8. [[Available Tools and Datasets]]
+#### 8. [[Visualization]] 
+
+#### 9. [[Available Tools and Datasets]]
    1. [[Available Datasets]]
    2. [[Available Tools]]
 
-#### 9. [[Tool integration with Boutiques or Scientific tool integration in CBRAIN]]
+#### 10. [[Tool integration with Boutiques or Scientific tool integration in CBRAIN]]
 
-#### 10. [[Help and User Support]]
+#### 11. [[Help and User Support]]
 
-#### 11. [[Tool inventory]] 
+#### 12. [[Tool inventory]] 
    * [[BraTSPipeline]]
    * [[CELLRANGER COUNT]]
    * [[fMRI prep]]
