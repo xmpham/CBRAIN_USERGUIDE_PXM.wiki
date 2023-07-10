@@ -5,7 +5,7 @@ The typical workflow will be the following:
 
 * Select the files (available on CBRAIN or [[Upload files]])  
 * [[Launch task]] 
-* Analyses the output files 
+* Analyses the [[Task results]] 
 * Download or view directly the output files on the browser 
 
 
