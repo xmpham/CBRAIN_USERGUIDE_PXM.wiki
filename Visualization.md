@@ -6,9 +6,9 @@ CBRAIN provides visualization for different generic data formats such as text, J
 
 #### Results
 
-Users can directly view (if a viewer is available in CBRAIN) and download data from a folder (if not too large). 
+You can directly view (if a viewer is available) or download data from a folder (if not too large). 
 As an example, you can visualize a NIfTI, part of a BIDS dataset by clicking on the link available on the folder tree. 
 
-<kbd>![image](https://github.com/xmpham/CBRAIN_USERGUIDE_PXM/assets/115739667/2c17ded6-a7ab-4617-b4ae-40b1d9c978f4)</kbd>
+<kbd>![image](https://github.com/xmpham/CBRAIN_USERGUIDE_PXM/assets/115739667/845a6b1c-83ea-4f12-8a4c-a6dc01c305f0)
+</kbd>
 
-Also if a pipeline produces a folder that contains an HTML file it is now possible to visualize it directly on the browser.
