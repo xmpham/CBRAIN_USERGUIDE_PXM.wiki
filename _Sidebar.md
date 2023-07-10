@@ -3,9 +3,6 @@
 
 ## Table of contents
 #### 1. [[Let's start!]]
- 1. [[Get a NeuroHub account]]
- 2. [[CBRAIN workflow]]
- 3. [[How to Transfer files]]
 
 #### 2. [[Create a project]]
 
