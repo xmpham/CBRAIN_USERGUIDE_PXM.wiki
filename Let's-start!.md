@@ -3,7 +3,7 @@ The first step is to [[ Get a NeuroHub account]]. Once it is done, you will have
 
 The typical workflow will be the following:
 
-* Select the files (from the [[available Datasets] or [[Upload files]])  
+* Select the files (from the [[available Datasets] or [[Upload files]]) 
 * [[Launch task]] 
 * Analyses the [[Task results]] 
 * [[Download files]] or view directly the output on the browser 
