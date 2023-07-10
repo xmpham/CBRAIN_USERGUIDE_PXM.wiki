@@ -3,7 +3,7 @@ The first step is to [[ Get a NeuroHub account]]. Once it is done, you will be a
 
 The typical workflow will be the following:
 
-* Select your files 
+* Select the files (available on CBRAIN or transfer your own files)  
 * Launch a task 
 * Examine the processed output files 
 * Download or view directly the output files on the browser 
