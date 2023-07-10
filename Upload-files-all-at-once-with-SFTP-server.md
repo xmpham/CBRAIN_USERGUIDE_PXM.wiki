@@ -66,4 +66,4 @@ Click the 'Browse' link and you should see a list of files you already uploaded
 
 <kbd>![image](https://user-images.githubusercontent.com/115739667/235515137-04bfccf8-e79b-480d-9f3c-c251ca01ecdb.png)</kbd>
 
-  * Note that if you register a large number of files, this can take some time
+ Please note  if you register a large number of files, this can take some time
