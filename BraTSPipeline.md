@@ -7,8 +7,6 @@ To overcome these issues, BraTS Toolkit has been implemented and is now fully in
 
 For more information about the BraTS pipeline, please visit the [Cancer Imaging Phenomics Toolkit](https://cbica.github.io/CaPTk/preprocessing_brats.html) and [BraTS github ](https://github.com/neuronflow/BraTS-Toolkit) pages.
 
-** @Mai - can you add a couple more sentences about what BraTS does, as well as provide a link to the source website about BraTS?
-
 ## 1. Create your project
 
 * Select _Create Project_
