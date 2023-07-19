@@ -4,6 +4,6 @@ An overview of all available tools and datasets offered by CBRAIN can be found [
 
 8.2 [[Available Tools]]
 
-8.3 [[CBRAIN option tool capabilities]]
+
  
 
