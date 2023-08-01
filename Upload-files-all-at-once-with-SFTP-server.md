@@ -32,7 +32,7 @@ If you are using Mac, Windows or Linux/Unix Operating systems, we recommend usin
 
 #### Method 2: Command line
 
-It is very convenient to use a graphical user interface SFTP Client as described above.  However, if it is your preference you can use the command line.
+It is very convenient to use a graphical user interface SFTP Client as described above.  However, if you prefer, you can use the command line.
 
 Command-line users of MacOS X or Linux can connect using this sftp command, for instance:
 
