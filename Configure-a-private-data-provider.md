@@ -1,4 +1,4 @@
-The last option is to configure your own private data provider. To do so, please follow the following steps:
+The final option is to configure your own private data provider. To do so, please follow the following steps:
 
 1. Go to NEUROHOB ->MAIN PAGE->STORAGE
 
