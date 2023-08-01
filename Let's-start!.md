@@ -1,4 +1,4 @@
-If you don't already have one, first, you will have to open a [Neurohub](https://neurohub.ca/) account!
+If you don't already have one, you will first have to open a [Neurohub](https://neurohub.ca/) account!
 
 You can find all the required information [HERE](https://github.com/neurohub/neurohub_documentation/wiki/1.1.Get-a-NeuroHub-account) to get an account which will quickly unlock all the potential of [CBRAIN](https://portal.cbrain.mcgill.ca/login).
 
