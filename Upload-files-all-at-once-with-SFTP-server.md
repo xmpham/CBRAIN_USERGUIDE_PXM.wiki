@@ -2,7 +2,7 @@ If you have many files or files greater than 500 MB, please follow one of the 2 
 
 #### Method 1: Filezilla or another GUI SFTP Client
 
-If you are using Mac, Windows or Linux/Unix Operating systems, we recommend that you use Filezilla or another graphical user interface SFTP Client to transfer files.
+If you are using Mac, Windows or Linux/Unix Operating systems, we recommend using Filezilla or another graphical user interface SFTP Client to transfer files.
 
 * **Instructions for Filezilla:**
   * Download and install Filezilla on your computer
