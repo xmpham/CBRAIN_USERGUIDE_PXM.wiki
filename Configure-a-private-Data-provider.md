@@ -1,10 +1,8 @@
 The final option is to configure your own private data provider. To do so, please follow the following steps:
 
 1. Go to [NeuroHub Add Storage Configuration ](https://portal.neurohub.ca/nh_storages/new) 
-
-![image](https://user-images.githubusercontent.com/115739667/234659957-e1c06adf-b98e-4d27-84d9-94f1f7a372b6.png)
  
-2. Create Storage Configuration
+2. Add Storage Configuration
 
 ![image](https://user-images.githubusercontent.com/115739667/234660027-fca7dadf-d9b0-405d-9588-7506822b49de.png) 
 
@@ -15,7 +13,7 @@ In this example, I want to move a file from Compute Canada Beluga to the private
 * **USERNAME** of your Compute Canada Account
 * **PATH**: where the file is located in Beluga
 
-![image](https://user-images.githubusercontent.com/115739667/234660210-db0bac95-86fa-4b2c-8094-082c9229b344.png)
+<kbd>![image](https://github.com/xmpham/CBRAIN_USERGUIDE_PXM/assets/115739667/b0282e7c-a09c-4ae3-87c6-e94a31b0ec1b)</kbd>
 
 4. SSH KEY SET UP
 
