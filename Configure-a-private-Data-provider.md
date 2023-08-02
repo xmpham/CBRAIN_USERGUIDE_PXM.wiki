@@ -57,4 +57,4 @@ A message will pop up confirming the configuration is successful
 
 You can now go to your **Projects**, and you will see the new file(s) uploaded under **Files** with the private data provider name:
 
-<kbd>![image](https://user-images.githubusercontent.com/115739667/234966098-814dc918-4772-4adc-a602-fcb58e8d5fad.png)</kbd>
+<kbd>![image](https://github.com/xmpham/CBRAIN_USERGUIDE_PXM/assets/115739667/ac5d3bfd-0243-4869-b027-52c79246adbc)</kbd>
