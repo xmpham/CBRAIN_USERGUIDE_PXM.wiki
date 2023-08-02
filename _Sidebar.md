@@ -41,7 +41,6 @@
 #### 12. [[Tool inventory]] 
    * [[BraTSPipeline]]
    * [[CELLRANGER COUNT]]
-   * [[fMRI prep]]
    * [[Oxford ASL]]
    * [[SimpleFileExtractor]]
    * [[TAPAS PhysIO]]     
