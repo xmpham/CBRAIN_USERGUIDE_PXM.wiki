@@ -5,7 +5,7 @@ You can continuously check the _Task_ page to monitor the status of your task(s)
 
 <kbd>![image](https://user-images.githubusercontent.com/115739667/223230228-5e4532e8-74b6-4124-8b0b-3e84cb2b45f1.png)</kbd>
 
-**Troubleshooting errors - Check the Log Information**: As a task is running, the log information is generated. If there are red error messages and the task did not complete,  click on the task name to check the log information to see what happened.
+* **Troubleshooting errors - Check the Log Information**: As a task is running, the log information is generated. If there are red error messages and the task did not complete,  click on the task name to check the log information to see what happened.
 
 <kbd>![image](https://user-images.githubusercontent.com/115739667/223230970-69f7445e-5df4-41b2-961f-355484441d49.png)</kbd>
 
