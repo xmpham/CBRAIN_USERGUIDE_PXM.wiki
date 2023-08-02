@@ -53,7 +53,7 @@ A message will pop up confirming the configuration is successful
 
 * AUTO REGISTER FILES by clicking on the button will confirm  how many files have been registered
 
-![image](https://user-images.githubusercontent.com/115739667/234661593-f75ab506-41b6-4393-babe-e991d65a5e82.png)
+<kbd>![image](https://github.com/xmpham/CBRAIN_USERGUIDE_PXM/assets/115739667/0145db66-180f-4549-9347-3334ef3b2d40)</kbd>
 
 You can now go to your **Projects**, and you will see the new file(s) uploaded under **Files** with the private data provider name:
 
