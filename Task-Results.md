@@ -1,5 +1,5 @@
-To see the results of your task, please go the Tasks tab from your project page.
-* Click on that specific task name to open it
+To see the results of your task, please go to the Tasks tab from your project page.
+* Click on the specific task name to open
 
 * Click on the output file and results will show up on the page
 
