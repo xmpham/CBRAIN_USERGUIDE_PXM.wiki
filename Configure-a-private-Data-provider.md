@@ -2,7 +2,7 @@ The final option is to configure your own private data provider. To do so, pleas
 
 1. Go to [NeuroHub Storage](https://portal.neurohub.ca/nh_storages) 
  
-2. Add Storage Configuration
+2. Click on _Storage Configuration_
 
 <kbd>![image](https://github.com/xmpham/CBRAIN_USERGUIDE_PXM/assets/115739667/05e7248f-0556-4704-9ae2-09bc378250c7)</kbd>
 
