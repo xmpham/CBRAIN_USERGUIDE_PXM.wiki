@@ -29,7 +29,7 @@ option to prevent the editor from splitting the line of the key. The SSH key mus
 * Run a command to add it to the authorized keys file on the host, as for an example the below one:
 `ssh-copy-id -f -i key.pub username@hostname`
 
-![image](https://user-images.githubusercontent.com/115739667/234660697-de9acbe1-d903-48e4-ba86-fc4475890fff.png)
+<kbd>![image](https://github.com/xmpham/CBRAIN_USERGUIDE_PXM/assets/115739667/addd7584-54ee-4df9-9e84-14b32618c1c5)</kbd>
 
 If you prefer, you can also directly create a `.ssh` directory on your host server, add the `authorized key` file in `.ssh` and copy the SSH key in that file without using the previous command line.
 
