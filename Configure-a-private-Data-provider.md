@@ -41,13 +41,15 @@ Now, you can save the configuration by clicking on **SAVE CONFIGURATION**
 
 ![image](https://user-images.githubusercontent.com/115739667/234661086-d9398b5b-0df2-445b-860a-bba5c34cfe49.png)
  
-5. TEST CONFIGURATION & AUTO REGISTER FILES
+5. TEST CONFIGURATION, AUTO REGISTER FILES and DECONFIGURE THIS STORAGE
+
+To make sure your data provider has been successfully configured you will have to test it before you the files can be automatically registered. Ultimately, you will be able to deconfigure it as well.
+
+![image](https://github.com/xmpham/CBRAIN_USERGUIDE_PXM/assets/115739667/70c1e57f-d2b8-451c-97c1-f9d0677c4070)
 
 * TEST CONFIGURATION by clicking on the button
  
 A message will pop up confirming the configuration is successful
-
-![image](https://user-images.githubusercontent.com/115739667/234661194-91603ef6-d92b-46dc-9208-fccbb6801f4d.png)
 
 * AUTO REGISTER FILES by clicking on the button will confirm  how many files have been registered
 
