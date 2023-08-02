@@ -1,6 +1,6 @@
 The final option is to configure your own private data provider. To do so, please follow the following steps:
 
-1. Go to [NeuroHub Storage ](https://portal.neurohub.ca/nh_storages/new) 
+1. Go to [NeuroHub Add Storage Configuration ](https://portal.neurohub.ca/nh_storages/new) 
 
 ![image](https://user-images.githubusercontent.com/115739667/234659957-e1c06adf-b98e-4d27-84d9-94f1f7a372b6.png)
  
