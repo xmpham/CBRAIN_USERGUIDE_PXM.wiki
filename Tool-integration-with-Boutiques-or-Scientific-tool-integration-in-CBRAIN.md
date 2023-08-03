@@ -33,4 +33,4 @@ Tools have been integrated via 3 different methods:
 
 4. You can also overwrite some methods in CBRAIN by writing module (For Example --> https://github.com/aces/cbrain/blob/master/BrainPortal/lib/boutiques_file_name_matcher.rb).
 
-Usefull link: (Pierre presentation)[https://prioux.github.io/new-boutiques-presentation/#/title]
+Additional technical information can be found [here](https://prioux.github.io/new-boutiques-presentation/#/title)
