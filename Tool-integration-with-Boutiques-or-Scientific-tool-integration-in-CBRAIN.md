@@ -13,7 +13,7 @@ Tools have been integrated via 3 different methods:
 * From 2009 to 2015: Developers integrate the tools by writing Ruby files
 
 * From 2015 to 2020: The 'old' Boutiques descriptor integration. The code to run the tool and to generate the UI was created at **boot** time from the descriptor. This method facilitated tool integration, however, some limitations persisted:
-    * When we have multiple versions of the same tool, we were forced to create them as two different tool names.
+    * When we had multiple versions of the same tool, we were forced to create them as two different tool names.
     * There was no easy way to add logic to modify the pre-processing or post-processing steps of the pipeline. 
 
 * Since 2020: The 'new' Boutiques descriptor integration. Support code is no longer created, the behavior of both the interface and the tool's integration is controlled by the descriptor's content.
