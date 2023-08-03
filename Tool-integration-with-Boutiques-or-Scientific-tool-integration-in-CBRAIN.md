@@ -1,4 +1,4 @@
-If you have a program that can be executed by the command line, that program can be integrated into CBRAIN using Boutiques. We assume your tooltakes one or more input files and produces some output file(s).
+If you have a program that can be executed on the command line, that program can be integrated into CBRAIN using Boutiques. We assume your tool takes one or more input files and produces some output file(s).
 
 ## Background
 
