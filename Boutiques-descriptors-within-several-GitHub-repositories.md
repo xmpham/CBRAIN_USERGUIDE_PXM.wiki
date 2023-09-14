@@ -37,8 +37,13 @@ https://github.com/neurodata/boutiques-tools.git
 https://github.com/prioux/rvtests-docker.git
 
 https://github.com/scilus/containers-cbrain.git
+
 https://github.com/shots47s/bids-fmriprep-1.2.3.git
+
 https://github.com/shots47s/bids-freesurfer-6.0.git
+
 https://github.com/simexp/cbrain-plugins-psom.git
+
 https://github.com/tjhendrickson/MiDB-CBRAIN-Integration.git
+
 https://github.com/tperezdevelopment/cbrain_plugins.git
