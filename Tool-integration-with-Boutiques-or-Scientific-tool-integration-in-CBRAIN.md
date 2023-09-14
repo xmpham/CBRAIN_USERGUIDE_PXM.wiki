@@ -36,3 +36,5 @@ Tools have been integrated via 3 different methods:
 4. You can also override some methods in CBRAIN by writing special Ruby modules (For Example --> https://github.com/aces/cbrain/blob/master/BrainPortal/lib/boutiques_file_name_matcher.rb).
 
 Additional technical information can be found [in this presentation](https://prioux.github.io/new-boutiques-presentation/#/title), which cover the programming internals of the integration framework.
+
+## [Boutiques descriptors within several GitHub repositories](Boutiques descriptors within several GitHub repositories)
