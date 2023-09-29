@@ -7,4 +7,4 @@ The advantages of having your own Data Provider:
 * CBRAIN tasks will fetch the files directly from your computer, and send back the results of running tasks directly there too.
 * Data can be shared with other users/groups.
 
-If you are interested please send a request to our contact support [support@neurohub.ca](support@neurohub.ca) and we will be happy to set it up for you!
+If you are interested please send a request to [support@neurohub.ca](support@neurohub.ca) and we will be happy to set it up for you!
